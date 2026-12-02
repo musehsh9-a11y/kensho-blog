@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T10:54:46+09:00",
+  "updatedAt": "2026-12-02T10:58:40+09:00",
   "campaigns": [
     {
       "id": "suntory-taru-202611",
@@ -199,6 +199,20 @@
       "imageURL": null
     },
     {
+      "id": "cocola-202612",
+      "organiser": "web cocola",
+      "name": "12月号 総勢40名様に当たる 読者プレゼント",
+      "prize": "A賞『中島みゆき 劇場版「夜会」セレクション』ムビチケ鑑賞券 1組2名（総勢40名）",
+      "prizeYenValue": null,
+      "winnerCount": 40,
+      "deadline": "2026-12-15T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "ticket",
+      "entryURL": "https://cocola.jp/12%e6%9c%88%e5%8f%b7%e3%80%80%e7%b7%8f%e5%8b%a240%e5%90%8d%e6%a7%98%e3%81%ab%e5%bd%93%e3%81%9f%e3%82%8b-%e8%aa%ad%e8%80%85%e3%83%97%e3%83%ac%e3%82%bc%e3%83%b3%e3%83%88/",
+      "imageURL": null
+    },
+    {
       "id": "seria-senryu-2026",
       "organiser": "セリア",
       "name": "セリアde川柳2026",
@@ -325,6 +339,20 @@
       "imageURL": null
     },
     {
+      "id": "kracie-202612",
+      "organiser": "クラシエ",
+      "name": "クラシエ商品まとめてプレゼント 2026年12月分",
+      "prize": "肌美精 リジュライズ アドバンストセラム、漢方はじめてブック、ねるねるねるねのセット",
+      "prizeYenValue": null,
+      "winnerCount": 5,
+      "deadline": "2026-12-24T14:00:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "sample",
+      "entryURL": "https://www.kracie.co.jp/cm/special/",
+      "imageURL": null
+    },
+    {
       "id": "daiichisankyo-kenkobijuku-202612",
       "organiser": "第一三共ヘルスケア",
       "name": "健康美塾 12月分",
@@ -353,6 +381,34 @@
       "imageURL": null
     },
     {
+      "id": "nakabayashi-202612",
+      "organiser": "ナカバヤシ",
+      "name": "今月のプレゼント 12月分",
+      "prize": "めくりやすいクリアホルダー A4（ブラック／クリア）1点",
+      "prizeYenValue": null,
+      "winnerCount": 10,
+      "deadline": "2026-12-25T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "dailyGoods",
+      "entryURL": "https://www.nakabayashi.co.jp/product/present/",
+      "imageURL": null
+    },
+    {
+      "id": "fujimaki-202612",
+      "organiser": "藤巻百貨店",
+      "name": "大人の贅沢ステイ プレゼントキャンペーン",
+      "prize": "星野リゾート宿泊ギフト券5万円分",
+      "prizeYenValue": 50000,
+      "winnerCount": 2,
+      "deadline": "2026-12-25T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "ticket",
+      "entryURL": "https://fujimaki-select.com/apply.html?id=APPLY6&bno=fb",
+      "imageURL": null
+    },
+    {
       "id": "fukui-fukunotayori-12",
       "organiser": "福井県",
       "name": "広報誌『福のたより』12月号プレゼント",
@@ -364,6 +420,34 @@
       "formOnly": true,
       "genre": "food",
       "entryURL": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=gqFmy1a1NUajZdJO56f3gxHZqVHVxbtDpqFgtYQkZMhUNFMxTzQxOFFFSzBBOTNHQThXVEpBN0VRRS4u&route=shorturl",
+      "imageURL": null
+    },
+    {
+      "id": "yunker-202612",
+      "organiser": "佐藤製薬",
+      "name": "ユンケルクイズチャレンジ 12月分",
+      "prize": "ユンケルオリジナルデザインQUOカードPay 500円分",
+      "prizeYenValue": 500,
+      "winnerCount": 3,
+      "deadline": "2026-12-28T17:00:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "giftCard",
+      "entryURL": "https://www.yunker.jp/quiz_cp/",
+      "imageURL": null
+    },
+    {
+      "id": "nipponham-furusato-202612",
+      "organiser": "日本ハム",
+      "name": "今月のプレゼント 12月分",
+      "prize": "三重県木曽岬町「チーズハンバーグ デミグラスソース」（250g×2個・計500g）",
+      "prizeYenValue": null,
+      "winnerCount": 5,
+      "deadline": "2026-12-28T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "food",
+      "entryURL": "https://www.nipponham-furusato.jp/cp/202612_001",
       "imageURL": null
     },
     {
@@ -409,6 +493,34 @@
       "imageURL": null
     },
     {
+      "id": "epinard-202612",
+      "organiser": "ホテルエピナール那須",
+      "name": "プレゼントクイズ",
+      "prize": "エピナール那須 1泊2食付ペア宿泊券",
+      "prizeYenValue": null,
+      "winnerCount": 2,
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "ticket",
+      "entryURL": "https://www.epinard.jp/presentquiz/",
+      "imageURL": null
+    },
+    {
+      "id": "iwasaki-202612",
+      "organiser": "岩崎書店",
+      "name": "2026年12月 HPプレゼント",
+      "prize": "絵本『つぶつぶいちごちゃん』",
+      "prizeYenValue": null,
+      "winnerCount": 3,
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "other",
+      "entryURL": "https://www.iwasakishoten.co.jp/news/n10706.html",
+      "imageURL": null
+    },
+    {
       "id": "moranbon-sukiyaki-202612",
       "organiser": "モランボン",
       "name": "すき焼のたれ＆しゃぶしゃぶ プレゼントキャンペーン",
@@ -434,6 +546,20 @@
       "formOnly": true,
       "genre": "dailyGoods",
       "entryURL": "https://www.ebarafoods.com/campaign/dekapocushioncp202611/",
+      "imageURL": null
+    },
+    {
+      "id": "hisamitsu-feitas-202612",
+      "organiser": "久光製薬",
+      "name": "フェイタスZプレミアム 効きめで選ぶ キャンペーン",
+      "prize": "Aコース フェイタスZプレミアム・他／Bコース JTBギフトカード5,000円分／Cコース デジタルギフト1,000円分／Wチャンス デジタルギフト500円分",
+      "prizeYenValue": null,
+      "winnerCount": 1000,
+      "deadline": "2027-01-11T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "other",
+      "entryURL": "https://www.hisamitsu.info/feitas/campaign/",
       "imageURL": null
     },
     {
