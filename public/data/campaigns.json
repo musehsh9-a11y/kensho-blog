@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T10:58:40+09:00",
+  "updatedAt": "2026-12-02T16:52:00+09:00",
   "campaigns": [
     {
       "id": "suntory-taru-202611",
@@ -616,6 +616,20 @@
       "formOnly": true,
       "genre": "food",
       "entryURL": "https://www.biscuit.or.jp/campaign.html",
+      "imageURL": null
+    },
+    {
+      "id": "jasaga-present-202612",
+      "organiser": "JAさが",
+      "name": "今月のプレゼント（12月分）",
+      "prize": "佐賀牛モモ肉しゃぶ・すき焼用300g",
+      "prizeYenValue": null,
+      "winnerCount": 5,
+      "deadline": "2026-12-31T17:00:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "food",
+      "entryURL": "https://jasaga.or.jp/present/",
       "imageURL": null
     }
   ]
