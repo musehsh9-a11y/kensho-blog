@@ -1,21 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T16:52:00+09:00",
+  "updatedAt": "2026-12-03T10:27:30+09:00",
   "campaigns": [
-    {
-      "id": "suntory-taru-202611",
-      "organiser": "サントリー",
-      "name": "樽ものがたり 2026年11月アンケートキャンペーン",
-      "prize": "サントリーオリジナル樽グッズ",
-      "prizeYenValue": null,
-      "winnerCount": 10,
-      "deadline": "2026-12-02T23:59:00+09:00",
-      "entryMethod": "form",
-      "formOnly": true,
-      "genre": "dailyGoods",
-      "entryURL": "https://taru.suntory.co.jp/view/page/enquete202611?fromid=camp_list",
-      "imageURL": "https://shop5-makeshop.akamaized.net/shopimages/taru/logo.png"
-    },
     {
       "id": "zennoh-niigata-lelectier",
       "organiser": "JA全農にいがた",
@@ -451,6 +437,20 @@
       "imageURL": null
     },
     {
+      "id": "jasaga-present-202612",
+      "organiser": "JAさが",
+      "name": "今月のプレゼント（12月分）",
+      "prize": "佐賀牛モモ肉しゃぶ・すき焼用300g",
+      "prizeYenValue": null,
+      "winnerCount": 5,
+      "deadline": "2026-12-31T17:00:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "food",
+      "entryURL": "https://jasaga.or.jp/present/",
+      "imageURL": null
+    },
+    {
       "id": "denchi-kogyokai-2026",
       "organiser": "電池工業会",
       "name": "電池月間PRキャンペーンクイズ（2026年度）",
@@ -518,6 +518,20 @@
       "formOnly": true,
       "genre": "other",
       "entryURL": "https://www.iwasakishoten.co.jp/news/n10706.html",
+      "imageURL": null
+    },
+    {
+      "id": "tdy-remodel-2026-2",
+      "organiser": "TOTO・DAIKEN・YKK AP",
+      "name": "TDYリモデルテラス第2弾キャンペーン",
+      "prize": "A賞 THERMOSスープジャー（B賞 オリジナルブランケット／C賞 キャンバスポーチ）",
+      "prizeYenValue": null,
+      "winnerCount": 170,
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "dailyGoods",
+      "entryURL": "https://tdy-remodel.com/rf/",
       "imageURL": null
     },
     {
@@ -616,20 +630,6 @@
       "formOnly": true,
       "genre": "food",
       "entryURL": "https://www.biscuit.or.jp/campaign.html",
-      "imageURL": null
-    },
-    {
-      "id": "jasaga-present-202612",
-      "organiser": "JAさが",
-      "name": "今月のプレゼント（12月分）",
-      "prize": "佐賀牛モモ肉しゃぶ・すき焼用300g",
-      "prizeYenValue": null,
-      "winnerCount": 5,
-      "deadline": "2026-12-31T17:00:00+09:00",
-      "entryMethod": "form",
-      "formOnly": true,
-      "genre": "food",
-      "entryURL": "https://jasaga.or.jp/present/",
       "imageURL": null
     }
   ]
