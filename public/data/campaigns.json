@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T10:27:30+09:00",
+  "updatedAt": "2026-12-04T10:31:44+09:00",
   "campaigns": [
     {
       "id": "zennoh-niigata-lelectier",
@@ -31,34 +31,6 @@
       "imageURL": "https://arimafan-vote.com/img/fbtop.jpg"
     },
     {
-      "id": "jra-calendar2027",
-      "organiser": "JRA",
-      "name": "2027年JRAオリジナルカレンダープレゼント",
-      "prize": "2027年JRAオリジナルカレンダー",
-      "prizeYenValue": null,
-      "winnerCount": 500000,
-      "deadline": "2026-12-06T23:59:00+09:00",
-      "entryMethod": "form",
-      "formOnly": true,
-      "genre": "dailyGoods",
-      "entryURL": "https://arimafan-vote.com/",
-      "imageURL": "https://arimafan-vote.com/img/fbtop.jpg"
-    },
-    {
-      "id": "tbs-sekaiisan",
-      "organiser": "TBS",
-      "name": "「世界遺産」プレゼント",
-      "prize": "2027年キヤノン世界遺産カレンダー",
-      "prizeYenValue": null,
-      "winnerCount": 1000,
-      "deadline": "2026-12-06T23:59:00+09:00",
-      "entryMethod": "form",
-      "formOnly": true,
-      "genre": "dailyGoods",
-      "entryURL": null,
-      "imageURL": null
-    },
-    {
       "id": "his-blackfriday-2026",
       "organiser": "HIS",
       "name": "BLACK FRIDAY2026",
@@ -84,20 +56,6 @@
       "formOnly": true,
       "genre": "food",
       "entryURL": "https://www.ibaraki-shokusai.net/present",
-      "imageURL": null
-    },
-    {
-      "id": "house-keema-line",
-      "organiser": "ハウス食品",
-      "name": "キーマカレーを楽しもうキャンペーン",
-      "prize": null,
-      "prizeYenValue": null,
-      "winnerCount": null,
-      "deadline": "2026-12-07T23:59:00+09:00",
-      "entryMethod": "line",
-      "formOnly": false,
-      "genre": "food",
-      "entryURL": null,
       "imageURL": null
     },
     {
@@ -140,6 +98,20 @@
       "formOnly": true,
       "genre": "food",
       "entryURL": "https://www.jaiwate.or.jp/shin-iwate/present/",
+      "imageURL": null
+    },
+    {
+      "id": "riveret-christmas-2026",
+      "organiser": "RIVERET",
+      "name": "クリスマスキャンペーン",
+      "prize": "パスタプレート＋スプーンM＋フォークM特別セット（ホワイト）",
+      "prizeYenValue": null,
+      "winnerCount": 10,
+      "deadline": "2026-12-13T12:00:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "dailyGoods",
+      "entryURL": "https://ny-group.jp/blogs/news/news-rv20261201",
       "imageURL": null
     },
     {
@@ -602,6 +574,20 @@
       "formOnly": true,
       "genre": "dailyGoods",
       "entryURL": "https://www.cemedine.co.jp/special/corp/campaign/c88.html",
+      "imageURL": null
+    },
+    {
+      "id": "8020-2026",
+      "organiser": "8020推進財団",
+      "name": "8020アンケート＆プレゼントキャンペーン",
+      "prize": "ライオン歯みがき用品セット＋QUOカード300円分",
+      "prizeYenValue": null,
+      "winnerCount": 100,
+      "deadline": "2027-02-28T18:00:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "dailyGoods",
+      "entryURL": "https://www.8020zaidan.or.jp/campaign/form_2026.html",
       "imageURL": null
     },
     {
