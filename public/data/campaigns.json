@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T10:31:44+09:00",
+  "updatedAt": "2026-12-05T10:27:48+09:00",
   "campaigns": [
     {
       "id": "zennoh-niigata-lelectier",
@@ -616,6 +616,62 @@
       "formOnly": true,
       "genre": "food",
       "entryURL": "https://www.biscuit.or.jp/campaign.html",
+      "imageURL": null
+    },
+    {
+      "id": "creativevillage-christmas-2026",
+      "organiser": "CREATIVE VILLAGE",
+      "name": "クリスマスプレゼントキャンペーン'26",
+      "prize": "Amazonギフトカード3,000円分",
+      "prizeYenValue": 3000,
+      "winnerCount": 3,
+      "deadline": "2026-12-25T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "giftCard",
+      "entryURL": "https://www.creativevillage.ne.jp/category/news/notices/180682/",
+      "imageURL": null
+    },
+    {
+      "id": "tokyo-np-winter-2026",
+      "organiser": "東京新聞",
+      "name": "冬のプレゼントキャンペーン 2026-2027",
+      "prize": "JTBトラベルギフト3万円分ほか",
+      "prizeYenValue": null,
+      "winnerCount": 60,
+      "deadline": "2027-01-31T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "giftCard",
+      "entryURL": "https://www.tokyo-np.co.jp/koudoku/2026huyu",
+      "imageURL": null
+    },
+    {
+      "id": "fukushima-fukuwarai-2026",
+      "organiser": "福島県",
+      "name": "福島県トップブランド米「福、笑い」プレゼントキャンペーン",
+      "prize": "福島県トップブランド米「福、笑い」",
+      "prizeYenValue": null,
+      "winnerCount": 60,
+      "deadline": "2027-01-05T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "food",
+      "entryURL": "https://f-portal.pref.fukushima.lg.jp/ja/portal/articles/detail?articleId=6b062c8b91f5c348f4d3ccd1",
+      "imageURL": null
+    },
+    {
+      "id": "zenkeijikyo-kei-quiz-2026",
+      "organiser": "全国軽自動車協会連合会",
+      "name": "軽自動車クイズキャンペーン",
+      "prize": "JCBギフトカード1,000円分",
+      "prizeYenValue": 1000,
+      "winnerCount": 100,
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "giftCard",
+      "entryURL": "https://www.zenkeijikyo.or.jp/campaign/2026/quiz/",
       "imageURL": null
     }
   ]
