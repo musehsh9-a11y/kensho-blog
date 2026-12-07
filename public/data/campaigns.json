@@ -1,61 +1,19 @@
 {
  "version": 1,
- "updatedAt": "2026-12-06T10:31:36+09:00",
+ "updatedAt": "2026-12-07T10:37:51+09:00",
  "campaigns": [
   {
-   "id": "zennoh-niigata-lelectier",
-   "organiser": "JA全農にいがた",
-   "name": "ル レクチエプレゼントキャンペーン",
-   "prize": "新潟県産 洋梨「ル レクチエ」2kg",
+   "id": "nagano-ja-oishii-2026",
+   "organiser": "長野県JA中央会",
+   "name": "長野県のおいしい！プレゼント",
+   "prize": "JA大北農産物直売所「ええっこの里」のお米加工品詰め合わせセット",
    "prizeYenValue": null,
    "winnerCount": 5,
-   "deadline": "2026-12-06T23:59:00+09:00",
+   "deadline": "2026-12-08T23:59:00+09:00",
    "entryMethod": "form",
    "formOnly": true,
    "genre": "food",
-   "entryURL": "https://www.zennoh.or.jp/nt/news/2026/111669.html",
-   "imageURL": "https://www.zennoh.or.jp/nt/shared/img/ogp.png"
-  },
-  {
-   "id": "jra-arima-fanvote",
-   "organiser": "JRA",
-   "name": "第71回有馬記念ファン投票",
-   "prize": "選べる豪華賞品セット等",
-   "prizeYenValue": null,
-   "winnerCount": 7600,
-   "deadline": "2026-12-06T23:59:00+09:00",
-   "entryMethod": "form",
-   "formOnly": true,
-   "genre": "other",
-   "entryURL": "https://arimafan-vote.com/",
-   "imageURL": "https://arimafan-vote.com/img/fbtop.jpg"
-  },
-  {
-   "id": "his-blackfriday-2026",
-   "organiser": "HIS",
-   "name": "BLACK FRIDAY2026",
-   "prize": "モアナ・サーフライダーに泊まるハワイ5日間（3泊5日）",
-   "prizeYenValue": null,
-   "winnerCount": 8,
-   "deadline": "2026-12-06T23:59:00+09:00",
-   "entryMethod": "form",
-   "formOnly": true,
-   "genre": "ticket",
-   "entryURL": "https://www.his-j.com/coupon/blackfriday_campaign.html",
-   "imageURL": null
-  },
-  {
-   "id": "ibaraki-tabeyou-624",
-   "organiser": "茨城県",
-   "name": "茨城をたべよう 第624回プレゼント企画",
-   "prize": "蔵出し焼き芋かいつか【冷凍 蔵焼き芋 紅天使1kg】",
-   "prizeYenValue": null,
-   "winnerCount": 3,
-   "deadline": "2026-12-06T23:59:00+09:00",
-   "entryMethod": "form",
-   "formOnly": true,
-   "genre": "food",
-   "entryURL": "https://www.ibaraki-shokusai.net/present",
+   "entryURL": "https://oishii.iijan.or.jp/present",
    "imageURL": null
   },
   {
@@ -85,6 +43,20 @@
    "genre": "giftCard",
    "entryURL": "https://www.gentosha.co.jp/topic/detail/033668/",
    "imageURL": "https://img.gentosha.co.jp/_topic_/261119-plus13-01.jpg?p=ogp&v=00"
+  },
+  {
+   "id": "rcc-rankinland-rice-202612",
+   "organiser": "RCC",
+   "name": "ランキンLand！ 12月4日放送分・食協 賀茂大地のお米5kg",
+   "prize": "賀茂大地のお米5kg",
+   "prizeYenValue": null,
+   "winnerCount": 5,
+   "deadline": "2026-12-10T15:59:00+09:00",
+   "entryMethod": "form",
+   "formOnly": true,
+   "genre": "food",
+   "entryURL": "https://club.rcc.jp/campaigns/1d0b98a7-9b2f-4fb8-b07d-5f0b85ba7d1d",
+   "imageURL": null
   },
   {
    "id": "ja-shiniwate-present",
@@ -129,6 +101,20 @@
    "imageURL": null
   },
   {
+   "id": "fm-nagasaki-smile-2026",
+   "organiser": "FM長崎",
+   "name": "スマイル・キャンペーン2026",
+   "prize": "ヒルトン長崎ペア宿泊券",
+   "prizeYenValue": null,
+   "winnerCount": 1,
+   "deadline": "2026-12-13T23:59:00+09:00",
+   "entryMethod": "form",
+   "formOnly": true,
+   "genre": "ticket",
+   "entryURL": "https://www.fmnagasaki.co.jp/2026/11/09/%e3%82%b9%e3%83%9e%e3%82%a4%e3%83%ab%e3%83%bb%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%9a%e3%83%bc%e3%83%b32026-%e9%96%8b%e5%82%86%ef%bc%81/",
+   "imageURL": null
+  },
+  {
    "id": "ex-endeval",
    "organiser": "エクス",
    "name": "新製品リリース記念キャンペーン",
@@ -168,6 +154,20 @@
    "formOnly": true,
    "genre": "ticket",
    "entryURL": "https://cocola.jp/12%e6%9c%88%e5%8f%b7%e3%80%80%e7%b7%8f%e5%8b%a240%e5%90%8d%e6%a7%98%e3%81%ab%e5%bd%93%e3%81%9f%e3%82%8b-%e8%aa%ad%e8%80%85%e3%83%97%e3%83%ac%e3%82%bc%e3%83%b3%e3%83%88/",
+   "imageURL": null
+  },
+  {
+   "id": "saitama-sainokuni-202612",
+   "organiser": "埼玉県",
+   "name": "「彩の国だより」令和8年12月号 クイズ＆プレゼント",
+   "prize": "COEDO瓶6本入りテイスティングセットほか",
+   "prizeYenValue": null,
+   "winnerCount": 50,
+   "deadline": "2026-12-15T23:59:00+09:00",
+   "entryMethod": "form",
+   "formOnly": true,
+   "genre": "other",
+   "entryURL": "https://www.pref.saitama.lg.jp/a0314/sainokuni/sainokuni-kensei-202612p12.html",
    "imageURL": null
   },
   {
@@ -283,6 +283,20 @@
    "imageURL": "https://www.kewpie.co.jp/assets/img/layout/share/ogimage.jpg"
   },
   {
+   "id": "hotel1899-presentclub-2026",
+   "organiser": "ホテル1899東京",
+   "name": "1899プレゼントクラブ",
+   "prize": "ホテル1899東京 ペア宿泊券",
+   "prizeYenValue": null,
+   "winnerCount": 1,
+   "deadline": "2026-12-22T10:00:00+09:00",
+   "entryMethod": "form",
+   "formOnly": true,
+   "genre": "ticket",
+   "entryURL": "https://1899.jp/1899park/",
+   "imageURL": null
+  },
+  {
    "id": "kewpie-quiz-sumisei",
    "organiser": "住友生命",
    "name": "くらしの安心＆ウェルビーイングキャンペーン",
@@ -364,6 +378,34 @@
    "formOnly": true,
    "genre": "ticket",
    "entryURL": "https://fujimaki-select.com/apply.html?id=APPLY6&bno=fb",
+   "imageURL": null
+  },
+  {
+   "id": "creativevillage-christmas-2026",
+   "organiser": "CREATIVE VILLAGE",
+   "name": "クリスマスプレゼントキャンペーン'26",
+   "prize": "Amazonギフトカード3,000円分",
+   "prizeYenValue": 3000,
+   "winnerCount": 3,
+   "deadline": "2026-12-25T23:59:00+09:00",
+   "entryMethod": "form",
+   "formOnly": true,
+   "genre": "giftCard",
+   "entryURL": "https://www.creativevillage.ne.jp/category/news/notices/180682/",
+   "imageURL": null
+  },
+  {
+   "id": "ja-sakai-comel-202612",
+   "organiser": "JA堺市",
+   "name": "コメルくんの挑戦状",
+   "prize": "ケーキハウス リバージュ 堺ふるさとお菓子詰め合わせセット",
+   "prizeYenValue": null,
+   "winnerCount": 3,
+   "deadline": "2026-12-25T23:59:00+09:00",
+   "entryMethod": "form",
+   "formOnly": true,
+   "genre": "food",
+   "entryURL": "https://www.ja-sakai.or.jp/tanken/present/",
    "imageURL": null
   },
   {
@@ -507,6 +549,34 @@
    "imageURL": null
   },
   {
+   "id": "zenkeijikyo-kei-quiz-2026",
+   "organiser": "全国軽自動車協会連合会",
+   "name": "軽自動車クイズキャンペーン",
+   "prize": "JCBギフトカード1,000円分",
+   "prizeYenValue": 1000,
+   "winnerCount": 100,
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "entryMethod": "form",
+   "formOnly": true,
+   "genre": "giftCard",
+   "entryURL": "https://www.zenkeijikyo.or.jp/campaign/2026/quiz/",
+   "imageURL": null
+  },
+  {
+   "id": "ja-imari-present-202612",
+   "organiser": "JA伊万里",
+   "name": "プレゼントコーナー 12月分",
+   "prize": "牛もつ鍋セット",
+   "prizeYenValue": null,
+   "winnerCount": 3,
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "entryMethod": "form",
+   "formOnly": true,
+   "genre": "food",
+   "entryURL": "https://jaimari.saga-ja.jp/present/",
+   "imageURL": null
+  },
+  {
    "id": "moranbon-sukiyaki-202612",
    "organiser": "モランボン",
    "name": "すき焼のたれ＆しゃぶしゃぶ プレゼントキャンペーン",
@@ -518,6 +588,20 @@
    "formOnly": true,
    "genre": "food",
    "entryURL": "https://www.moranbong.co.jp/knowenjoy/detail/12083.html",
+   "imageURL": null
+  },
+  {
+   "id": "fukushima-fukuwarai-2026",
+   "organiser": "福島県",
+   "name": "福島県トップブランド米「福、笑い」プレゼントキャンペーン",
+   "prize": "福島県トップブランド米「福、笑い」",
+   "prizeYenValue": null,
+   "winnerCount": 60,
+   "deadline": "2027-01-05T23:59:00+09:00",
+   "entryMethod": "form",
+   "formOnly": true,
+   "genre": "food",
+   "entryURL": "https://f-portal.pref.fukushima.lg.jp/ja/portal/articles/detail?articleId=6b062c8b91f5c348f4d3ccd1",
    "imageURL": null
   },
   {
@@ -549,6 +633,20 @@
    "imageURL": null
   },
   {
+   "id": "kanagawa-sagami-water-202612",
+   "organiser": "神奈川県営水道",
+   "name": "広報紙「さがみの水」プレゼントクイズ 令和8年12月号",
+   "prize": "県営水道オリジナル折りたたみシリコンボトル（700ml）",
+   "prizeYenValue": null,
+   "winnerCount": 50,
+   "deadline": "2027-01-14T23:59:00+09:00",
+   "entryMethod": "form",
+   "formOnly": true,
+   "genre": "dailyGoods",
+   "entryURL": "https://www.pref.kanagawa.jp/docs/r4a/sagami/present.html",
+   "imageURL": null
+  },
+  {
    "id": "okashi-quiz-2026",
    "organiser": "全日本菓子協会",
    "name": "お菓子クイズキャンペーン2026",
@@ -574,6 +672,20 @@
    "formOnly": true,
    "genre": "dailyGoods",
    "entryURL": "https://www.cemedine.co.jp/special/corp/campaign/c88.html",
+   "imageURL": null
+  },
+  {
+   "id": "tokyo-np-winter-2026",
+   "organiser": "東京新聞",
+   "name": "冬のプレゼントキャンペーン 2026-2027",
+   "prize": "JTBトラベルギフト3万円分ほか",
+   "prizeYenValue": null,
+   "winnerCount": 60,
+   "deadline": "2027-01-31T23:59:00+09:00",
+   "entryMethod": "form",
+   "formOnly": true,
+   "genre": "giftCard",
+   "entryURL": "https://www.tokyo-np.co.jp/koudoku/2026huyu",
    "imageURL": null
   },
   {
@@ -616,118 +728,6 @@
    "formOnly": true,
    "genre": "food",
    "entryURL": "https://www.biscuit.or.jp/campaign.html",
-   "imageURL": null
-  },
-  {
-   "id": "creativevillage-christmas-2026",
-   "organiser": "CREATIVE VILLAGE",
-   "name": "クリスマスプレゼントキャンペーン'26",
-   "prize": "Amazonギフトカード3,000円分",
-   "prizeYenValue": 3000,
-   "winnerCount": 3,
-   "deadline": "2026-12-25T23:59:00+09:00",
-   "entryMethod": "form",
-   "formOnly": true,
-   "genre": "giftCard",
-   "entryURL": "https://www.creativevillage.ne.jp/category/news/notices/180682/",
-   "imageURL": null
-  },
-  {
-   "id": "tokyo-np-winter-2026",
-   "organiser": "東京新聞",
-   "name": "冬のプレゼントキャンペーン 2026-2027",
-   "prize": "JTBトラベルギフト3万円分ほか",
-   "prizeYenValue": null,
-   "winnerCount": 60,
-   "deadline": "2027-01-31T23:59:00+09:00",
-   "entryMethod": "form",
-   "formOnly": true,
-   "genre": "giftCard",
-   "entryURL": "https://www.tokyo-np.co.jp/koudoku/2026huyu",
-   "imageURL": null
-  },
-  {
-   "id": "fukushima-fukuwarai-2026",
-   "organiser": "福島県",
-   "name": "福島県トップブランド米「福、笑い」プレゼントキャンペーン",
-   "prize": "福島県トップブランド米「福、笑い」",
-   "prizeYenValue": null,
-   "winnerCount": 60,
-   "deadline": "2027-01-05T23:59:00+09:00",
-   "entryMethod": "form",
-   "formOnly": true,
-   "genre": "food",
-   "entryURL": "https://f-portal.pref.fukushima.lg.jp/ja/portal/articles/detail?articleId=6b062c8b91f5c348f4d3ccd1",
-   "imageURL": null
-  },
-  {
-   "id": "zenkeijikyo-kei-quiz-2026",
-   "organiser": "全国軽自動車協会連合会",
-   "name": "軽自動車クイズキャンペーン",
-   "prize": "JCBギフトカード1,000円分",
-   "prizeYenValue": 1000,
-   "winnerCount": 100,
-   "deadline": "2026-12-31T23:59:00+09:00",
-   "entryMethod": "form",
-   "formOnly": true,
-   "genre": "giftCard",
-   "entryURL": "https://www.zenkeijikyo.or.jp/campaign/2026/quiz/",
-   "imageURL": null
-  },
-  {
-   "id": "saitama-sainokuni-202612",
-   "organiser": "埼玉県",
-   "name": "「彩の国だより」令和8年12月号 クイズ＆プレゼント",
-   "prize": "COEDO瓶6本入りテイスティングセットほか",
-   "prizeYenValue": null,
-   "winnerCount": 50,
-   "deadline": "2026-12-15T23:59:00+09:00",
-   "entryMethod": "form",
-   "formOnly": true,
-   "genre": "other",
-   "entryURL": "https://www.pref.saitama.lg.jp/a0314/sainokuni/sainokuni-kensei-202612p12.html",
-   "imageURL": null
-  },
-  {
-   "id": "kanagawa-sagami-water-202612",
-   "organiser": "神奈川県営水道",
-   "name": "広報紙「さがみの水」プレゼントクイズ 令和8年12月号",
-   "prize": "県営水道オリジナル折りたたみシリコンボトル（700ml）",
-   "prizeYenValue": null,
-   "winnerCount": 50,
-   "deadline": "2027-01-14T23:59:00+09:00",
-   "entryMethod": "form",
-   "formOnly": true,
-   "genre": "dailyGoods",
-   "entryURL": "https://www.pref.kanagawa.jp/docs/r4a/sagami/present.html",
-   "imageURL": null
-  },
-  {
-   "id": "ja-imari-present-202612",
-   "organiser": "JA伊万里",
-   "name": "プレゼントコーナー 12月分",
-   "prize": "牛もつ鍋セット",
-   "prizeYenValue": null,
-   "winnerCount": 3,
-   "deadline": "2026-12-31T23:59:00+09:00",
-   "entryMethod": "form",
-   "formOnly": true,
-   "genre": "food",
-   "entryURL": "https://jaimari.saga-ja.jp/present/",
-   "imageURL": null
-  },
-  {
-   "id": "fm-nagasaki-smile-2026",
-   "organiser": "FM長崎",
-   "name": "スマイル・キャンペーン2026",
-   "prize": "ヒルトン長崎ペア宿泊券",
-   "prizeYenValue": null,
-   "winnerCount": 1,
-   "deadline": "2026-12-13T23:59:00+09:00",
-   "entryMethod": "form",
-   "formOnly": true,
-   "genre": "ticket",
-   "entryURL": "https://www.fmnagasaki.co.jp/2026/11/09/%e3%82%b9%e3%83%9e%e3%82%a4%e3%83%ab%e3%83%bb%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%9a%e3%83%bc%e3%83%b32026-%e9%96%8b%e5%82%86%ef%bc%81/",
    "imageURL": null
   }
  ]
