@@ -1,7 +1,1289 @@
 {
   "week": "2026-12-08",
-  "generated_at": "2026-12-03T17:14:50+09:00",
+  "generated_at": "2026-12-08T13:16:49+09:00",
   "products": [
+    {
+      "id": "familymart-0616003",
+      "chain": "familymart",
+      "name": "2種のタレで味わう豚焼肉弁当（醤油ダレ・塩ダレ）",
+      "category": "お弁当",
+      "price_base": 554,
+      "price_tax_incl": 598,
+      "regions": [
+        "北海道",
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "九州",
+        "沖縄"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/0616003.jpg",
+      "source_url": "https://www.family.co.jp/goods/obento/0616003.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "コクのある醤油ダレとごま油が香る塩ダレの2種類のタレで豚焼肉を味わうお弁当です。 ※宮崎県、鹿児島県では取り扱いがございません。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-0736213",
+      "chain": "familymart",
+      "name": "5種チーズのコク！濃厚チーズドリア",
+      "category": "お弁当",
+      "price_base": 499,
+      "price_tax_incl": 538,
+      "regions": [
+        "北海道",
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/0736213.jpg",
+      "source_url": "https://www.family.co.jp/goods/obento/0736213.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "5種のチーズ（ゴーダ、モッツァレラ、ステッペン、チェダー、パルメザン）を使用し、焼き上げたコク深い味わいのチーズドリアです。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-0812405",
+      "chain": "familymart",
+      "name": "【「BE:FIRST」コラボ】コク旨味噌油そば",
+      "category": "そば・うどん・中華めん",
+      "price_base": 599,
+      "price_tax_incl": 646,
+      "regions": [
+        "北海道",
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州",
+        "沖縄"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/0812405.jpg",
+      "source_url": "https://www.family.co.jp/goods/noodle/0812405.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "ファミリーマートのクリスマスアンバサダー「BE:FIRST」とのコラボ麺です。SHUNTOさんが監修しました。2種類の米味噌をベースに、豚骨を加えた、旨み豊かな一杯です。にんにくのアクセントをきかせ、肉みそやフライドオニオン、青ねぎ、メンマ、もやしをトッピングしました。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-1940619",
+      "chain": "familymart",
+      "name": "【ファミマがチョコだらけ！】冷やして食べるしっとり食感のチョコバウム",
+      "category": "デザート",
+      "price_base": 202,
+      "price_tax_incl": 218,
+      "regions": [
+        "北海道",
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州",
+        "沖縄"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/1940619.jpg",
+      "source_url": "https://www.family.co.jp/goods/dessert/1940619.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "しっとりと丁寧に焼き上げたチョコバウム生地に、チョココーティングを合わせた、しっとり食感とチョコの味わいを楽しめるバウムです。 ［数量限定］",
+      "kcal": null
+    },
+    {
+      "id": "familymart-0817073",
+      "chain": "familymart",
+      "name": "【中国・四国】高知県産ニラ使用 ニラと玉子の旨辛ラーメン",
+      "category": "そば・うどん・中華めん",
+      "price_base": 517,
+      "price_tax_incl": 558,
+      "regions": [
+        "中国・四国"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/0817073.jpg",
+      "source_url": "https://www.family.co.jp/goods/noodle/0817073.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "唐辛子やにんにく、豚ひき肉を合わせた鶏がらスープに、たまごあんとニラを盛り付けた旨辛ラーメンです。 ※山口県の一部店舗では取り扱いがございません。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-1531749",
+      "chain": "familymart",
+      "name": "【中国・四国】［店舗スタッフ発案］レモンとミルクのホイップコロネ（瀬戸内産レモン）",
+      "category": "パン",
+      "price_base": 165,
+      "price_tax_incl": 178,
+      "regions": [
+        "中国・四国"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/1531749.jpg",
+      "source_url": "https://www.family.co.jp/goods/bread/1531749.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "ファミマ店舗スタッフ発案！「ホイップクリームパン」の中国・四国エリア代表商品です。 瀬戸内産レモンの果汁入りクリームとミルク感のあるホイップクリームをコロネ生地に詰めました。 ※山口県の一部店舗では取り扱いがございません。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-0817011",
+      "chain": "familymart",
+      "name": "【九州】ふわもち麺と牛肉の旨み 大盛肉うどん",
+      "category": "そば・うどん・中華めん",
+      "price_base": 554,
+      "price_tax_incl": 598,
+      "regions": [
+        "九州"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/0817011.jpg",
+      "source_url": "https://www.family.co.jp/goods/noodle/0817011.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "ふんわりもっちり食感の麺に、醤油や砂糖で甘辛く味付けした牛肉・玉ねぎ・ねぎの炒め煮を合わせた、大盛り仕立てのうどんです。 ※宮崎県、鹿児島県では取り扱いがございません。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-1530117",
+      "chain": "familymart",
+      "name": "【九州の一部】［店舗スタッフ発案］ボルガホイップパン",
+      "category": "パン",
+      "price_base": 139,
+      "price_tax_incl": 150,
+      "regions": [
+        "九州"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/1530117.jpg",
+      "source_url": "https://www.family.co.jp/goods/bread/1530117.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "ファミマ店舗スタッフ発案！「ホイップクリームパン」の九州エリア代表商品です。 ふんわりとした生地に甘いケーキ生地をかけて焼き上げ、大阿蘇牛乳入りのミルクホイップを絞りました。 ※山口県の一部店舗、宮崎県、鹿児島県では取り扱いがございません。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-1538014",
+      "chain": "familymart",
+      "name": "【北海道・東北の一部】［店舗スタッフ発案］ホイップたーっぷりごほうびパン",
+      "category": "パン",
+      "price_base": 156,
+      "price_tax_incl": 168,
+      "regions": [
+        "北海道",
+        "東北"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/1538014.jpg",
+      "source_url": "https://www.family.co.jp/goods/bread/1538014.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "ファミマ店舗スタッフ発案！「ホイップクリームパン」の北海道・東北エリア代表商品です。 白くやわらかな生地にコク深いミルク味のホイップクリームをたっぷり詰めました。頑張った日もそうでない日も楽しめるごほうびパンです。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-1536942",
+      "chain": "familymart",
+      "name": "【宮崎県・鹿児島県】［店舗スタッフ発案］カフェホイップパン",
+      "category": "パン",
+      "price_base": 165,
+      "price_tax_incl": 178,
+      "regions": [
+        "九州"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/1536942.jpg",
+      "source_url": "https://www.family.co.jp/goods/bread/1536942.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "ファミマ店舗スタッフ発案！「ホイップクリームパン」の南九州エリア代表商品です。 コーヒー風味の生地にコーヒー風味クリームとカフェホイップを包み、粉糖をふって仕上げました。 ※宮崎県、鹿児島県での取り扱いです。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-0912822",
+      "chain": "familymart",
+      "name": "【東京都の一部・神奈川県の一部】プルドポークのトーストサンド メキシカンスパイスソース",
+      "category": "サンドイッチ・ロールパン・バーガー",
+      "price_base": 462,
+      "price_tax_incl": 498,
+      "regions": [
+        "関東"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/0912822.jpg",
+      "source_url": "https://www.family.co.jp/goods/sandwich/0912822.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "プルドポークを使用したスパイシーなトーストサンドです。プルドポーク、レッドキドニー煮、チェダーチーズ、メキシカンスパイス、紫キャベツマリネをサンドしました。 ※東京都（港区、渋谷区、新宿区、千代田区、中央区、品川区、文京区、豊島区、目黒区） 、神奈川県（横浜市西区、中区、神奈川区、川崎市川崎区）での取り扱いです。",
+      "kcal": 267
+    },
+    {
+      "id": "familymart-1163056",
+      "chain": "familymart",
+      "name": "【東京都の一部・神奈川県の一部】雑穀のタコライス（バラエティーパック）",
+      "category": "チルド惣菜",
+      "price_base": 600,
+      "price_tax_incl": 648,
+      "regions": [
+        "関東"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/1163056.jpg",
+      "source_url": "https://www.family.co.jp/goods/sidedishes/1163056.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "タコライスをイメージした商品です。雑穀、タコミート、サワーチーズソース、サルサソース、2種のチーズ、アボカド、パクチーなどの彩りの良い食材を楽しめます。食物繊維が9.7g摂れる商品です。 ※東京都（港区、渋谷区、新宿区、千代田区、中央区、品川区、文京区、豊島区、目黒区）、神奈川県（横浜市西区、中区、神奈川区、川崎市川崎区）での取り扱いです。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-0414975",
+      "chain": "familymart",
+      "name": "【東北】津軽味噌 豚みそ",
+      "category": "おむすび",
+      "price_base": 156,
+      "price_tax_incl": 168,
+      "regions": [
+        "東北"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/0414975.jpg",
+      "source_url": "https://www.family.co.jp/goods/omusubi/0414975.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "ダイスカットにした豚肉をすっきりとした味わいの米味噌である「かねさ味噌」やしょうゆ、みりんなどと炒めた豚みそのおむすびです。 ※新潟県の一部では取り扱いがございません。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-1534436",
+      "chain": "familymart",
+      "name": "【東北の一部・関東の一部】［店舗スタッフ発案］クリームあふれるたっぷりホイップパン",
+      "category": "パン",
+      "price_base": 165,
+      "price_tax_incl": 178,
+      "regions": [
+        "東北",
+        "関東"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/1534436.jpg",
+      "source_url": "https://www.family.co.jp/goods/bread/1534436.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "ファミマ店舗スタッフ発案！「ホイップクリームパン」の新潟・北関東エリア代表商品です。 ふんわり焼き上げた丸いパンにあふれるほどのホイップクリームとバニラカスタードクリームを入れました。 ※新潟県、栃木県、群馬県、茨城県、埼玉県、千葉県での取り扱いです。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-0615228",
+      "chain": "familymart",
+      "name": "【東海】ごはん250g！洋食ミックス弁当",
+      "category": "お弁当",
+      "price_base": 675,
+      "price_tax_incl": 729,
+      "regions": [
+        "東海"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/0615228.jpg",
+      "source_url": "https://www.family.co.jp/goods/obento/0615228.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "チキンカツやコロッケ、ハンバーグ、ミートボールなどをトッピングし、複数のおかずを楽しめるボリューム感のあるお弁当です。 ※静岡県の一部では取り扱いがございません。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-0920124",
+      "chain": "familymart",
+      "name": "【東海】ミートソースのパングラタン",
+      "category": "サンドイッチ・ロールパン・バーガー",
+      "price_base": 341,
+      "price_tax_incl": 368,
+      "regions": [
+        "東海"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/0920124.jpg",
+      "source_url": "https://www.family.co.jp/goods/sandwich/0920124.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "バターの風味豊かに香ばしく焼き上げたパンの耳に、コク深いミートソースとホワイトソース、チーズをトッピングして焼き上げました。 ※静岡県の一部では取り扱いがございません。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-0415538",
+      "chain": "familymart",
+      "name": "【東海】手巻 たらこマヨネーズ",
+      "category": "おむすび",
+      "price_base": 209,
+      "price_tax_incl": 225,
+      "regions": [
+        "東海"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/0415538.jpg",
+      "source_url": "https://www.family.co.jp/goods/omusubi/0415538.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "粒感のあるたらこを卵黄のコクのあるマヨネーズと合わせたたらこマヨネーズを具にした手巻おむすびです。 ※静岡県の一部、三重県の一部では取り扱いがございません。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-1215748",
+      "chain": "familymart",
+      "name": "【東海・北陸】高リコピントマトとポテトサラダ",
+      "category": "サラダ",
+      "price_base": 258,
+      "price_tax_incl": 278,
+      "regions": [
+        "東海",
+        "北陸"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/1215748.jpg",
+      "source_url": "https://www.family.co.jp/goods/salad/1215748.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "名古屋の喫茶店などでよくみられる、高リコピントマト、ポテトサラダ、きゅうり、サニーレタス、千切りキャベツを使用したバランスの良いサラダです。ごまドレッシング付きです。 ※静岡県（東部）では取り扱いがございません。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-1530766",
+      "chain": "familymart",
+      "name": "【東海・北陸】［店舗スタッフ発案］甘酸っぱさ広がるレモンホイップコロネ",
+      "category": "パン",
+      "price_base": 165,
+      "price_tax_incl": 178,
+      "regions": [
+        "東海",
+        "北陸"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/1530766.jpg",
+      "source_url": "https://www.family.co.jp/goods/bread/1530766.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "ファミマ店舗スタッフ発案！「ホイップクリームパン」の東海・北陸エリア代表商品です。 デニッシュ生地の表面をレモン風味のチョコでコーティングし、中にレモン風味のホイップクリームを詰めました。甘酸っぱいレモンの香りと味わいを楽しめるコロネです。 ※静岡県の一部店舗、三重県の一部店舗、和歌山県の一部店舗では取り扱いがございません。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-1534924",
+      "chain": "familymart",
+      "name": "【沖縄】［店舗スタッフ発案］シークワーサーホイップクリームパン",
+      "category": "パン",
+      "price_base": 232,
+      "price_tax_incl": 250,
+      "regions": [
+        "沖縄"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/1534924.jpg",
+      "source_url": "https://www.family.co.jp/goods/bread/1534924.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "ファミマ店舗スタッフ発案！「ホイップクリームパン」の沖縄エリア代表商品です。 沖縄県産シークワーサー果汁入りのカスタークリームとレモンピールを包み込んで焼き上げ、仕上げに沖縄県産シークワーサー果汁入りホイップクリームを注入しました。爽やかな酸味とやさしい甘さが楽しめます。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-0411028",
+      "chain": "familymart",
+      "name": "【関東の一部】もち麦・スーパー大麦入り 梅ひじき",
+      "category": "おむすび",
+      "price_base": 184,
+      "price_tax_incl": 198,
+      "regions": [
+        "関東"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/0411028.jpg",
+      "source_url": "https://www.family.co.jp/goods/omusubi/0411028.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "もち麦とスーパー大麦、しそ風味のひじき、カリカリ梅を使用した食感の違いや彩りを楽しめる混ぜ飯おむすびです。 ※東京都の一部店舗、神奈川県の一部店舗での取り扱いです。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-0411110",
+      "chain": "familymart",
+      "name": "【関東の一部】大きなおむすび まいたけ五目ごはん",
+      "category": "おむすび",
+      "price_base": 276,
+      "price_tax_incl": 298,
+      "regions": [
+        "関東"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/0411110.jpg",
+      "source_url": "https://www.family.co.jp/goods/omusubi/0411110.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "まいたけ、ごぼう、にんじんダイス、油揚げを混ぜ具に使用した食感を楽しめる混ぜ飯おむすびです。 ※茨城県、栃木県、群馬県、埼玉県、千葉県、東京都の一部、神奈川県の一部店舗での取り扱いです。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-1023077",
+      "chain": "familymart",
+      "name": "【関東の一部】野菜の旨味！ もつ煮",
+      "category": "スープ・グラタン・お好み焼き",
+      "price_base": 369,
+      "price_tax_incl": 398,
+      "regions": [
+        "関東"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/1023077.jpg",
+      "source_url": "https://www.family.co.jp/goods/deli/1023077.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "具材感のあるもつ煮です。野菜の煮汁を使用した旨みを感じるスープです。旨みのあるスープと相性のいい豆腐、こんにゃく、人参大根煮をトッピングしました。 ※関東の一部店舗での取り扱いです。",
+      "kcal": 169
+    },
+    {
+      "id": "familymart-1534467",
+      "chain": "familymart",
+      "name": "【関東の一部】［店舗スタッフ発案］ザクザク！ダブル食感クッキーデニッシュ（ホイップクリーム）",
+      "category": "パン",
+      "price_base": 160,
+      "price_tax_incl": 172,
+      "regions": [
+        "関東"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/1534467.jpg",
+      "source_url": "https://www.family.co.jp/goods/bread/1534467.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "ファミマ店舗スタッフ発案！「ホイップクリームパン」の南関東エリア代表商品です。 ザラメをトッピングしたクッキー生地とデニッシュ生地で、ホイップクリームをサンドしました。クッキーとデニッシュの2つの食感を楽しめます。 ※東京都、神奈川県、山梨県、長野県、静岡県（一部店舗）での取り扱いです。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-0920148",
+      "chain": "familymart",
+      "name": "【関東・東海・関西】石窯パリジャンサーモン&クリームチーズ",
+      "category": "サンドイッチ・ロールパン・バーガー",
+      "price_base": 406,
+      "price_tax_incl": 438,
+      "regions": [
+        "関東",
+        "東海",
+        "関西"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/0920148.jpg",
+      "source_url": "https://www.family.co.jp/goods/sandwich/0920148.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "石窯で焼いたパリジャンにサーモン、クリームチーズ、レタス、紫玉ねぎ、バジルマヨソースなどを挟んだ食べごたえのあるサンドイッチです。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-0826495",
+      "chain": "familymart",
+      "name": "【関西】大盛 牛肉のすき焼き風パスタ",
+      "category": "パスタ",
+      "price_base": 554,
+      "price_tax_incl": 598,
+      "regions": [
+        "関西"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/0826495.jpg",
+      "source_url": "https://www.family.co.jp/goods/pasta/0826495.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "すき焼き風に味付けをしたパスタに、牛肉玉ねぎ炒め煮、きざみのり、一味唐辛子などを合わせました。 ※和歌山県の一部では取り扱いがございません。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-1531770",
+      "chain": "familymart",
+      "name": "【関西】［店舗スタッフ発案］クリームとホイップの揚げパン",
+      "category": "パン",
+      "price_base": 167,
+      "price_tax_incl": 180,
+      "regions": [
+        "関西"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/1531770.jpg",
+      "source_url": "https://www.family.co.jp/goods/bread/1531770.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "ファミマ店舗スタッフ発案！「ホイップクリームパン」の関西エリア代表商品です。 砂糖をまぶした揚げパンにカスタードクリームとホイップクリームをサンドしました。 ※和歌山県の一部店舗、三重県の一部店舗では取り扱いがございません。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-1940114",
+      "chain": "familymart",
+      "name": "いちごのショートケーキ",
+      "category": "デザート",
+      "price_base": 482,
+      "price_tax_incl": 520,
+      "regions": [
+        "北海道",
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/1940114.jpg",
+      "source_url": "https://www.family.co.jp/goods/dessert/1940114.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "ふんわりとしたスポンジに口どけの良いホイップクリーム、甘酸っぱいいちごソース＆いちごダイスを重ね、生のいちご１/2個をのせたショートケーキです。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-1510539",
+      "chain": "familymart",
+      "name": "くるみ&チーズフランス3個入",
+      "category": "パン",
+      "price_base": 186,
+      "price_tax_incl": 200,
+      "regions": [
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/1510539.jpg",
+      "source_url": "https://www.family.co.jp/goods/bread/1510539.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "くるみを練りこんだ生地に、チーズクリームを包み焼き上げたフランスパンの3個入リです。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-1530728",
+      "chain": "familymart",
+      "name": "じゅわとろメープルメロンパン",
+      "category": "パン",
+      "price_base": 165,
+      "price_tax_incl": 178,
+      "regions": [
+        "北海道",
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/1530728.jpg",
+      "source_url": "https://www.family.co.jp/goods/bread/1530728.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "メープルフィリングを包んだメロンパンを焼き上げ、さらにメープルソースを入れました。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-3522110",
+      "chain": "familymart",
+      "name": "もちっと生地のチーズさつまいももち",
+      "category": "冷凍食品",
+      "price_base": 318,
+      "price_tax_incl": 343,
+      "regions": [
+        "北海道",
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州",
+        "沖縄"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/3522110.jpg",
+      "source_url": "https://www.family.co.jp/goods/frozen_foods/3522110.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "チーズフィリングを包み込んだ、さつまいもの甘みが口いっぱいに広がるもっちり食感のいももちです。おやつ、デザートにもピッタリな一品です。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-0411165",
+      "chain": "familymart",
+      "name": "もち麦入り 野沢菜こんぶ",
+      "category": "おむすび",
+      "price_base": 156,
+      "price_tax_incl": 168,
+      "regions": [
+        "東北",
+        "関東",
+        "関西",
+        "中国・四国",
+        "九州"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/0411165.jpg",
+      "source_url": "https://www.family.co.jp/goods/omusubi/0411165.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "もち麦入りごはんに、野沢菜、昆布を混ぜ込んだおむすびです。 ※静岡県の一部では取り扱いがございません。",
+      "kcal": 170
+    },
+    {
+      "id": "familymart-4912729",
+      "chain": "familymart",
+      "name": "カルビー ポテトチップス 濃密ハニーマスタード味",
+      "category": "お菓子",
+      "price_base": 184,
+      "price_tax_incl": 198,
+      "regions": [
+        "北海道",
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州",
+        "沖縄"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/4912729.jpg",
+      "source_url": "https://www.family.co.jp/goods/snack/4912729.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "はちみつの甘みとマスタードのほどよい刺激がクセになる味わいのポテトチップスです。 ［ファミリーマート限定・数量限定］",
+      "kcal": null
+    },
+    {
+      "id": "familymart-0820455",
+      "chain": "familymart",
+      "name": "クラムチャウダー風スープパスタ",
+      "category": "パスタ",
+      "price_base": 510,
+      "price_tax_incl": 550,
+      "regions": [
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/0820455.jpg",
+      "source_url": "https://www.family.co.jp/goods/pasta/0820455.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "あさりの旨みが溶け込んだクラムチャウダー風スープパスタです。",
+      "kcal": 466
+    },
+    {
+      "id": "familymart-1212631",
+      "chain": "familymart",
+      "name": "コブサラダ",
+      "category": "サラダ",
+      "price_base": 398,
+      "price_tax_incl": 429,
+      "regions": [
+        "関東",
+        "東海",
+        "北陸",
+        "関西"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/1212631.jpg",
+      "source_url": "https://www.family.co.jp/goods/salad/1212631.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "グリルチキン、きゅうり、コーン、赤パプリカ、紫キャベツをトッピングしたコブサラダです。マヨソースやケチャップをベースにしたコブドレッシング付きです。 ※山梨県の一部、長野県では取り扱いがございません。",
+      "kcal": 123
+    },
+    {
+      "id": "familymart-0411103",
+      "chain": "familymart",
+      "name": "サンドおむすび 炙り牛カルビと玉子焼き",
+      "category": "おむすび",
+      "price_base": 369,
+      "price_tax_incl": 398,
+      "regions": [
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "沖縄"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/0411103.jpg",
+      "source_url": "https://www.family.co.jp/goods/omusubi/0411103.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "牛焼肉と玉ねぎ炒めを合わせ、たまご焼とマヨネーズと一緒にサンドしたおむすびです。",
+      "kcal": 327
+    },
+    {
+      "id": "familymart-1160994",
+      "chain": "familymart",
+      "name": "シュウマイ&春巻き",
+      "category": "チルド惣菜",
+      "price_base": 397,
+      "price_tax_incl": 428,
+      "regions": [
+        "北海道",
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/1160994.jpg",
+      "source_url": "https://www.family.co.jp/goods/sidedishes/1160994.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "玉ねぎとたけのこの食感とお肉の旨みが特徴の肉シュウマイ2個と、キャベツやたけのこ、にんじん、春雨等が入った春巻き3個を組み合わせた惣菜です。お好みで醤油を付けてお召し上がりください。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-0920186",
+      "chain": "familymart",
+      "name": "トルティーヤ ベーコンとモッツァレラ",
+      "category": "サンドイッチ・ロールパン・バーガー",
+      "price_base": 417,
+      "price_tax_incl": 450,
+      "regions": [
+        "北海道",
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/0920186.jpg",
+      "source_url": "https://www.family.co.jp/goods/sandwich/0920186.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "キャベツ、人参、レタス、リーフなどの野菜と、ベーコン、モッツァレラ、ハム、トマトのソース、クリームペッパーマヨソースを組み合わせた彩りの良いトルティーヤです。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-1943160",
+      "chain": "familymart",
+      "name": "ピエール・エルメ アンソロジー監修 コーヒーエクレア",
+      "category": "デザート",
+      "price_base": 241,
+      "price_tax_incl": 260,
+      "regions": [
+        "北海道",
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州",
+        "沖縄"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/1943160.jpg",
+      "source_url": "https://www.family.co.jp/goods/dessert/1943160.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "「ピエール・エルメ アンソロジー」監修商品です。 重厚感のあるコーヒーの味わいを楽しめるエクレアです。上面にはコーヒーチップをトッピングし食感も楽しめます。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-1520255",
+      "chain": "familymart",
+      "name": "ベーコンオニオンポテト（ブラックペッパー）",
+      "category": "パン",
+      "price_base": 184,
+      "price_tax_incl": 198,
+      "regions": [
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/1520255.jpg",
+      "source_url": "https://www.family.co.jp/goods/bread/1520255.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "ブラックペッパー入りのポテトサラダを包み、ベーコン、オニオン、マヨ、パセリをトッピングした惣菜パンです。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-1952803",
+      "chain": "familymart",
+      "name": "ライオンコーヒーワッフル",
+      "category": "デザート",
+      "price_base": 207,
+      "price_tax_incl": 223,
+      "regions": [
+        "北海道",
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/1952803.jpg",
+      "source_url": "https://www.family.co.jp/goods/dessert/1952803.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "ライオンコーヒーとコラボしたコーヒーワッフルです。高い香りと苦味、酸味のバランスの取れた風味が特徴のアラビカ種のコーヒーエキスを使用しました。 ［ファミリーマート限定］",
+      "kcal": null
+    },
+    {
+      "id": "familymart-3441107",
+      "chain": "familymart",
+      "name": "ロッテ がっつり！！バニラバー",
+      "category": "アイス",
+      "price_base": 128,
+      "price_tax_incl": 138,
+      "regions": [
+        "北海道",
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州",
+        "沖縄"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/3441107.jpg",
+      "source_url": "https://www.family.co.jp/goods/ice/3441107.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "北海道産乳原料を使用、後味すっきりした飽きのこないバニラアイスバーです。 ［ファミリーマート限定・数量限定］",
+      "kcal": null
+    },
+    {
+      "id": "familymart-1950908",
+      "chain": "familymart",
+      "name": "冷やして食べるとろけるくりーむパン ミルクティー",
+      "category": "デザート",
+      "price_base": 276,
+      "price_tax_incl": 298,
+      "regions": [
+        "北海道",
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州",
+        "沖縄"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/1950908.jpg",
+      "source_url": "https://www.family.co.jp/goods/dessert/1950908.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "八天堂の冷やして食べる、とろけるくりーむパンです。とろけるミルククリームと濃厚ミルクティークリームの二層仕立てです。 ［ファミリーマート限定］",
+      "kcal": null
+    },
+    {
+      "id": "familymart-1150872",
+      "chain": "familymart",
+      "name": "北海道産ひとくちつぶ貝",
+      "category": "チルド惣菜",
+      "price_base": 369,
+      "price_tax_incl": 398,
+      "regions": [
+        "北海道",
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/1150872.jpg",
+      "source_url": "https://www.family.co.jp/goods/sidedishes/1150872.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "北海道産のつぶ貝を食べやすいようひとくちサイズにカットしました。醤油とわさび付きです。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-0812429",
+      "chain": "familymart",
+      "name": "増量 ラーメン荘監修 ファミマの豚ラーメン",
+      "category": "そば・うどん・中華めん",
+      "price_base": 647,
+      "price_tax_incl": 698,
+      "regions": [
+        "北海道",
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州",
+        "沖縄"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/0812429.jpg",
+      "source_url": "https://www.family.co.jp/goods/noodle/0812429.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "ラーメン荘歴史を刻め監修のラーメンです。太麺に、濃厚な豚の旨みが特徴のスープを合わせた、ボリュームのある大満足の一杯です。期間限定でチャーシューのトッピングを1.5倍に増量しています。 ※宮崎県、鹿児島県では取り扱いがございません。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-0821643",
+      "chain": "familymart",
+      "name": "増量 大盛 ナポリタン",
+      "category": "パスタ",
+      "price_base": 554,
+      "price_tax_incl": 598,
+      "regions": [
+        "北海道",
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/0821643.jpg",
+      "source_url": "https://www.family.co.jp/goods/pasta/0821643.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "人気の大盛りナポリタンを期間限定で、ウィンナー1/2本を増量しています。 ※宮崎県、鹿児島県では取り扱いがございません。",
+      "kcal": 704
+    },
+    {
+      "id": "familymart-3522936",
+      "chain": "familymart",
+      "name": "完熟トマトソースで食べる ジューシーグリルチキン",
+      "category": "冷凍食品",
+      "price_base": 388,
+      "price_tax_incl": 419,
+      "regions": [
+        "北海道",
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州",
+        "沖縄"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/3522936.jpg",
+      "source_url": "https://www.family.co.jp/goods/frozen_foods/3522936.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "炙り焼きで香ばしく焼き上げた鶏もも肉に、完熟トマトソースをかけた、ジューシーなグリルチキンです。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-0510240",
+      "chain": "familymart",
+      "name": "手巻寿司 キムチ納豆&めかぶオクラ納豆",
+      "category": "お寿司",
+      "price_base": 230,
+      "price_tax_incl": 248,
+      "regions": [
+        "東北",
+        "関東",
+        "東海",
+        "関西",
+        "中国・四国",
+        "九州",
+        "沖縄"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/0510240.jpg",
+      "source_url": "https://www.family.co.jp/goods/sushi/0510240.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "1本でキムチ納豆とめかぶオクラ納豆の2種類の具材が楽しめる手巻寿司です。",
+      "kcal": 180
+    },
+    {
+      "id": "familymart-1130188",
+      "chain": "familymart",
+      "name": "明太クリームチーズのポテトサラダ",
+      "category": "チルド惣菜",
+      "price_base": 276,
+      "price_tax_incl": 298,
+      "regions": [
+        "北海道",
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州",
+        "沖縄"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/1130188.jpg",
+      "source_url": "https://www.family.co.jp/goods/sidedishes/1130188.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "明太子を練りこんだポテトサラダにクリームチーズと明太ばらこをトッピングしました。おつまみにおすすめの商品です。 ※本品に使用しているチーズの66%がクリームチーズです。 ※宮崎県、鹿児島県では取り扱いがございません。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-1032550",
+      "chain": "familymart",
+      "name": "明太子の旨味広がる明太もちチーズグラタン",
+      "category": "スープ・グラタン・お好み焼き",
+      "price_base": 499,
+      "price_tax_incl": 538,
+      "regions": [
+        "北海道",
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州",
+        "沖縄"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/1032550.jpg",
+      "source_url": "https://www.family.co.jp/goods/deli/1032550.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "旨み広がる明太ソース、2種のチーズ（ゴーダ、モッツァレラ）、もちをトッピングし焼き上げたグラタンです。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-1130195",
+      "chain": "familymart",
+      "name": "梅おかかで食べる蒸し鶏ときゅうりの梅和え",
+      "category": "チルド惣菜",
+      "price_base": 276,
+      "price_tax_incl": 298,
+      "regions": [
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/1130195.jpg",
+      "source_url": "https://www.family.co.jp/goods/sidedishes/1130195.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "しその風味がある梅おかかをトッピングした蒸し鶏ときゅうりの梅和えです。 ※宮崎県、鹿児島県では取り扱いがございません。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-3452127",
+      "chain": "familymart",
+      "name": "森永製菓 Wチーズケーキアイス",
+      "category": "アイス",
+      "price_base": 306,
+      "price_tax_incl": 330,
+      "regions": [
+        "北海道",
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州",
+        "沖縄"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/3452127.jpg",
+      "source_url": "https://www.family.co.jp/goods/ice/3452127.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "ベイクドチーズケーキ味＆レアチーズケーキ味の2種類の味わいが楽しめる本格デザートアイスです。天面と底面にクッキークランチを入れることで、クッキークランチの食感も楽しめます。 ［ファミリーマート限定・数量限定］",
+      "kcal": null
+    },
+    {
+      "id": "familymart-0240437",
+      "chain": "familymart",
+      "name": "極旨 黒豚まん焦がし醤油",
+      "category": "中華まん",
+      "price_base": 232,
+      "price_tax_incl": 250,
+      "regions": [
+        "北海道",
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州",
+        "沖縄"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/0240437.jpg",
+      "source_url": "https://www.family.co.jp/goods/chukaman/0240437.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "国産黒豚100%を使用しています。粗挽き肉のゴロっとした肉の食感と玉ねぎの甘みが特徴の中華まんです。中心には焦がし醤油の香ばしさを感じるソースを入れました。 ［数量限定］",
+      "kcal": 274
+    },
+    {
+      "id": "familymart-3522172",
+      "chain": "familymart",
+      "name": "紹興酒と豆板醤のコク きくらげ玉子炒め",
+      "category": "冷凍食品",
+      "price_base": 399,
+      "price_tax_incl": 430,
+      "regions": [
+        "北海道",
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州",
+        "沖縄"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/3522172.jpg",
+      "source_url": "https://www.family.co.jp/goods/frozen_foods/3522172.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "たまご炒めと食感の良いきくらげに、紹興酒の芳醇な香りとほのかな甘みをきかせた特製タレを合わせた商品です。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-0821667",
+      "chain": "familymart",
+      "name": "肉の旨み ミートソース",
+      "category": "パスタ",
+      "price_base": 462,
+      "price_tax_incl": 498,
+      "regions": [
+        "北海道",
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/0821667.jpg",
+      "source_url": "https://www.family.co.jp/goods/pasta/0821667.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "デミグラスソースとトマトのバランスにこだわったミートソースです。パセリフレークをトッピングしています。",
+      "kcal": 496
+    },
+    {
+      "id": "familymart-2110226",
+      "chain": "familymart",
+      "name": "豆腐スティック焼きがんも",
+      "category": "チルド惣菜",
+      "price_base": 190,
+      "price_tax_incl": 205,
+      "regions": [
+        "北海道",
+        "東北",
+        "関東",
+        "東海"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/2110226.jpg",
+      "source_url": "https://www.family.co.jp/goods/sidedishes/2110226.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "1本で植物性たんぱく質が11.6g摂取できます。きくらげ・しいたけ・ごぼう・玉ねぎ・人参の5種の具材が入ったワンハンドのおかず豆腐スティックです。 ※静岡県の一部では取り扱いがございません。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-3819586",
+      "chain": "familymart",
+      "name": "野菜たっぷりタンメン",
+      "category": "加工食品",
+      "price_base": 221,
+      "price_tax_incl": 238,
+      "regions": [
+        "北海道",
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州",
+        "沖縄"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/3819586.jpg",
+      "source_url": "https://www.family.co.jp/goods/processed_foods/3819586.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "チキンとポークをベースにペッパーがきいた王道な味わいの野菜タンメンです。しっかりとした硬さのあるノンフライ麺にキャベツ、ニラ、人参、きくらげがたっぷり入っているのが特徴です。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-1063509",
+      "chain": "familymart",
+      "name": "鉄板手焼きのお好み焼",
+      "category": "スープ・グラタン・お好み焼き",
+      "price_base": 398,
+      "price_tax_incl": 429,
+      "regions": [
+        "北海道",
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/1063509.jpg",
+      "source_url": "https://www.family.co.jp/goods/deli/1063509.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "かつおだしの風味がきいたふっくら食感の生地にソース、マヨソース、かつお節をトッピングしました。",
+      "kcal": null
+    },
+    {
+      "id": "familymart-0410328",
+      "chain": "familymart",
+      "name": "青磯海苔 牛しぐれごぼう",
+      "category": "おむすび",
+      "price_base": 221,
+      "price_tax_incl": 238,
+      "regions": [
+        "北海道",
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/0410328.jpg",
+      "source_url": "https://www.family.co.jp/goods/omusubi/0410328.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "牛肉とごぼうを甘辛く味付けした牛しぐれごぼうのおむすびです。",
+      "kcal": 193
+    },
+    {
+      "id": "familymart-1161090",
+      "chain": "familymart",
+      "name": "鶏そぼろあんかけ揚げ出し豆腐",
+      "category": "チルド惣菜",
+      "price_base": 369,
+      "price_tax_incl": 398,
+      "regions": [
+        "北海道",
+        "東北",
+        "関東",
+        "東海",
+        "北陸",
+        "関西",
+        "中国・四国",
+        "九州"
+      ],
+      "image_url": "https://www.family.co.jp/content/dam/family/goods/1161090.jpg",
+      "source_url": "https://www.family.co.jp/goods/sidedishes/1161090.html",
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "description": "鶏やかつおのだし、大根おろしなどを合わせた優しい味わいのそぼろあんかけを揚げ出し豆腐にかけました。",
+      "kcal": null
+    },
     {
       "id": "lawson-1534958-2",
       "chain": "lawson",
@@ -54,6 +1336,210 @@
       "source_url": "https://www.lawson.co.jp/lab/uchicafe/art/1534958_4787.html"
     },
     {
+      "id": "lawson-1534445-4",
+      "chain": "lawson",
+      "name": "おやつカンパニー ベビースタードデカイラーメン 限界突破系の背脂マヨ七味風味70ｇ",
+      "category": null,
+      "price_base": null,
+      "price_tax_incl": 162,
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "regions": [
+        "全国"
+      ],
+      "kcal": null,
+      "description": "背徳フェアに合わせて罪深い旨さあふれるスナックをローソン限定発売！豚骨醤油と背脂、マヨネーズと七味の風味が後を引く！",
+      "image_url": "https://www.lawson.co.jp/lab/tsuushin/art/__icsFiles/afieldfile/2026/11/27/261208_babystar.jpg",
+      "source_url": "https://www.lawson.co.jp/lab/tsuushin/art/1534445_4659.html"
+    },
+    {
+      "id": "lawson-1534355-3",
+      "chain": "lawson",
+      "name": "もっちチョコパン",
+      "category": null,
+      "price_base": null,
+      "price_tax_incl": 138,
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "regions": [
+        "全国"
+      ],
+      "kcal": null,
+      "description": "もっちり生地とチョコの組合せが人気の定番商品。チョコチップ入りの生地にチョコクリームを折り込み、チョコを存分に味わえる仕様です。",
+      "image_url": "https://www.lawson.co.jp/lab/tsuushin/art/__icsFiles/afieldfile/2026/11/12/261208_p47_mocchichokopan_i_800_600.jpg",
+      "source_url": "https://www.lawson.co.jp/lab/tsuushin/art/1534355_4659.html"
+    },
+    {
+      "id": "lawson-1534355-2",
+      "chain": "lawson",
+      "name": "カルビー ポテトチップス たべサクやみつきチーズ味/たべザクピリッと旨辛チリ味 各56g",
+      "category": null,
+      "price_base": null,
+      "price_tax_incl": 208,
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "regions": [
+        "全国"
+      ],
+      "kcal": null,
+      "description": "食感が楽しめる、ローソン限定のポテトチップス。サクサク食感のやみつきチーズ味と厚切りザクザク食感の旨辛チリ味の同時発売です。",
+      "image_url": "https://www.lawson.co.jp/lab/tsuushin/art/__icsFiles/afieldfile/2026/12/02/261208_tabezaku_umakara.jpg",
+      "source_url": "https://www.lawson.co.jp/lab/tsuushin/art/1534355_4659.html"
+    },
+    {
+      "id": "lawson-1534445-7",
+      "chain": "lawson",
+      "name": "チョコがけ しみチョココーン 48ｇ",
+      "category": null,
+      "price_base": null,
+      "price_tax_incl": 248,
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "regions": [
+        "全国"
+      ],
+      "kcal": null,
+      "description": "定番の「しみチョココーン」に甘いミルクチョコレートをかけた背徳感のある仕上がり。",
+      "image_url": "https://www.lawson.co.jp/lab/tsuushin/art/__icsFiles/afieldfile/2026/11/17/261208_shimi_choco_corn.jpg",
+      "source_url": "https://www.lawson.co.jp/lab/tsuushin/art/1534445_4659.html"
+    },
+    {
+      "id": "lawson-1534445-6",
+      "chain": "lawson",
+      "name": "中までしみてる チョコラスク 47ｇ",
+      "category": null,
+      "price_base": null,
+      "price_tax_incl": 218,
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "regions": [
+        "全国"
+      ],
+      "kcal": null,
+      "description": "ヤマザキの「ランチパック」の耳で作ったこんがりラスクに甘いミルクチョコがたっぷりしみこんだ！",
+      "image_url": "https://www.lawson.co.jp/lab/tsuushin/art/__icsFiles/afieldfile/2026/11/17/261208_chocorate_rusk.jpg",
+      "source_url": "https://www.lawson.co.jp/lab/tsuushin/art/1534445_4659.html"
+    },
+    {
+      "id": "lawson-1534445-3",
+      "chain": "lawson",
+      "name": "山芳製菓 ポテトチップス 禁断のガーリックバター味 47g",
+      "category": null,
+      "price_base": null,
+      "price_tax_incl": 214,
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "regions": [
+        "全国"
+      ],
+      "kcal": null,
+      "description": "背徳フェアに合わせて、罪な味わいのポテトチップスをローソン限定発売！濃厚しみこみ製法でガーリックとバターを圧倒的な濃厚さに！",
+      "image_url": "https://www.lawson.co.jp/lab/tsuushin/art/__icsFiles/afieldfile/2026/11/27/261208_garlic.jpg",
+      "source_url": "https://www.lawson.co.jp/lab/tsuushin/art/1534445_4659.html"
+    },
+    {
+      "id": "lawson-1534445-2",
+      "chain": "lawson",
+      "name": "明星食品 爆脂 背徳油そば",
+      "category": null,
+      "price_base": null,
+      "price_tax_incl": 324,
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "regions": [
+        "全国"
+      ],
+      "kcal": null,
+      "description": "明星のヒット商品「ぶぶか」以上のオイル量！背脂のアブラ感たっぷりのオイリーでギルティな油そばを「禁断の背徳フェア」で発売！",
+      "image_url": "https://www.lawson.co.jp/lab/tsuushin/art/__icsFiles/afieldfile/2026/12/03/myouzyou_seabura_800_600.png",
+      "source_url": "https://www.lawson.co.jp/lab/tsuushin/art/1534445_4659.html"
+    },
+    {
+      "id": "lawson-1534445-8",
+      "chain": "lawson",
+      "name": "森永製菓 ちょいかじり小枝 禁断のバターキャラメル 1本",
+      "category": null,
+      "price_base": null,
+      "price_tax_incl": 106,
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "regions": [
+        "全国"
+      ],
+      "kcal": null,
+      "description": "ホワイトチョコレートをベースにキャラメルの甘い香りとバターの濃厚な香りとコクを感じられる、食べきりサイズのチョコレート。",
+      "image_url": "https://www.lawson.co.jp/lab/tsuushin/art/__icsFiles/afieldfile/2026/11/27/261208_koeda.jpg",
+      "source_url": "https://www.lawson.co.jp/lab/tsuushin/art/1534445_4659.html"
+    },
+    {
+      "id": "lawson-1534445-5",
+      "chain": "lawson",
+      "name": "正栄食品工業 3種の背徳ミックスナッツ こってりマシマシニンニクマヨ味 36g",
+      "category": null,
+      "price_base": null,
+      "price_tax_incl": 219,
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "regions": [
+        "全国"
+      ],
+      "kcal": null,
+      "description": "ガツンと濃厚、罪深い美味しさのこってりニンニクマヨ味がやみつきになるナッツ！背徳フェア企画に合わせた、ローソン限定パッケージ！",
+      "image_url": "https://www.lawson.co.jp/lab/tsuushin/art/__icsFiles/afieldfile/2026/11/27/261208_mixnuts.jpg",
+      "source_url": "https://www.lawson.co.jp/lab/tsuushin/art/1534445_4659.html"
+    },
+    {
+      "id": "lawson-1534445-1",
+      "chain": "lawson",
+      "name": "背徳のメープル＆バター＆ミルク 180ml",
+      "category": null,
+      "price_base": null,
+      "price_tax_incl": 238,
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "regions": [
+        "全国"
+      ],
+      "kcal": null,
+      "description": "「罪悪感」をおぼえる食品の代表格、メープル×バターを組み合わせた禁断の飲料。思わず手が伸びる、背徳感満載のパッケージにも注目!?",
+      "image_url": "https://www.lawson.co.jp/lab/tsuushin/art/__icsFiles/afieldfile/2026/11/27/261208_maple.jpg",
+      "source_url": "https://www.lawson.co.jp/lab/tsuushin/art/1534445_4659.html"
+    },
+    {
+      "id": "lawson-1534355-1",
+      "chain": "lawson",
+      "name": "飲むはちみつのど飴 200g",
+      "category": null,
+      "price_base": null,
+      "price_tax_incl": 198,
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "regions": [
+        "全国"
+      ],
+      "kcal": null,
+      "description": "ロッテの「はちみつカリンのど飴」をイメージしたドリンク。国産カリンエキスと国産はちみつを使用した、冬にぴったりの飲むのど飴です。",
+      "image_url": "https://www.lawson.co.jp/lab/tsuushin/art/__icsFiles/afieldfile/2026/11/12/261208_p48_lw_lotte_ame_75r_261009_cmyk_800_600.jpg",
+      "source_url": "https://www.lawson.co.jp/lab/tsuushin/art/1534355_4659.html"
+    },
+    {
+      "id": "lawson-1534355-4",
+      "chain": "lawson",
+      "name": "香ばしいミルクフランス",
+      "category": null,
+      "price_base": null,
+      "price_tax_incl": 171,
+      "release_date": "2026-12-08",
+      "release_sequential": false,
+      "regions": [
+        "全国"
+      ],
+      "kcal": null,
+      "description": "湯捏を配合したしっとり食感で、かたさを軽減した香ばしい風味のフランスパンに、コクがありくちどけよいミルククリームを挟みました。",
+      "image_url": "https://www.lawson.co.jp/lab/tsuushin/art/__icsFiles/afieldfile/2026/11/12/261208_product_002_800_600_1.jpg",
+      "source_url": "https://www.lawson.co.jp/lab/tsuushin/art/1534355_4659.html"
+    },
+    {
       "id": "seven-106283",
       "chain": "seven",
       "name": "あおさ豆腐",
@@ -81,8 +1567,8 @@
       "release_sequential": true,
       "regions": [
         "東北",
-        "甲信越",
-        "北陸",
+        "山梨県",
+        "長野県",
         "岐阜県",
         "愛知県",
         "三重県"
@@ -2228,20 +3714,7 @@
       "release_date": "2026-12-08",
       "release_sequential": true,
       "regions": [
-        "北海道",
-        "東北",
-        "茨城県",
-        "栃木県",
-        "群馬県",
-        "埼玉県",
-        "千葉県",
-        "甲信越",
-        "北陸",
-        "近畿",
-        "中国",
-        "四国",
-        "九州",
-        "沖縄"
+        "全国"
       ],
       "kcal": 185,
       "description": "小豆島で造られた木桶醤油を使用。",
@@ -2294,20 +3767,7 @@
       "release_date": "2026-12-08",
       "release_sequential": true,
       "regions": [
-        "北海道",
-        "東北",
-        "茨城県",
-        "栃木県",
-        "群馬県",
-        "埼玉県",
-        "千葉県",
-        "甲信越",
-        "北陸",
-        "近畿",
-        "中国",
-        "四国",
-        "九州",
-        "沖縄"
+        "全国"
       ],
       "kcal": 259,
       "description": "濃厚かつさわやかなサワークリーム味のフレーバーナッツ。",
@@ -2341,20 +3801,7 @@
       "release_date": "2026-12-08",
       "release_sequential": true,
       "regions": [
-        "北海道",
-        "東北",
-        "茨城県",
-        "栃木県",
-        "群馬県",
-        "埼玉県",
-        "千葉県",
-        "甲信越",
-        "北陸",
-        "近畿",
-        "中国",
-        "四国",
-        "九州",
-        "沖縄"
+        "全国"
       ],
       "kcal": 220,
       "description": "白トリュフのオイルと塩，黒トリュフのオイルと調味料を使用したダブルのトリュフが香る、クルミ，アーモンド，カシューナッツのミックスナッツ。",
@@ -2371,20 +3818,7 @@
       "release_date": "2026-12-08",
       "release_sequential": true,
       "regions": [
-        "北海道",
-        "東北",
-        "茨城県",
-        "栃木県",
-        "群馬県",
-        "埼玉県",
-        "千葉県",
-        "甲信越",
-        "北陸",
-        "近畿",
-        "中国",
-        "四国",
-        "九州",
-        "沖縄"
+        "全国"
       ],
       "kcal": 204,
       "description": "はちみつとバターが香るハニーバターナッツ。",
@@ -2401,14 +3835,7 @@
       "release_date": "2026-12-08",
       "release_sequential": true,
       "regions": [
-        "北海道",
-        "東北",
-        "関東",
-        "甲信越",
-        "北陸",
-        "近畿",
-        "中国",
-        "四国"
+        "全国"
       ],
       "kcal": 169,
       "description": "現代人に不足しがちな鉄分を美味しく補えるナッツ＆ドライフルーツ。",
@@ -2442,14 +3869,7 @@
       "release_date": "2026-12-08",
       "release_sequential": true,
       "regions": [
-        "北海道",
-        "東北",
-        "関東",
-        "甲信越",
-        "北陸",
-        "近畿",
-        "中国",
-        "四国"
+        "全国"
       ],
       "kcal": 174,
       "description": "現代人に不足しがちな食物繊維を美味しく補えるナッツ＆ドライフルーツ。",
@@ -2466,20 +3886,7 @@
       "release_date": "2026-12-08",
       "release_sequential": true,
       "regions": [
-        "北海道",
-        "東北",
-        "茨城県",
-        "栃木県",
-        "群馬県",
-        "埼玉県",
-        "千葉県",
-        "甲信越",
-        "北陸",
-        "近畿",
-        "中国",
-        "四国",
-        "九州",
-        "沖縄"
+        "全国"
       ],
       "kcal": 208,
       "description": "甘くて香ばしい味わいのメープルキャラメリゼナッツ。",
@@ -2513,20 +3920,7 @@
       "release_date": "2026-12-08",
       "release_sequential": true,
       "regions": [
-        "北海道",
-        "東北",
-        "茨城県",
-        "栃木県",
-        "群馬県",
-        "埼玉県",
-        "千葉県",
-        "甲信越",
-        "北陸",
-        "近畿",
-        "中国",
-        "四国",
-        "九州",
-        "沖縄"
+        "全国"
       ],
       "kcal": 216,
       "description": "燻製加工後に特殊製法でグリル（炭火焼き）風味を加えたピーナッツ，アーモンド，カシューナッツ，ジャイアントコーンの４種をミックスした商品。",
@@ -2543,20 +3937,7 @@
       "release_date": "2026-12-08",
       "release_sequential": true,
       "regions": [
-        "北海道",
-        "東北",
-        "茨城県",
-        "栃木県",
-        "群馬県",
-        "埼玉県",
-        "千葉県",
-        "甲信越",
-        "北陸",
-        "近畿",
-        "中国",
-        "四国",
-        "九州",
-        "沖縄"
+        "全国"
       ],
       "kcal": 198,
       "description": "沖縄産黒蜜を使用した、キャラメリゼナッツ。",
@@ -2632,7 +4013,6 @@
         "千葉県",
         "東京都",
         "神奈川県",
-        "新潟県",
         "北陸",
         "岐阜県",
         "愛知県",
@@ -3946,23 +5326,6 @@
       "source_url": "https://www.sej.co.jp/products/a/item/040151/kyushu/"
     },
     {
-      "id": "seven-042699",
-      "chain": "seven",
-      "name": "味付海苔おにぎり 海老マヨネーズ",
-      "category": null,
-      "price_base": 220,
-      "price_tax_incl": 238,
-      "release_date": "2026-12-08",
-      "release_sequential": true,
-      "regions": [
-        "関東"
-      ],
-      "kcal": 255,
-      "description": "プリッとした海老に甘みのあるマヨネーズを合わせて中具にした、手巻タイプの味付海苔おにぎりです。",
-      "image_url": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/042699/8104EC9B71715E0ED2F4045D8A422BA3.jpg",
-      "source_url": "https://www.sej.co.jp/products/a/item/042699/kanto/"
-    },
-    {
       "id": "seven-042713",
       "chain": "seven",
       "name": "味付海苔おにぎり 海老マヨネーズ",
@@ -3978,6 +5341,23 @@
       "description": "プリッとした海老に甘みのあるマヨネーズを合わせて中具にした、手巻タイプの味付海苔おにぎりです。",
       "image_url": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/042713/57C9E46F8DF0934F1F2CE87683AC2DD2.jpg",
       "source_url": "https://www.sej.co.jp/products/a/item/042713/kanto/"
+    },
+    {
+      "id": "seven-042699",
+      "chain": "seven",
+      "name": "味付海苔おにぎり 海老マヨネーズ",
+      "category": null,
+      "price_base": 220,
+      "price_tax_incl": 238,
+      "release_date": "2026-12-08",
+      "release_sequential": true,
+      "regions": [
+        "関東"
+      ],
+      "kcal": 255,
+      "description": "プリッとした海老に甘みのあるマヨネーズを合わせて中具にした、手巻タイプの味付海苔おにぎりです。",
+      "image_url": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/042699/8104EC9B71715E0ED2F4045D8A422BA3.jpg",
+      "source_url": "https://www.sej.co.jp/products/a/item/042699/kanto/"
     },
     {
       "id": "seven-330534",
@@ -4876,7 +6256,7 @@
       ],
       "kcal": 231,
       "description": "熊本で知名度が高くなじみのある「タイピーエン」。",
-      "image_url": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/106297/E0FC013EFEB8967B27E16D1CCE61BA09.jpg",
+      "image_url": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/106297/C4FE84EDDC48BAB4C90C321E8A2ACB56.jpg",
       "source_url": "https://www.sej.co.jp/products/a/item/106297/kyushu/"
     },
     {
@@ -4996,7 +6376,6 @@
         "千葉県",
         "東京都",
         "神奈川県",
-        "新潟県",
         "近畿",
         "中国",
         "四国",
@@ -5163,6 +6542,25 @@
       "description": null,
       "image_url": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/310371/555528C0FD8CD88382B4CA3FA7C62D22.jpg",
       "source_url": "https://www.sej.co.jp/products/a/item/310371/hokkaido/"
+    },
+    {
+      "id": "seven-091797",
+      "chain": "seven",
+      "name": "辛旨スープの麻辣湯麺",
+      "category": null,
+      "price_base": 368,
+      "price_tax_incl": 397,
+      "release_date": "2026-12-09",
+      "release_sequential": true,
+      "regions": [
+        "鳥取県",
+        "島根県",
+        "広島県"
+      ],
+      "kcal": 267,
+      "description": "豆板醤，唐辛子を炒めて辛みと旨みを引き出した、辛さとコク深い旨みが特長の麻辣湯麺のミニサイズです。",
+      "image_url": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/091797/85B3FF7FA29488F6266246E1F0F9B89F.jpg",
+      "source_url": "https://www.sej.co.jp/products/a/item/091797/chugoku/"
     },
     {
       "id": "seven-370229",
@@ -5804,7 +7202,7 @@
       ],
       "kcal": 390,
       "description": "パラっとしたお米はにんにくのうま味がしっかり感じられ、やみつき感のある味わいを楽しめるにんにく炒飯です。",
-      "image_url": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/410379/C50B89F6BD7109EDA47C4DE7BA2456C4.jpg",
+      "image_url": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/410379/9AC199ACC71B5C86C8C1D91B21CBE29A.jpg",
       "source_url": "https://www.sej.co.jp/products/a/item/410379/hokkaido/"
     },
     {
@@ -5821,7 +7219,7 @@
       ],
       "kcal": 238,
       "description": "レンジ調理だけでお皿いらずで食べられる餃子シリーズ。",
-      "image_url": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/410323/BDC9B045C29042957552EA2BD95769B3.jpg",
+      "image_url": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/410323/B1807D5020D067152C3D871B7367AC80.jpg",
       "source_url": "https://www.sej.co.jp/products/a/item/410323/hokkaido/"
     },
     {
@@ -5834,9 +7232,14 @@
       "release_date": "2026-12-08",
       "release_sequential": true,
       "regions": [
+        "北海道",
         "東北",
         "関東",
-        "近畿"
+        "甲信越",
+        "北陸",
+        "近畿",
+        "中国",
+        "四国"
       ],
       "kcal": 221,
       "description": "洋菓子で定番のマドレーヌをひとくちサイズにした商品。",
@@ -5853,19 +7256,7 @@
       "release_date": "2026-12-08",
       "release_sequential": true,
       "regions": [
-        "北海道",
-        "東北",
-        "茨城県",
-        "栃木県",
-        "群馬県",
-        "甲信越",
-        "北陸",
-        "東海",
-        "近畿",
-        "中国",
-        "四国",
-        "九州",
-        "沖縄"
+        "全国"
       ],
       "kcal": 425,
       "description": "コクのある甘口醤油ダレで味付けした、ひとくちサイズの揚げ煎餅です。",
@@ -5882,6 +7273,7 @@
       "release_date": "2026-12-08",
       "release_sequential": true,
       "regions": [
+        "北海道",
         "近畿",
         "中国",
         "四国",
@@ -5921,21 +7313,7 @@
       "release_date": "2026-12-08",
       "release_sequential": true,
       "regions": [
-        "北海道",
-        "東北",
-        "茨城県",
-        "栃木県",
-        "群馬県",
-        "埼玉県",
-        "千葉県",
-        "甲信越",
-        "北陸",
-        "東海",
-        "近畿",
-        "中国",
-        "四国",
-        "九州",
-        "沖縄"
+        "全国"
       ],
       "kcal": 316,
       "description": "サクほろ・くちどけ感が特徴的なボール状クッキーに、甘い粉糖をまぶしたひと口サイズのクッキーです。",
@@ -6008,21 +7386,7 @@
       "release_date": "2026-12-08",
       "release_sequential": true,
       "regions": [
-        "北海道",
-        "東北",
-        "茨城県",
-        "栃木県",
-        "群馬県",
-        "埼玉県",
-        "千葉県",
-        "甲信越",
-        "北陸",
-        "東海",
-        "近畿",
-        "中国",
-        "四国",
-        "九州",
-        "沖縄"
+        "全国"
       ],
       "kcal": 55,
       "description": "発酵バター香る重厚なショコラ生地にマカダミアナッツを練り込んだ、ナッツの風味と素材感を味わえるクッキーです。",
@@ -6039,21 +7403,7 @@
       "release_date": "2026-12-08",
       "release_sequential": true,
       "regions": [
-        "北海道",
-        "東北",
-        "茨城県",
-        "栃木県",
-        "群馬県",
-        "埼玉県",
-        "千葉県",
-        "甲信越",
-        "北陸",
-        "東海",
-        "近畿",
-        "中国",
-        "四国",
-        "九州",
-        "沖縄"
+        "全国"
       ],
       "kcal": 318,
       "description": "しっとりホロホロとした生地に、チョコチャンクを約20％練り込んだスコーンです。",
@@ -6112,7 +7462,16 @@
       "release_date": "2026-12-14",
       "release_sequential": true,
       "regions": [
-        "全国"
+        "東北",
+        "茨城県",
+        "栃木県",
+        "群馬県",
+        "埼玉県",
+        "東京都",
+        "神奈川県",
+        "東海",
+        "九州",
+        "沖縄"
       ],
       "kcal": 239,
       "description": "こだわり卵と国産バターを使い、ふんわり焼き上げたバウムクーヘンです。",
@@ -6171,15 +7530,7 @@
       "release_date": "2026-12-08",
       "release_sequential": true,
       "regions": [
-        "北海道",
-        "東北",
-        "関東",
-        "甲信越",
-        "北陸",
-        "中国",
-        "四国",
-        "九州",
-        "沖縄"
+        "全国"
       ],
       "kcal": 83,
       "description": "原材料高騰により、内容量を３５ｇから３０ｇに変更します。",
@@ -6196,21 +7547,7 @@
       "release_date": "2026-12-08",
       "release_sequential": true,
       "regions": [
-        "北海道",
-        "東北",
-        "茨城県",
-        "栃木県",
-        "群馬県",
-        "埼玉県",
-        "千葉県",
-        "甲信越",
-        "北陸",
-        "東海",
-        "近畿",
-        "中国",
-        "四国",
-        "九州",
-        "沖縄"
+        "全国"
       ],
       "kcal": 58,
       "description": "発酵バター香る重厚な生地にマカダミアナッツを練り込んだ、ナッツの風味と素材感を味わえるクッキーです。",
@@ -6333,21 +7670,7 @@
       "release_date": "2026-12-08",
       "release_sequential": true,
       "regions": [
-        "北海道",
-        "東北",
-        "茨城県",
-        "栃木県",
-        "群馬県",
-        "埼玉県",
-        "千葉県",
-        "甲信越",
-        "北陸",
-        "東海",
-        "近畿",
-        "中国",
-        "四国",
-        "九州",
-        "沖縄"
+        "全国"
       ],
       "kcal": 162,
       "description": "香ばしく豊かなコクが特徴のガーナ産カカオ豆を使用した、老若男女問わず親しみやすい味わいのガトーショコラです。",
@@ -6368,7 +7691,7 @@
       ],
       "kcal": 738,
       "description": "ガツンとしたにんにく背脂と醤油感のあるタレをワシワシ食感の麺と絡めた濃厚Ｇ系まぜそばです。",
-      "image_url": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/410010/A760F035CE76CEC75160113123D3F724.jpg",
+      "image_url": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/410010/BC9FCD5D7DC2FDDDAFE5240A5A2D90C9.jpg",
       "source_url": "https://www.sej.co.jp/products/a/item/410010/hokkaido/"
     },
     {
@@ -6486,7 +7809,7 @@
       ],
       "kcal": 183,
       "description": "おかずにもおつまみにもなる惣菜シリーズ。",
-      "image_url": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/410509/DF689A675BF3B611C1F0B21AB26C46FC.jpg",
+      "image_url": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/410509/3E646F48E9CEEC31B0B49B3F1320DCAF.jpg",
       "source_url": "https://www.sej.co.jp/products/a/item/410509/kanto/"
     },
     {
@@ -6579,7 +7902,11 @@
       "regions": [
         "北海道",
         "東北",
-        "関東",
+        "茨城県",
+        "栃木県",
+        "群馬県",
+        "埼玉県",
+        "千葉県",
         "甲信越",
         "北陸",
         "近畿",
@@ -6701,9 +8028,14 @@
       "release_date": "2026-12-08",
       "release_sequential": true,
       "regions": [
+        "北海道",
         "東北",
         "関東",
-        "近畿"
+        "甲信越",
+        "北陸",
+        "近畿",
+        "中国",
+        "四国"
       ],
       "kcal": 201,
       "description": "もっちり生地の食感といちごミルク風味のコーティングがコントラストの、花びら型でもっちり食感のいちごドーナツです。",
@@ -6720,9 +8052,14 @@
       "release_date": "2026-12-08",
       "release_sequential": true,
       "regions": [
+        "北海道",
         "東北",
         "関東",
-        "近畿"
+        "甲信越",
+        "北陸",
+        "近畿",
+        "中国",
+        "四国"
       ],
       "kcal": 136,
       "description": "ドライフルーツと粗挽きアーモンド食感がアクセントの、カカオが香る濃厚なチョコブラウニーです。",
@@ -6739,9 +8076,14 @@
       "release_date": "2026-12-08",
       "release_sequential": true,
       "regions": [
+        "北海道",
         "東北",
         "関東",
-        "近畿"
+        "甲信越",
+        "北陸",
+        "近畿",
+        "中国",
+        "四国"
       ],
       "kcal": 244,
       "description": "5層のココア味のパイ生地と4層のクッキー生地を重ねた、ひとくちでショコラの味わいとサクサク食感を楽しめるミルフィーユパイです。",
@@ -6780,6 +8122,8 @@
         "神奈川県",
         "甲信越",
         "北陸",
+        "東海",
+        "近畿",
         "中国",
         "四国",
         "九州",
@@ -6819,7 +8163,9 @@
       "regions": [
         "北海道",
         "東北",
-        "関東"
+        "関東",
+        "東海",
+        "近畿"
       ],
       "kcal": 314,
       "description": null,
