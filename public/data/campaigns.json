@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-07T10:37:51+09:00",
+ "updatedAt": "2026-12-08T11:37:00+09:00",
  "campaigns": [
   {
    "id": "nagano-ja-oishii-2026",
@@ -115,6 +115,20 @@
    "imageURL": null
   },
   {
+   "id": "toynes-santa-2026",
+   "organiser": "東京玩具人形協同組合",
+   "name": "サンタプレゼント",
+   "prize": "22種類のおもちゃから希望の1点",
+   "prizeYenValue": null,
+   "winnerCount": 48,
+   "deadline": "2026-12-13T23:59:00+09:00",
+   "entryMethod": "form",
+   "formOnly": true,
+   "genre": "other",
+   "entryURL": "https://www.toynes.jp/santapresent/",
+   "imageURL": null
+  },
+  {
    "id": "ex-endeval",
    "organiser": "エクス",
    "name": "新製品リリース記念キャンペーン",
@@ -126,6 +140,20 @@
    "formOnly": true,
    "genre": "giftCard",
    "entryURL": null,
+   "imageURL": null
+  },
+  {
+   "id": "sakuranbo-xmas-2026",
+   "organiser": "さくらんぼテレビ",
+   "name": "Xmas BIG プレゼント '26",
+   "prize": "B賞 ブックオフ買物券3,000円分",
+   "prizeYenValue": 3000,
+   "winnerCount": 5,
+   "deadline": "2026-12-14T23:59:00+09:00",
+   "entryMethod": "form",
+   "formOnly": true,
+   "genre": "giftCard",
+   "entryURL": "https://www.sakuranbo.co.jp/present/xmas2026/",
    "imageURL": null
   },
   {
@@ -283,6 +311,20 @@
    "imageURL": "https://www.kewpie.co.jp/assets/img/layout/share/ogimage.jpg"
   },
   {
+   "id": "tanchou-crane-quiz-30",
+   "organiser": "釧路市タンチョウ鶴愛護会",
+   "name": "第30回 阿寒丹頂の里 鶴クイズ",
+   "prize": "釧路の特産品（飛翔賞10,000円相当ほか）",
+   "prizeYenValue": null,
+   "winnerCount": 51,
+   "deadline": "2026-12-21T23:59:00+09:00",
+   "entryMethod": "form",
+   "formOnly": true,
+   "genre": "other",
+   "entryURL": "https://946tanchou-aigokai.com/cranequiz30/",
+   "imageURL": null
+  },
+  {
    "id": "hotel1899-presentclub-2026",
    "organiser": "ホテル1899東京",
    "name": "1899プレゼントクラブ",
@@ -308,6 +350,34 @@
    "formOnly": true,
    "genre": "food",
    "entryURL": "https://www.sumitomolife.co.jp/djm/monetality/campaign202610/mail/#173",
+   "imageURL": null
+  },
+  {
+   "id": "lulu-75th-2026",
+   "organiser": "第一三共ヘルスケア",
+   "name": "ルル75周年かぜのマストアイテムプレゼントキャンペーン",
+   "prize": "ルルおかゆ用の茶碗とレンゲセット",
+   "prizeYenValue": null,
+   "winnerCount": 229,
+   "deadline": "2026-12-23T17:00:00+09:00",
+   "entryMethod": "form",
+   "formOnly": true,
+   "genre": "dailyGoods",
+   "entryURL": "https://www.daiichisankyo-hc.co.jp/site_lulu/lulu-a/75th/",
+   "imageURL": null
+  },
+  {
+   "id": "ikoyo-kateishi-2026",
+   "organiser": "いこーよ",
+   "name": "日本製マーク家庭紙プレゼント",
+   "prize": "段ボールいっぱいの家庭紙詰め合わせ（3,000円相当）",
+   "prizeYenValue": 3000,
+   "winnerCount": 30,
+   "deadline": "2026-12-24T12:00:00+09:00",
+   "entryMethod": "form",
+   "formOnly": true,
+   "genre": "dailyGoods",
+   "entryURL": "https://iko-yo.net/articles/26483",
    "imageURL": null
   },
   {
@@ -350,6 +420,20 @@
    "formOnly": true,
    "genre": "food",
    "entryURL": "https://www.marinfood.co.jp/campaign/monthly/",
+   "imageURL": null
+  },
+  {
+   "id": "marine-diving-202611",
+   "organiser": "Marine Diving web",
+   "name": "今月のプレゼント",
+   "prize": "自家製たかしの餃子（幸家 冷凍餃子12個入り）×5パック",
+   "prizeYenValue": null,
+   "winnerCount": 3,
+   "deadline": "2026-12-25T12:00:00+09:00",
+   "entryMethod": "form",
+   "formOnly": true,
+   "genre": "food",
+   "entryURL": "https://marinediving.com/present/",
    "imageURL": null
   },
   {
@@ -577,6 +661,34 @@
    "imageURL": null
   },
   {
+   "id": "oishii-yamagata-202612",
+   "organiser": "おいしい山形",
+   "name": "今月のプレゼント",
+   "prize": "庄内浜の干物5品",
+   "prizeYenValue": null,
+   "winnerCount": 5,
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "entryMethod": "form",
+   "formOnly": true,
+   "genre": "food",
+   "entryURL": "https://nmai.org/present.html",
+   "imageURL": null
+  },
+  {
+   "id": "hakata-wagyu-2026",
+   "organiser": "博多和牛販売促進協議会",
+   "name": "博多和牛のステーキが当たる!! クイズキャンペーン",
+   "prize": "博多和牛のステーキ",
+   "prizeYenValue": null,
+   "winnerCount": 20,
+   "deadline": "2026-12-31T23:59:00+09:00",
+   "entryMethod": "form",
+   "formOnly": true,
+   "genre": "food",
+   "entryURL": "https://hakatawagyudaro.net/",
+   "imageURL": null
+  },
+  {
    "id": "moranbon-sukiyaki-202612",
    "organiser": "モランボン",
    "name": "すき焼のたれ＆しゃぶしゃぶ プレゼントキャンペーン",
@@ -728,6 +840,20 @@
    "formOnly": true,
    "genre": "food",
    "entryURL": "https://www.biscuit.or.jp/campaign.html",
+   "imageURL": null
+  },
+  {
+   "id": "apz2026-gochiso",
+   "organiser": "アルペンザルツ・メグレスプレーホイップクリーム",
+   "name": "素材の味を引き立てる ごちそう体験Wプレゼントキャンペーン",
+   "prize": "A賞 国産和牛カタログギフト30,000円相当／B賞 Oisixギフトカード5,500円分",
+   "prizeYenValue": null,
+   "winnerCount": 30,
+   "deadline": "2027-03-31T23:59:00+09:00",
+   "entryMethod": "form",
+   "formOnly": true,
+   "genre": "food",
+   "entryURL": "https://www.apz2026cp.com/",
    "imageURL": null
   }
  ]
