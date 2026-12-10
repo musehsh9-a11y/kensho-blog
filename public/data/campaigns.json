@@ -1,35 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T10:10:55+09:00",
+  "updatedAt": "2026-12-10T10:19:00+09:00",
   "campaigns": [
-    {
-      "id": "nissin-pilkul-monitor",
-      "organiser": "日清食品",
-      "name": "ピルクル エイジングライフ-トリプル- 無料モニターキャンペーン",
-      "prize": "ピルクル65ml×8",
-      "prizeYenValue": null,
-      "winnerCount": 1000,
-      "deadline": "2026-12-09T17:00:00+09:00",
-      "entryMethod": "form",
-      "formOnly": true,
-      "genre": "sample",
-      "entryURL": null,
-      "imageURL": null
-    },
-    {
-      "id": "gentosha-13th",
-      "organiser": "幻冬舎plus",
-      "name": "13周年キャンペーン",
-      "prize": "図書カードNEXT 2,000円分",
-      "prizeYenValue": 2000,
-      "winnerCount": 20,
-      "deadline": "2026-12-09T23:59:00+09:00",
-      "entryMethod": "form",
-      "formOnly": true,
-      "genre": "giftCard",
-      "entryURL": "https://www.gentosha.co.jp/topic/detail/033668/",
-      "imageURL": "https://img.gentosha.co.jp/_topic_/261119-plus13-01.jpg?p=ogp&v=00"
-    },
     {
       "id": "rcc-rankinland-rice-202612",
       "organiser": "RCC",
@@ -854,6 +826,34 @@
       "formOnly": true,
       "genre": "food",
       "entryURL": "https://www.apz2026cp.com/",
+      "imageURL": null
+    },
+    {
+      "id": "toshocard-quiz-202612",
+      "organiser": "日本図書普及",
+      "name": "図書カードNEXT 今月のクイズ 12月分",
+      "prize": "図書カードネットギフト2,000円分",
+      "prizeYenValue": 2000,
+      "winnerCount": 30,
+      "deadline": "2027-01-04T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "giftCard",
+      "entryURL": "https://www.toshocard.com/booktopics/quiz/",
+      "imageURL": null
+    },
+    {
+      "id": "rcc-kose-202612",
+      "organiser": "RCC CLUB",
+      "name": "コーセー ときめきショッピング クイズキャンペーン",
+      "prize": "コーセー商品詰合せ",
+      "prizeYenValue": null,
+      "winnerCount": 10,
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "sample",
+      "entryURL": "https://club.rcc.jp/campaigns/d4ee42b8-c996-4f07-ad26-106a4e76b0e9",
       "imageURL": null
     }
   ]
