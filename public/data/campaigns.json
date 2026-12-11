@@ -1,33 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T10:19:00+09:00",
+  "updatedAt": "2026-12-11T10:40:00+09:00",
   "campaigns": [
     {
-      "id": "rcc-rankinland-rice-202612",
-      "organiser": "RCC",
-      "name": "ランキンLand！ 12月4日放送分・食協 賀茂大地のお米5kg",
-      "prize": "賀茂大地のお米5kg",
+      "id": "tvk-kanaful-20261206",
+      "organiser": "tvk",
+      "name": "カナフルTV 12月6日放送分プレゼント",
+      "prize": "久津間製粉「特撰詰合せ」",
       "prizeYenValue": null,
-      "winnerCount": 5,
-      "deadline": "2026-12-10T15:59:00+09:00",
+      "winnerCount": 3,
+      "deadline": "2026-12-11T23:59:00+09:00",
       "entryMethod": "form",
       "formOnly": true,
       "genre": "food",
-      "entryURL": "https://club.rcc.jp/campaigns/1d0b98a7-9b2f-4fb8-b07d-5f0b85ba7d1d",
-      "imageURL": null
-    },
-    {
-      "id": "ja-shiniwate-present",
-      "organiser": "JA新いわて",
-      "name": "今月のプレゼントクイズ",
-      "prize": "いわいずみ短角牛「焼肉＆ホルモンのセット」",
-      "prizeYenValue": null,
-      "winnerCount": 1,
-      "deadline": "2026-12-10T23:59:00+09:00",
-      "entryMethod": "form",
-      "formOnly": true,
-      "genre": "food",
-      "entryURL": "https://www.jaiwate.or.jp/shin-iwate/present/",
+      "entryURL": "https://www.tvk-yokohama.com/kanaful/present.html",
       "imageURL": null
     },
     {
@@ -269,6 +255,48 @@
       "imageURL": null
     },
     {
+      "id": "ibaraki-duocube-202612",
+      "organiser": "茨城をたべよう",
+      "name": "第625回プレゼント企画",
+      "prize": "ラ・リヴィエ・ドゥ・サーブル DUO CUBE ～ほしいもショコラ～",
+      "prizeYenValue": null,
+      "winnerCount": 3,
+      "deadline": "2026-12-20T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "food",
+      "entryURL": "https://www.ibaraki-shokusai.net/present/detail/18399",
+      "imageURL": null
+    },
+    {
+      "id": "oppen-beautynews-202612",
+      "organiser": "オッペン化粧品",
+      "name": "Beauty News 今月のプレゼント",
+      "prize": "春華堂 五穀屋 山むすび",
+      "prizeYenValue": null,
+      "winnerCount": 10,
+      "deadline": "2026-12-20T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "food",
+      "entryURL": "https://www.oppen.co.jp/present/",
+      "imageURL": null
+    },
+    {
+      "id": "apron-miura-202612",
+      "organiser": "全農の情報誌Apron",
+      "name": "三浦野菜ボックスを20名様に",
+      "prize": "三浦野菜ボックス",
+      "prizeYenValue": null,
+      "winnerCount": 20,
+      "deadline": "2026-12-20T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "food",
+      "entryURL": "https://apron-web.jp/entry/present/27264/",
+      "imageURL": null
+    },
+    {
       "id": "kewpie-quiz-202611",
       "organiser": "キユーピー",
       "name": "おしえて！キユーピー クイズキャンペーン 2026年11月分",
@@ -297,6 +325,20 @@
       "imageURL": null
     },
     {
+      "id": "tvasahi-minato-yacht",
+      "organiser": "テレビ朝日",
+      "name": "港時間 プレゼント",
+      "prize": "ヨット（セーリング）スクール乗船券（ペア）",
+      "prizeYenValue": null,
+      "winnerCount": 4,
+      "deadline": "2026-12-21T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "ticket",
+      "entryURL": "https://www.tv-asahi.co.jp/minato/present/",
+      "imageURL": null
+    },
+    {
       "id": "hotel1899-presentclub-2026",
       "organiser": "ホテル1899東京",
       "name": "1899プレゼントクラブ",
@@ -322,6 +364,20 @@
       "formOnly": true,
       "genre": "food",
       "entryURL": "https://www.sumitomolife.co.jp/djm/monetality/campaign202610/mail/#173",
+      "imageURL": null
+    },
+    {
+      "id": "ja-nagano-nagaimo-202612",
+      "organiser": "JA長野県",
+      "name": "JA松本ハイランドのナガイモプレゼント",
+      "prize": "JA松本ハイランドのナガイモ",
+      "prizeYenValue": null,
+      "winnerCount": 4,
+      "deadline": "2026-12-22T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "food",
+      "entryURL": "https://oishii.iijan.or.jp/present",
       "imageURL": null
     },
     {
@@ -661,6 +717,48 @@
       "imageURL": null
     },
     {
+      "id": "rcc-kose-202612",
+      "organiser": "RCC CLUB",
+      "name": "コーセー ときめきショッピング クイズキャンペーン",
+      "prize": "コーセー商品詰合せ",
+      "prizeYenValue": null,
+      "winnerCount": 10,
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "sample",
+      "entryURL": "https://club.rcc.jp/campaigns/d4ee42b8-c996-4f07-ad26-106a4e76b0e9",
+      "imageURL": null
+    },
+    {
+      "id": "radioberry-daikanshasai2026",
+      "organiser": "RADIO BERRY FM栃木",
+      "name": "大感謝祭2026 SPECIAL",
+      "prize": "栃木県産「和豚もちぶた」しゃぶしゃぶ用500g",
+      "prizeYenValue": null,
+      "winnerCount": 20,
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "food",
+      "entryURL": "https://www.berry.co.jp/daikanshasai/",
+      "imageURL": null
+    },
+    {
+      "id": "toshocard-quiz-202612",
+      "organiser": "日本図書普及",
+      "name": "図書カードNEXT 今月のクイズ 12月分",
+      "prize": "図書カードネットギフト2,000円分",
+      "prizeYenValue": 2000,
+      "winnerCount": 30,
+      "deadline": "2027-01-04T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "giftCard",
+      "entryURL": "https://www.toshocard.com/booktopics/quiz/",
+      "imageURL": null
+    },
+    {
       "id": "moranbon-sukiyaki-202612",
       "organiser": "モランボン",
       "name": "すき焼のたれ＆しゃぶしゃぶ プレゼントキャンペーン",
@@ -826,34 +924,6 @@
       "formOnly": true,
       "genre": "food",
       "entryURL": "https://www.apz2026cp.com/",
-      "imageURL": null
-    },
-    {
-      "id": "toshocard-quiz-202612",
-      "organiser": "日本図書普及",
-      "name": "図書カードNEXT 今月のクイズ 12月分",
-      "prize": "図書カードネットギフト2,000円分",
-      "prizeYenValue": 2000,
-      "winnerCount": 30,
-      "deadline": "2027-01-04T23:59:00+09:00",
-      "entryMethod": "form",
-      "formOnly": true,
-      "genre": "giftCard",
-      "entryURL": "https://www.toshocard.com/booktopics/quiz/",
-      "imageURL": null
-    },
-    {
-      "id": "rcc-kose-202612",
-      "organiser": "RCC CLUB",
-      "name": "コーセー ときめきショッピング クイズキャンペーン",
-      "prize": "コーセー商品詰合せ",
-      "prizeYenValue": null,
-      "winnerCount": 10,
-      "deadline": "2026-12-31T23:59:00+09:00",
-      "entryMethod": "form",
-      "formOnly": true,
-      "genre": "sample",
-      "entryURL": "https://club.rcc.jp/campaigns/d4ee42b8-c996-4f07-ad26-106a4e76b0e9",
       "imageURL": null
     }
   ]
