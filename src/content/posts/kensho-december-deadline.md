@@ -26,7 +26,14 @@ draft: false
 
 この一覧みたいな懸賞、締切を忘れると全部パーになっちゃうんだよね。わたしが作ったiPhoneアプリ「懸賞カレンダー」は、公式キャンペーンの締切をカレンダーで管理できて、保存したものは締切前日の朝9時に通知してくれるの。毎朝おすすめの懸賞も3件出してくれて、応募したらワンタップで記録、連続応募日数も数えてくれるよ。無料だから、よかったら入れてみてね。
 
-[App Storeで「懸賞カレンダー」をダウンロード](https://apps.apple.com/jp/app/%E6%87%B8%E8%B3%9E%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC/id6838990413)
+<a href="https://apps.apple.com/jp/app/%E6%87%B8%E8%B3%9E%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC/id6838990413" target="_blank" rel="noopener" style="display:flex;gap:16px;align-items:center;border:1px solid rgba(128,128,128,0.35);border-radius:12px;padding:16px;text-decoration:none;color:inherit;margin:16px 0;">
+<img src="/images/kensho-calendar/icon.png" alt="懸賞カレンダー アプリアイコン" width="96" height="96" style="border-radius:22%;flex-shrink:0;" />
+<span>
+<strong style="display:block;font-size:1.05em;">懸賞カレンダー｜懸賞の締切管理と応募記録</strong>
+<span style="display:block;opacity:0.75;font-size:0.9em;margin-top:4px;">締切が近い懸賞を毎日チェック。今日のおすすめ3件、締切前日の通知、応募スタンプで続く習慣づくり。無料・iPhone対応</span>
+<span style="display:block;margin-top:8px;font-weight:bold;">App Storeでダウンロード →</span>
+</span>
+</a>
 
 ## 12月締切の懸賞一覧｜締切日順（全52件）
 
