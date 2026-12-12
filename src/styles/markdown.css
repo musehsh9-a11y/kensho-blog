@@ -117,5 +117,28 @@
         overflow-x: auto;
         margin: 1em 0;
     }
-    
+
+    table {
+        display: block;
+        max-width: 100%;
+        overflow-x: auto;
+        border-collapse: collapse;
+        margin: 1em 0;
+        font-size: 0.95em;
+    }
+
+    th, td {
+        border: 1px solid rgba(128, 128, 128, 0.35);
+        padding: 0.45em 0.7em;
+        text-align: left;
+        vertical-align: top;
+        min-width: 7em;
+        word-break: keep-all;
+        overflow-wrap: anywhere;
+    }
+
+    th {
+        white-space: nowrap;
+    }
+
 }
