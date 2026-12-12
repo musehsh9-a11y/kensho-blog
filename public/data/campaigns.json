@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T10:40:00+09:00",
+  "updatedAt": "2026-12-12T10:41:54+09:00",
   "campaigns": [
     {
-      "id": "tvk-kanaful-20261206",
-      "organiser": "tvk",
-      "name": "カナフルTV 12月6日放送分プレゼント",
-      "prize": "久津間製粉「特撰詰合せ」",
+      "id": "wendy-hiroshima-202612",
+      "organiser": "Wendy広島",
+      "name": "読者プレゼント",
+      "prize": "無洗米GABAライス",
       "prizeYenValue": null,
-      "winnerCount": 3,
-      "deadline": "2026-12-11T23:59:00+09:00",
+      "winnerCount": null,
+      "deadline": "2026-12-12T23:59:00+09:00",
       "entryMethod": "form",
       "formOnly": true,
       "genre": "food",
-      "entryURL": "https://www.tvk-yokohama.com/kanaful/present.html",
+      "entryURL": "https://syuppan.f-form.com/wendyh",
       "imageURL": null
     },
     {
@@ -70,6 +70,20 @@
       "formOnly": true,
       "genre": "other",
       "entryURL": "https://www.toynes.jp/santapresent/",
+      "imageURL": null
+    },
+    {
+      "id": "yaizu-onsen-2026",
+      "organiser": "焼津市",
+      "name": "焼津温泉プレゼントキャンペーン",
+      "prize": "焼津温泉タオル＋焼津温泉の素（3袋）＋やいちゃんのぷっくりシール",
+      "prizeYenValue": null,
+      "winnerCount": 20,
+      "deadline": "2026-12-13T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "other",
+      "entryURL": "https://www.city.yaizu.lg.jp/event/kanko/info-00683.html",
       "imageURL": null
     },
     {
@@ -154,6 +168,20 @@
       "formOnly": true,
       "genre": "giftCard",
       "entryURL": "https://senryu.seria-group.com/",
+      "imageURL": null
+    },
+    {
+      "id": "akita-townjoho-202612",
+      "organiser": "あきたタウン情報",
+      "name": "2026年12月号 読者アンケート＆プレゼント",
+      "prize": "UMAMYトマトソース2種セット",
+      "prizeYenValue": null,
+      "winnerCount": 2,
+      "deadline": "2026-12-17T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "food",
+      "entryURL": "https://akita-townjoho.jp/present/",
       "imageURL": null
     },
     {
@@ -521,6 +549,20 @@
       "imageURL": null
     },
     {
+      "id": "a2care-takarazuka-2026",
+      "organiser": "A2Care",
+      "name": "答えて当てよう！キャンペーン",
+      "prize": "東京宝塚劇場 月組公演チケット",
+      "prizeYenValue": null,
+      "winnerCount": 1000,
+      "deadline": "2026-12-25T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "ticket",
+      "entryURL": "https://www.a2ry.com/",
+      "imageURL": null
+    },
+    {
       "id": "fukui-fukunotayori-12",
       "organiser": "福井県",
       "name": "広報誌『福のたより』12月号プレゼント",
@@ -560,6 +602,20 @@
       "formOnly": true,
       "genre": "food",
       "entryURL": "https://www.nipponham-furusato.jp/cp/202612_001",
+      "imageURL": null
+    },
+    {
+      "id": "tvguide-20261218",
+      "organiser": "TVガイド",
+      "name": "2026年12月18日号 プレゼント＆アンケート",
+      "prize": "図書カードNEXT 1,000円分",
+      "prizeYenValue": 1000,
+      "winnerCount": 5,
+      "deadline": "2026-12-28T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "giftCard",
+      "entryURL": "https://www.tvguide.or.jp/news/present/",
       "imageURL": null
     },
     {
@@ -745,6 +801,34 @@
       "imageURL": null
     },
     {
+      "id": "iwate-graph-798",
+      "organiser": "岩手県",
+      "name": "いわてグラフ第798号 読者アンケート",
+      "prize": "Bコース賞品",
+      "prizeYenValue": null,
+      "winnerCount": 9,
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "other",
+      "entryURL": "https://www.pref.iwate.jp/kensei/kouchoukouhou/iwategraph/1103192.html",
+      "imageURL": null
+    },
+    {
+      "id": "imabari-towel-202612",
+      "organiser": "今治タオル",
+      "name": "今月のプレゼント 12月分",
+      "prize": "今治タオル×バスクリン詰め合わせ",
+      "prizeYenValue": null,
+      "winnerCount": 10,
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "dailyGoods",
+      "entryURL": "https://imabari-towel.jp/shop/pages/monthly-present.aspx",
+      "imageURL": null
+    },
+    {
       "id": "toshocard-quiz-202612",
       "organiser": "日本図書普及",
       "name": "図書カードNEXT 今月のクイズ 12月分",
@@ -826,6 +910,20 @@
       "formOnly": true,
       "genre": "dailyGoods",
       "entryURL": "https://www.pref.kanagawa.jp/docs/r4a/sagami/present.html",
+      "imageURL": null
+    },
+    {
+      "id": "delta-locabo-10th",
+      "organiser": "デルタインターナショナル",
+      "name": "一週間分のロカボナッツ 10周年記念キャンペーン 第2弾",
+      "prize": "10周年記念グッズ＋一週間分のロカボナッツ",
+      "prizeYenValue": null,
+      "winnerCount": 70,
+      "deadline": "2027-01-14T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "food",
+      "entryURL": "https://www.delta-i.co.jp/special-locabo/",
       "imageURL": null
     },
     {
