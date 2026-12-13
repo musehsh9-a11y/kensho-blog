@@ -122,8 +122,13 @@ def card_html(c: dict, img: str | None) -> list[str]:
         f"background-image:url('{img}');background-size:cover;background-position:center;\"></div>"
         if img else
         '<div style="width:112px;height:112px;border-radius:8px;flex-shrink:0;'
-        'background:#f3e8e2;display:flex;align-items:center;justify-content:center;'
-        f'font-weight:700;color:#c0392b;">{esc(c["organiser"][:4])}</div>'
+        'background:#f7efe8;display:flex;align-items:center;justify-content:center;">'
+        '<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#c0392b" '
+        'stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">'
+        '<rect x="3" y="8" width="18" height="4" rx="1"/>'
+        '<path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/>'
+        '<path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/>'
+        "</svg></div>"
     )
     inner = (
         '<div style="display:flex;gap:12px;align-items:flex-start;'
