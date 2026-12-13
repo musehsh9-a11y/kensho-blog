@@ -113,9 +113,13 @@ def download_card_image(c: dict) -> str | None:
 def card_html(c: dict, img: str | None) -> list[str]:
     winners = f"{c['winnerCount']}名" if c.get("winnerCount") else "人数未公表"
     esc = html.escape
+    # background-image on a div, not <img>: the theme's markdown pipeline
+    # rewrites <img> (zoom wrapper) and breaks the flex card layout.
     img_html = (
-        f'<img src="{img}" alt="{esc(c["organiser"])} {esc(c["name"])}" '
-        'style="width:112px;height:112px;object-fit:cover;border-radius:8px;flex-shrink:0;" />'
+        '<div role="img" '
+        f'aria-label="{esc(c["organiser"])} {esc(c["name"])}" '
+        'style="width:112px;height:112px;border-radius:8px;flex-shrink:0;'
+        f"background-image:url('{img}');background-size:cover;background-position:center;\"></div>"
         if img else
         '<div style="width:112px;height:112px;border-radius:8px;flex-shrink:0;'
         'background:#f3e8e2;display:flex;align-items:center;justify-content:center;'
