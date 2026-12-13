@@ -2,20 +2,30 @@
 """Regenerate the fixed 「今日締切の懸賞まとめ」 page from campaigns.json.
 
 Run after the daily feed regeneration. Keeps the slug/URL fixed, updates
-title/description date+count+organiser names, and rewrites the body with
-today's and tomorrow's deadlines. `published` stays at first-publication
-date; `updated` is set to today (JST).
+title/description date+count+organiser names, and rewrites the body as
+cards (official image + prize + deadline) for today's and tomorrow's
+deadlines. Card images come from each campaign's official page
+(og:image / twitter:image, or the feed's imageURL) and are downloaded
+into public/images/kensho-today-deadline/cards/; stale ones are pruned.
+`published` stays at first-publication date; `updated` is today (JST).
 """
+import html
 import json
 import os
+import re
 import sys
+import urllib.parse
+import urllib.request
 from datetime import datetime, timedelta, timezone
 
 JST = timezone(timedelta(hours=9))
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FEED = os.path.join(ROOT, "public", "data", "campaigns.json")
 POST = os.path.join(ROOT, "src", "content", "posts", "kensho-today-deadline.md")
+CARDS_DIR = os.path.join(ROOT, "public", "images", "kensho-today-deadline", "cards")
 FIRST_PUBLISHED = "2026-12-13"
+UA = ("Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) "
+      "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1")
 
 
 def fmt_deadline(iso: str) -> str:
@@ -27,16 +37,105 @@ def fmt_deadline(iso: str) -> str:
     return f"{dt.month}月{dt.day}日 {dt.hour}:{dt.minute:02d}"
 
 
-def item_lines(c: dict) -> list[str]:
+def fetch(url: str, limit: int = 600_000) -> bytes:
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return r.read(limit)
+
+
+def official_image_url(c: dict) -> str | None:
+    if c.get("imageURL"):
+        return c["imageURL"]
+    if not c.get("entryURL"):
+        return None
+    try:
+        page = fetch(c["entryURL"]).decode("utf-8", "ignore")
+    except Exception as e:
+        print(f"  image fetch failed {c['organiser']}: {e}")
+        return None
+    og = None
+    for pat in (r'property=["\']og:image["\'][^>]*content=["\']([^"\']+)',
+                r'content=["\']([^"\']+)["\'][^>]*property=["\']og:image',
+                r'name=["\']twitter:image["\'][^>]*content=["\']([^"\']+)',
+                r'content=["\']([^"\']+)["\'][^>]*name=["\']twitter:image'):
+        m = re.search(pat, page)
+        if m:
+            og = urllib.parse.urljoin(c["entryURL"], html.unescape(m.group(1)))
+            break
+    # First content image on the official page (skip logos/icons/nav).
+    skip = ("logo", "icon", "menu", "btn", "button", "sns", "header",
+            "footer", "nav", "banner_small", ".svg", ".gif")
+    content_img = None
+    for src in re.findall(r'<img[^>]+src=["\']([^"\']+)', page):
+        low = src.lower()
+        if any(s in low for s in skip):
+            continue
+        if not re.search(r'\.(jpe?g|png|webp)(\?|$)', low):
+            continue
+        content_img = urllib.parse.urljoin(c["entryURL"], html.unescape(src))
+        break
+    if og and not any(s in og.lower() for s in ("logo", "icon")):
+        return og
+    return content_img or og
+
+
+def download_card_image(c: dict) -> str | None:
+    """Return site-relative image path, downloading the official image."""
+    os.makedirs(CARDS_DIR, exist_ok=True)
+    for ext in ("jpg", "png", "webp", "gif"):
+        p = os.path.join(CARDS_DIR, f"{c['id']}.{ext}")
+        if os.path.exists(p) and os.path.getsize(p) > 0:
+            return f"/images/kensho-today-deadline/cards/{c['id']}.{ext}"
+    url = official_image_url(c)
+    if not url:
+        return None
+    try:
+        data = fetch(url, limit=3_000_000)
+    except Exception as e:
+        print(f"  image download failed {c['organiser']}: {e}")
+        return None
+    if len(data) < 1000:
+        return None
+    ext = "jpg"
+    if data[:8] == b"\x89PNG\r\n\x1a\n":
+        ext = "png"
+    elif data[:4] == b"RIFF" and data[8:12] == b"WEBP":
+        ext = "webp"
+    elif data[:3] == b"GIF":
+        ext = "gif"
+    path = os.path.join(CARDS_DIR, f"{c['id']}.{ext}")
+    with open(path, "wb") as f:
+        f.write(data)
+    print(f"  image {c['organiser']}: {url[:80]} -> {path}")
+    return f"/images/kensho-today-deadline/cards/{c['id']}.{ext}"
+
+
+def card_html(c: dict, img: str | None) -> list[str]:
     winners = f"{c['winnerCount']}名" if c.get("winnerCount") else "人数未公表"
-    lines = [
-        f"- **{c['organiser']}「{c['name']}」**",
-        f"  - 賞品：{c['prize']}（{winners}）",
-        f"  - 締切：{fmt_deadline(c['deadline'])}",
-    ]
+    esc = html.escape
+    img_html = (
+        f'<img src="{img}" alt="{esc(c["organiser"])} {esc(c["name"])}" '
+        'style="width:112px;height:112px;object-fit:cover;border-radius:8px;flex-shrink:0;" />'
+        if img else
+        '<div style="width:112px;height:112px;border-radius:8px;flex-shrink:0;'
+        'background:#f3e8e2;display:flex;align-items:center;justify-content:center;'
+        f'font-weight:700;color:#c0392b;">{esc(c["organiser"][:4])}</div>'
+    )
+    inner = (
+        '<div style="display:flex;gap:12px;align-items:flex-start;'
+        'border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;">'
+        f"{img_html}"
+        '<div style="min-width:0;">'
+        f'<div style="font-size:.85em;opacity:.75;">{esc(c["organiser"])}</div>'
+        f'<div style="font-weight:700;line-height:1.4;">{esc(c["name"])}</div>'
+        f'<div style="line-height:1.5;">賞品：{esc(c["prize"])}（{winners}）</div>'
+        f'<div style="font-weight:700;color:#c0392b;">締切：{fmt_deadline(c["deadline"])}</div>'
+        "</div></div>"
+    )
     if c.get("entryURL"):
-        lines.append(f"  - 応募先：{c['entryURL']}")
-    return lines
+        return [f'<a href="{esc(c["entryURL"], quote=True)}" '
+                f'style="text-decoration:none;color:inherit;display:block;">{inner}</a>', ""]
+    return [inner, ""]
 
 
 def main() -> int:
@@ -53,6 +152,13 @@ def main() -> int:
     todays, tomorrows = on(today), on(tomorrow)
     date_jp = f"{today.month}月{today.day}日"
     names = "、".join(c["organiser"] for c in todays[:3])
+
+    images = {c["id"]: download_card_image(c) for c in todays + tomorrows}
+    keep = {os.path.basename(p) for p in images.values() if p}
+    if os.path.isdir(CARDS_DIR):
+        for fn in os.listdir(CARDS_DIR):
+            if fn not in keep:
+                os.remove(os.path.join(CARDS_DIR, fn))
 
     title = f"今日締切の懸賞まとめ｜{date_jp}締切{len(todays)}件"
     if names:
@@ -76,21 +182,21 @@ def main() -> int:
         "---",
         "",
         f"{date_jp}が締切の懸賞は**{len(todays)}件**、明日締切は**{len(tomorrows)}件**だよ。"
-        "全部、公式ページのフォームから応募できるものだけを載せてる。締切が近い順に並べたから、"
-        "気になるものから先に応募してね。このページは毎日更新してるよ。",
+        "全部、公式ページのフォームから応募できるものだけを載せてる。カードをタップすると公式の応募ページに飛ぶよ。"
+        "締切が近い順に並べたから、気になるものから先に応募してね。このページは毎日更新してるよ。",
         "",
         f"## 今日（{date_jp}）締切",
         "",
     ]
     if todays:
         for c in todays:
-            lines += item_lines(c)
+            lines += card_html(c, images[c["id"]])
     else:
         lines.append("今日締切のものは今のところ見つかってないよ。明日締切をチェックしてね。")
     lines += ["", f"## 明日（{tomorrow.month}月{tomorrow.day}日）締切", ""]
     if tomorrows:
         for c in tomorrows:
-            lines += item_lines(c)
+            lines += card_html(c, images[c["id"]])
     else:
         lines.append("明日締切のものは今のところ見つかってないよ。")
     lines += [
@@ -109,7 +215,8 @@ def main() -> int:
 
     with open(POST, "w", encoding="utf-8") as f:
         f.write("\n".join(lines))
-    print(f"wrote {POST}: today={len(todays)} tomorrow={len(tomorrows)}")
+    got = sum(1 for p in images.values() if p)
+    print(f"wrote {POST}: today={len(todays)} tomorrow={len(tomorrows)} images={got}/{len(images)}")
     return 0
 
 
