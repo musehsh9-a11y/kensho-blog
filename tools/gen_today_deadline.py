@@ -24,6 +24,8 @@ FEED = os.path.join(ROOT, "public", "data", "campaigns.json")
 POST = os.path.join(ROOT, "src", "content", "posts", "kensho-today-deadline.md")
 CARDS_DIR = os.path.join(ROOT, "public", "images", "kensho-today-deadline", "cards")
 FIRST_PUBLISHED = "2026-12-13"
+METHOD_LABEL = {"form": "フォーム", "x": "X", "line": "LINE",
+                "receipt": "レシート", "postcard": "はがき", "other": "その他"}
 UA = ("Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) "
       "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1")
 
@@ -135,7 +137,8 @@ def card_html(c: dict, img: str | None) -> list[str]:
         'border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;">'
         f"{img_html}"
         '<div style="min-width:0;">'
-        f'<div style="font-size:.85em;opacity:.75;">{esc(c["organiser"])}</div>'
+        f'<div style="font-size:.85em;opacity:.75;">{esc(c["organiser"])}'
+        f'｜{METHOD_LABEL.get(c.get("entryMethod", "form"), "フォーム")}応募</div>'
         f'<div style="font-weight:700;line-height:1.4;">{esc(c["name"])}</div>'
         f'<div style="line-height:1.5;">賞品：{esc(c["prize"])}（{winners}）</div>'
         f'<div style="font-weight:700;color:#c0392b;">締切：{fmt_deadline(c["deadline"])}</div>'
@@ -173,10 +176,10 @@ def main() -> int:
     if names:
         desc = (f"{names}など、{date_jp}が締切の懸賞{len(todays)}件と、"
                 f"明日締切{len(tomorrows)}件をまとめたよ。"
-                "全部公式ページのフォーム応募だけで狙えるものだよ。毎日更新中。")
+                "全部公式のキャンペーンだよ。毎日更新中。")
     else:
         desc = (f"{date_jp}が締切の懸賞と、明日締切{len(tomorrows)}件をまとめたよ。"
-                "全部公式ページのフォーム応募だけで狙えるものだよ。毎日更新中。")
+                "全部公式のキャンペーンだよ。毎日更新中。")
 
     lines = [
         "---",
@@ -191,7 +194,7 @@ def main() -> int:
         "---",
         "",
         f"{date_jp}が締切の懸賞は**{len(todays)}件**、明日締切は**{len(tomorrows)}件**だよ。"
-        "全部、公式ページのフォームから応募できるものだけを載せてる。カードをタップすると公式の応募ページに飛ぶよ。"
+        "全部、公式のキャンペーンだけを載せてる。カードをタップすると公式の応募ページに飛ぶよ。"
         "締切が近い順に並べたから、気になるものから先に応募してね。このページは毎日更新してるよ。",
         "",
         f"## 今日（{date_jp}）締切",
