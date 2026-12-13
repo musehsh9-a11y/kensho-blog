@@ -1,21 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T10:41:54+09:00",
+  "updatedAt": "2026-12-13T10:48:55+09:00",
   "campaigns": [
-    {
-      "id": "wendy-hiroshima-202612",
-      "organiser": "Wendy広島",
-      "name": "読者プレゼント",
-      "prize": "無洗米GABAライス",
-      "prizeYenValue": null,
-      "winnerCount": null,
-      "deadline": "2026-12-12T23:59:00+09:00",
-      "entryMethod": "form",
-      "formOnly": true,
-      "genre": "food",
-      "entryURL": "https://syuppan.f-form.com/wendyh",
-      "imageURL": null
-    },
     {
       "id": "riveret-christmas-2026",
       "organiser": "RIVERET",
@@ -112,6 +98,34 @@
       "formOnly": true,
       "genre": "giftCard",
       "entryURL": "https://www.sakuranbo.co.jp/present/xmas2026/",
+      "imageURL": null
+    },
+    {
+      "id": "chunichi-quiz-1474",
+      "organiser": "中日新聞Web",
+      "name": "ご当地ニュースクイズ（1474）",
+      "prize": "QUOカード1,000円分",
+      "prizeYenValue": 1000,
+      "winnerCount": 5,
+      "deadline": "2026-12-14T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "giftCard",
+      "entryURL": "https://plus.chunichi.co.jp/present/article/73/25964/",
+      "imageURL": null
+    },
+    {
+      "id": "chunichi-quiz-1473",
+      "organiser": "中日新聞Web",
+      "name": "ご当地ニュースクイズ（1473）",
+      "prize": "QUOカード1,000円分",
+      "prizeYenValue": 1000,
+      "winnerCount": 5,
+      "deadline": "2026-12-14T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "giftCard",
+      "entryURL": "https://plus.chunichi.co.jp/present/article/73/25963/",
       "imageURL": null
     },
     {
@@ -325,6 +339,34 @@
       "imageURL": null
     },
     {
+      "id": "mypl-niimi-quiz-202612",
+      "organiser": "まいぷれ［新見市］×にいみいろ",
+      "name": "2026年12月プレゼントクイズ",
+      "prize": "QUOカード1,000円分",
+      "prizeYenValue": 1000,
+      "winnerCount": 5,
+      "deadline": "2026-12-20T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "giftCard",
+      "entryURL": "https://niimi.mypl.net/article/present_niimi/114245",
+      "imageURL": null
+    },
+    {
+      "id": "chunichi-quiz-1475",
+      "organiser": "中日新聞Web",
+      "name": "ご当地ニュースクイズ（1475）",
+      "prize": "QUOカード1,000円分",
+      "prizeYenValue": 1000,
+      "winnerCount": 5,
+      "deadline": "2026-12-20T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "giftCard",
+      "entryURL": "https://plus.chunichi.co.jp/present/article/73/25976/",
+      "imageURL": null
+    },
+    {
       "id": "kewpie-quiz-202611",
       "organiser": "キユーピー",
       "name": "おしえて！キユーピー クイズキャンペーン 2026年11月分",
@@ -364,6 +406,20 @@
       "formOnly": true,
       "genre": "ticket",
       "entryURL": "https://www.tv-asahi.co.jp/minato/present/",
+      "imageURL": null
+    },
+    {
+      "id": "sapporo-koho-quiz-202612",
+      "organiser": "札幌市",
+      "name": "広報クイズ令和8年12月号",
+      "prize": "QUOカード等",
+      "prizeYenValue": null,
+      "winnerCount": null,
+      "deadline": "2026-12-21T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "giftCard",
+      "entryURL": "https://www.city.sapporo.jp/s015/230662.html",
       "imageURL": null
     },
     {
@@ -829,6 +885,20 @@
       "imageURL": null
     },
     {
+      "id": "gaora-taisho-trinity-202612",
+      "organiser": "GAORA",
+      "name": "大正製薬トリニティーライン Hazumieエッセンスジェル",
+      "prize": "Hazumieエッセンスジェル",
+      "prizeYenValue": null,
+      "winnerCount": 341,
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "sample",
+      "entryURL": "https://www.gaora.co.jp/present/form/716",
+      "imageURL": null
+    },
+    {
       "id": "toshocard-quiz-202612",
       "organiser": "日本図書普及",
       "name": "図書カードNEXT 今月のクイズ 12月分",
@@ -868,6 +938,20 @@
       "formOnly": true,
       "genre": "food",
       "entryURL": "https://f-portal.pref.fukushima.lg.jp/ja/portal/articles/detail?articleId=6b062c8b91f5c348f4d3ccd1",
+      "imageURL": null
+    },
+    {
+      "id": "crea-pgm-okinawa-202612",
+      "organiser": "CREA（文藝春秋）",
+      "name": "PGMホテルリゾート沖縄 ペア宿泊券プレゼント",
+      "prize": "ペア宿泊券",
+      "prizeYenValue": null,
+      "winnerCount": 4,
+      "deadline": "2027-01-07T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "ticket",
+      "entryURL": "https://crea.bunshun.jp/articles/-/60832",
       "imageURL": null
     },
     {
@@ -955,6 +1039,20 @@
       "imageURL": null
     },
     {
+      "id": "chunichi-dragons-202701",
+      "organiser": "中日新聞Web",
+      "name": "月刊ドラゴンズ2027年1月号プレゼント",
+      "prize": "中日ドラゴンズ選手サイン入り色紙",
+      "prizeYenValue": null,
+      "winnerCount": null,
+      "deadline": "2027-01-19T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "other",
+      "entryURL": "https://plus.chunichi.co.jp/present/article/73/25983/",
+      "imageURL": null
+    },
+    {
       "id": "tokyo-np-winter-2026",
       "organiser": "東京新聞",
       "name": "冬のプレゼントキャンペーン 2026-2027",
@@ -966,6 +1064,34 @@
       "formOnly": true,
       "genre": "giftCard",
       "entryURL": "https://www.tokyo-np.co.jp/koudoku/2026huyu",
+      "imageURL": null
+    },
+    {
+      "id": "tokyu-hotels-comforts-present-d",
+      "organiser": "東急ホテルズ",
+      "name": "comforts.jp PRESENT D賞",
+      "prize": "東京麹町東急REIホテル デラックスツイン1泊朝食付きペア宿泊券",
+      "prizeYenValue": null,
+      "winnerCount": 2,
+      "deadline": "2027-01-31T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "ticket",
+      "entryURL": "https://www.comforts.jp/present/",
+      "imageURL": null
+    },
+    {
+      "id": "asahi-kasei-saran-no1-quiz",
+      "organiser": "旭化成ホームプロダクツ",
+      "name": "サランラップ売上No.1キャンペーン クイズコース",
+      "prize": "JCBギフトカード100万円分",
+      "prizeYenValue": 1000000,
+      "winnerCount": 1,
+      "deadline": "2027-01-31T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "giftCard",
+      "entryURL": "https://ahp-web.jp/saran/cpn2026/",
       "imageURL": null
     },
     {
