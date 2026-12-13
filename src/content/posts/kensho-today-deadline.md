@@ -11,6 +11,8 @@ draft: false
 
 12月13日が締切の懸賞は**5件**、明日締切は**4件**だよ。全部、公式のキャンペーンだけを載せてる。カードをタップすると公式の応募ページに飛ぶよ。締切が近い順に並べたから、気になるものから先に応募してね。このページは毎日更新してるよ。
 
+<a href="https://apps.apple.com/jp/app/id6838990413" target="_blank" rel="noopener" style="display:flex;gap:14px;align-items:center;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:14px;text-decoration:none;color:inherit;margin:0 0 20px;"><span role="img" aria-label="懸賞カレンダー アプリアイコン" style="display:block;width:72px;height:72px;border-radius:22%;flex-shrink:0;background-image:url('/images/kensho-calendar/icon.png');background-size:cover;background-position:center;"></span><span><strong style="display:block;font-size:1.05em;">懸賞カレンダー｜締切管理アプリ</strong><span style="display:block;opacity:.75;font-size:.9em;margin-top:4px;">締切前日に通知が来るから取りこぼしなし。毎朝おすすめ3件、応募記録もワンタップ。無料・iPhone対応</span><span style="display:block;margin-top:6px;font-weight:700;">App Storeでダウンロード →</span></span></a>
+
 ## 今日（12月13日）締切
 
 <a href="https://ny-group.jp/blogs/news/news-rv20261201" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="RIVERET クリスマスキャンペーン" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-today-deadline/cards/riveret-christmas-2026.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">RIVERET｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">クリスマスキャンペーン</div><div style="line-height:1.5;">賞品：パスタプレート＋スプーンM＋フォークM特別セット（ホワイト）（10名）</div><div style="font-weight:700;color:#c0392b;">締切：12月13日 12:00</div></div></div></a>
@@ -39,6 +41,5 @@ draft: false
 
 懸賞は締切日がバラバラで、気づいたら終わってたってことが多いんだよね。うちは応募したものを全部記録して、締切順に並べて管理してるよ。その仕組みをそのままアプリにしたのが「懸賞カレンダー」で、締切前日に通知が来るから取りこぼしが減るよ。
 
-- [懸賞カレンダーをApp Storeで見る](https://apps.apple.com/jp/app/id6838990413)
 - [12月締切の懸賞まとめ52件](/blog/kensho-december-deadline/)
 - [現金・Amazonギフトカード・JCBギフトカードが当たる懸賞まとめ30件](/blog/kensho-giftcard-cash/)

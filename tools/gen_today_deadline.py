@@ -30,6 +30,22 @@ UA = ("Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) "
       "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1")
 
 
+APP_CARD = (
+    '<a href="https://apps.apple.com/jp/app/id6838990413" target="_blank" rel="noopener" '
+    'style="display:flex;gap:14px;align-items:center;border:1px solid rgba(128,128,128,.35);'
+    'border-radius:12px;padding:14px;text-decoration:none;color:inherit;margin:0 0 20px;">'
+    '<span role="img" aria-label="懸賞カレンダー アプリアイコン" '
+    'style="display:block;width:72px;height:72px;border-radius:22%;flex-shrink:0;'
+    "background-image:url('/images/kensho-calendar/icon.png');"
+    'background-size:cover;background-position:center;"></span>'
+    '<span>'
+    '<strong style="display:block;font-size:1.05em;">懸賞カレンダー｜締切管理アプリ</strong>'
+    '<span style="display:block;opacity:.75;font-size:.9em;margin-top:4px;">'
+    '締切前日に通知が来るから取りこぼしなし。毎朝おすすめ3件、応募記録もワンタップ。無料・iPhone対応</span>'
+    '<span style="display:block;margin-top:6px;font-weight:700;">App Storeでダウンロード →</span>'
+    "</span></a>"
+)
+
 def fmt_deadline(iso: str) -> str:
     dt = datetime.fromisoformat(iso)
     if dt.hour == 23 and dt.minute >= 59:
@@ -197,6 +213,8 @@ def main() -> int:
         "全部、公式のキャンペーンだけを載せてる。カードをタップすると公式の応募ページに飛ぶよ。"
         "締切が近い順に並べたから、気になるものから先に応募してね。このページは毎日更新してるよ。",
         "",
+        APP_CARD,
+        "",
         f"## 今日（{date_jp}）締切",
         "",
     ]
@@ -219,7 +237,6 @@ def main() -> int:
         "うちは応募したものを全部記録して、締切順に並べて管理してるよ。"
         "その仕組みをそのままアプリにしたのが「懸賞カレンダー」で、締切前日に通知が来るから取りこぼしが減るよ。",
         "",
-        "- [懸賞カレンダーをApp Storeで見る](https://apps.apple.com/jp/app/id6838990413)",
         "- [12月締切の懸賞まとめ52件](/blog/kensho-december-deadline/)",
         "- [現金・Amazonギフトカード・JCBギフトカードが当たる懸賞まとめ30件](/blog/kensho-giftcard-cash/)",
         "",
