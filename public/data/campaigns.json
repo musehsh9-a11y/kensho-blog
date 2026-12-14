@@ -1,91 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T10:48:55+09:00",
+  "updatedAt": "2026-12-14T11:10:00+09:00",
   "campaigns": [
-    {
-      "id": "riveret-christmas-2026",
-      "organiser": "RIVERET",
-      "name": "クリスマスキャンペーン",
-      "prize": "パスタプレート＋スプーンM＋フォークM特別セット（ホワイト）",
-      "prizeYenValue": null,
-      "winnerCount": 10,
-      "deadline": "2026-12-13T12:00:00+09:00",
-      "entryMethod": "form",
-      "formOnly": true,
-      "genre": "dailyGoods",
-      "entryURL": "https://ny-group.jp/blogs/news/news-rv20261201",
-      "imageURL": null
-    },
-    {
-      "id": "futaba-dandy-quo",
-      "organiser": "フタバ食品",
-      "name": "ダンディーQUOカードプレゼントキャンペーン",
-      "prize": "ダンディーチョコレート オリジナルQUOカード1,000円分",
-      "prizeYenValue": 1000,
-      "winnerCount": 500,
-      "deadline": "2026-12-13T23:59:00+09:00",
-      "entryMethod": "form",
-      "formOnly": true,
-      "genre": "giftCard",
-      "entryURL": null,
-      "imageURL": null
-    },
-    {
-      "id": "fm-nagasaki-smile-2026",
-      "organiser": "FM長崎",
-      "name": "スマイル・キャンペーン2026",
-      "prize": "ヒルトン長崎ペア宿泊券",
-      "prizeYenValue": null,
-      "winnerCount": 1,
-      "deadline": "2026-12-13T23:59:00+09:00",
-      "entryMethod": "form",
-      "formOnly": true,
-      "genre": "ticket",
-      "entryURL": "https://www.fmnagasaki.co.jp/2026/11/09/%e3%82%b9%e3%83%9e%e3%82%a4%e3%83%ab%e3%83%bb%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%9a%e3%83%bc%e3%83%b32026-%e9%96%8b%e5%82%86%ef%bc%81/",
-      "imageURL": null
-    },
-    {
-      "id": "toynes-santa-2026",
-      "organiser": "東京玩具人形協同組合",
-      "name": "サンタプレゼント",
-      "prize": "22種類のおもちゃから希望の1点",
-      "prizeYenValue": null,
-      "winnerCount": 48,
-      "deadline": "2026-12-13T23:59:00+09:00",
-      "entryMethod": "form",
-      "formOnly": true,
-      "genre": "other",
-      "entryURL": "https://www.toynes.jp/santapresent/",
-      "imageURL": null
-    },
-    {
-      "id": "yaizu-onsen-2026",
-      "organiser": "焼津市",
-      "name": "焼津温泉プレゼントキャンペーン",
-      "prize": "焼津温泉タオル＋焼津温泉の素（3袋）＋やいちゃんのぷっくりシール",
-      "prizeYenValue": null,
-      "winnerCount": 20,
-      "deadline": "2026-12-13T23:59:00+09:00",
-      "entryMethod": "form",
-      "formOnly": true,
-      "genre": "other",
-      "entryURL": "https://www.city.yaizu.lg.jp/event/kanko/info-00683.html",
-      "imageURL": null
-    },
-    {
-      "id": "ex-endeval",
-      "organiser": "エクス",
-      "name": "新製品リリース記念キャンペーン",
-      "prize": "A賞ギフトカード50,000円分／B賞QUOカード1,000円分",
-      "prizeYenValue": null,
-      "winnerCount": 51,
-      "deadline": "2026-12-14T17:00:00+09:00",
-      "entryMethod": "form",
-      "formOnly": true,
-      "genre": "giftCard",
-      "entryURL": null,
-      "imageURL": null
-    },
     {
       "id": "sakuranbo-xmas-2026",
       "organiser": "さくらんぼテレビ",
@@ -129,6 +45,48 @@
       "imageURL": null
     },
     {
+      "id": "chunichi-comet-book-202612",
+      "organiser": "中日新聞Web",
+      "name": "絵本『コメットのはじめてのクリスマス』プレゼント",
+      "prize": "絵本『コメットのはじめてのクリスマス』",
+      "prizeYenValue": null,
+      "winnerCount": 1,
+      "deadline": "2026-12-14T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "other",
+      "entryURL": "https://plus.chunichi.co.jp/present/article/73/25959/",
+      "imageURL": null
+    },
+    {
+      "id": "chunichi-kurouma-book-202612",
+      "organiser": "中日新聞Web",
+      "name": "絵本『くろうまブランキー』プレゼント",
+      "prize": "絵本『くろうまブランキー』",
+      "prizeYenValue": null,
+      "winnerCount": 1,
+      "deadline": "2026-12-14T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "other",
+      "entryURL": "https://plus.chunichi.co.jp/present/article/73/25958/",
+      "imageURL": null
+    },
+    {
+      "id": "andrew-eggtart-x-4",
+      "organiser": "アンドリューのエッグタルト",
+      "name": "公式Xフォロー＆リポストキャンペーン（第4弾）",
+      "prize": "エッグタルト12個入り＋保冷バッグ",
+      "prizeYenValue": null,
+      "winnerCount": 5,
+      "deadline": "2026-12-14T23:59:00+09:00",
+      "entryMethod": "x",
+      "formOnly": false,
+      "genre": "food",
+      "entryURL": "https://eggtart.jp/x%e3%83%95%e3%82%a9%e3%83%ad%e3%83%bc%ef%bc%86%e3%83%aa%e3%83%9d%e3%82%b9%e3%83%88%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%9a%e3%83%bc%e3%83%b3-%e5%bf%9c%e5%8b%9f%e8%a6%8f%e7%b4%84/",
+      "imageURL": null
+    },
+    {
       "id": "ja-yanagawa-202612",
       "organiser": "JA柳川",
       "name": "12月のクイズ",
@@ -168,6 +126,34 @@
       "formOnly": true,
       "genre": "other",
       "entryURL": "https://www.pref.saitama.lg.jp/a0314/sainokuni/sainokuni-kensei-202612p12.html",
+      "imageURL": null
+    },
+    {
+      "id": "chunichi-asao-talk-2027",
+      "organiser": "中日新聞Web",
+      "name": "浅尾拓也新春トークショー2027",
+      "prize": "2027年1月11日開催ペアチケット",
+      "prizeYenValue": null,
+      "winnerCount": null,
+      "deadline": "2026-12-15T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "ticket",
+      "entryURL": "https://plus.chunichi.co.jp/present/article/73/25961/",
+      "imageURL": null
+    },
+    {
+      "id": "jrc-akita-x-202612",
+      "organiser": "日本赤十字社秋田県支部",
+      "name": "公式Xフォロー＆リポストキャンペーン",
+      "prize": "公式キャラクター「ハートラちゃん」ぬいぐるみ（大）",
+      "prizeYenValue": null,
+      "winnerCount": 1,
+      "deadline": "2026-12-15T23:59:00+09:00",
+      "entryMethod": "x",
+      "formOnly": false,
+      "genre": "other",
+      "entryURL": "https://www.jrc.or.jp/chapter/akita/news/2026/1201_057068.html",
       "imageURL": null
     },
     {
@@ -367,6 +353,20 @@
       "imageURL": null
     },
     {
+      "id": "toho-cinemas-xmas-x",
+      "organiser": "TOHOシネマズ",
+      "name": "公式Xフォロー＆リポスト『クリスマスプレゼント』キャンペーン",
+      "prize": "TOHOシネマズ ギフトカード（デジタルギフト）5,000円分",
+      "prizeYenValue": 5000,
+      "winnerCount": 5,
+      "deadline": "2026-12-20T23:59:00+09:00",
+      "entryMethod": "x",
+      "formOnly": false,
+      "genre": "giftCard",
+      "entryURL": "https://www.tohotheater.jp/campaign/toho_christmasgift-xcp.html",
+      "imageURL": null
+    },
+    {
       "id": "kewpie-quiz-202611",
       "organiser": "キユーピー",
       "name": "おしえて！キユーピー クイズキャンペーン 2026年11月分",
@@ -476,6 +476,20 @@
       "formOnly": true,
       "genre": "dailyGoods",
       "entryURL": "https://www.daiichisankyo-hc.co.jp/site_lulu/lulu-a/75th/",
+      "imageURL": null
+    },
+    {
+      "id": "eatand-sozai-quiz-202612",
+      "organiser": "イートアンドフーズ（大阪王将）",
+      "name": "素材のおいしさクイズキャンペーン",
+      "prize": "ぷるもち水餃子を含む冷凍食品セット（6パック）",
+      "prizeYenValue": null,
+      "winnerCount": 10,
+      "deadline": "2026-12-23T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "food",
+      "entryURL": "https://www.eat-and.jp/foods/enjoy/information/27.html",
       "imageURL": null
     },
     {
@@ -619,6 +633,20 @@
       "imageURL": null
     },
     {
+      "id": "bandainamco-gashapon-xmas-x",
+      "organiser": "バンダイナムコ アミューズメント（ガシャポンのデパート）",
+      "name": "クリスマスプレゼント！Xフォロー＆リポストキャンペーン",
+      "prize": "Coke ONドリンクチケット3枚",
+      "prizeYenValue": null,
+      "winnerCount": 1225,
+      "deadline": "2026-12-25T23:59:00+09:00",
+      "entryMethod": "x",
+      "formOnly": false,
+      "genre": "ticket",
+      "entryURL": "https://bandainamco-am.co.jp/others/capsule-toy-store/topics/2026Xmas_cp.html",
+      "imageURL": null
+    },
+    {
       "id": "fukui-fukunotayori-12",
       "organiser": "福井県",
       "name": "広報誌『福のたより』12月号プレゼント",
@@ -689,17 +717,17 @@
       "imageURL": null
     },
     {
-      "id": "denchi-kogyokai-2026",
-      "organiser": "電池工業会",
-      "name": "電池月間PRキャンペーンクイズ（2026年度）",
-      "prize": "JCBギフトカード5万円分／QUOカード1,000円分",
+      "id": "gatta-202701-present",
+      "organiser": "gatta!web",
+      "name": "2027年1月号読者プレゼント",
+      "prize": "伯方の塩セット",
       "prizeYenValue": null,
-      "winnerCount": 105,
-      "deadline": "2026-12-31T23:59:00+09:00",
+      "winnerCount": 3,
+      "deadline": "2026-12-31T17:30:00+09:00",
       "entryMethod": "form",
       "formOnly": true,
-      "genre": "giftCard",
-      "entryURL": null,
+      "genre": "food",
+      "entryURL": "https://www.okaze-gatta.jp/present/",
       "imageURL": null
     },
     {
@@ -899,6 +927,20 @@
       "imageURL": null
     },
     {
+      "id": "seims-line-202612",
+      "organiser": "セイムス",
+      "name": "セイムスの年末“LINE”大抽選会 友だち限定キャンペーン",
+      "prize": "Nintendo Switch 2等の複数賞品",
+      "prizeYenValue": null,
+      "winnerCount": 1000,
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "entryMethod": "line",
+      "formOnly": false,
+      "genre": "other",
+      "entryURL": "https://seims-202612-nnmt-line.neo-atatter.com/rules",
+      "imageURL": null
+    },
+    {
       "id": "toshocard-quiz-202612",
       "organiser": "日本図書普及",
       "name": "図書カードNEXT 今月のクイズ 12月分",
@@ -910,6 +952,34 @@
       "formOnly": true,
       "genre": "giftCard",
       "entryURL": "https://www.toshocard.com/booktopics/quiz/",
+      "imageURL": null
+    },
+    {
+      "id": "chunichi-corona-cinema-202701",
+      "organiser": "中日新聞Web",
+      "name": "コロナシネマワールド 映画鑑賞券",
+      "prize": "映画鑑賞券",
+      "prizeYenValue": null,
+      "winnerCount": null,
+      "deadline": "2027-01-04T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "ticket",
+      "entryURL": "https://plus.chunichi.co.jp/present/article/73/25956/",
+      "imageURL": null
+    },
+    {
+      "id": "chunichi-midland-cinema-202701",
+      "organiser": "中日新聞Web",
+      "name": "ミッドランドスクエア シネマ・ミッドランドシネマ 名古屋空港 共通劇場招待券",
+      "prize": "共通劇場招待券",
+      "prizeYenValue": null,
+      "winnerCount": null,
+      "deadline": "2027-01-04T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "ticket",
+      "entryURL": "https://plus.chunichi.co.jp/present/article/73/25957/",
       "imageURL": null
     },
     {
@@ -983,6 +1053,20 @@
       "imageURL": null
     },
     {
+      "id": "cookingsalt50th-quiz",
+      "organiser": "塩事業センター",
+      "name": "クッキングソルト50周年記念クイズ",
+      "prize": "Aコース ビッグサイズクッション10名／Bコース QUOカード5,000円分50名",
+      "prizeYenValue": 5000,
+      "winnerCount": 60,
+      "deadline": "2027-01-13T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "giftCard",
+      "entryURL": "https://www.prkcps.com/cookingsalt50th/",
+      "imageURL": null
+    },
+    {
       "id": "kanagawa-sagami-water-202612",
       "organiser": "神奈川県営水道",
       "name": "広報紙「さがみの水」プレゼントクイズ 令和8年12月号",
@@ -1011,17 +1095,17 @@
       "imageURL": null
     },
     {
-      "id": "okashi-quiz-2026",
-      "organiser": "全日本菓子協会",
-      "name": "お菓子クイズキャンペーン2026",
-      "prize": "お菓子詰め合わせ3,300円相当",
-      "prizeYenValue": 3300,
-      "winnerCount": 3300,
+      "id": "kdh-denki-hoan-20261112",
+      "organiser": "関東電気保安協会",
+      "name": "広報誌「電気と保安」2026年11・12月号プレゼントクイズ",
+      "prize": "giftee Box 1,000円分",
+      "prizeYenValue": 1000,
+      "winnerCount": 50,
       "deadline": "2027-01-15T23:59:00+09:00",
       "entryMethod": "form",
       "formOnly": true,
-      "genre": "food",
-      "entryURL": null,
+      "genre": "giftCard",
+      "entryURL": "https://www.kdh.or.jp/safe/es.html",
       "imageURL": null
     },
     {
@@ -1092,6 +1176,20 @@
       "formOnly": true,
       "genre": "giftCard",
       "entryURL": "https://ahp-web.jp/saran/cpn2026/",
+      "imageURL": null
+    },
+    {
+      "id": "tfm-special-olympics-present",
+      "organiser": "TOKYO FM",
+      "name": "「5分では伝えきれないスペシャルオリンピックスの世界」からのスペシャルプレゼント",
+      "prize": "スペシャルオリンピックス日本公式応援ソングCD『HEROES』",
+      "prizeYenValue": null,
+      "winnerCount": 10,
+      "deadline": "2027-01-31T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "other",
+      "entryURL": "https://www.tfm.co.jp/present/olympics/",
       "imageURL": null
     },
     {
