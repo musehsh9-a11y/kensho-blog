@@ -37,3 +37,11 @@ draft: false
 
 - [12月締切の懸賞まとめ52件](/blog/kensho-december-deadline/)
 - [現金・Amazonギフトカード・JCBギフトカードが当たる懸賞まとめ30件](/blog/kensho-giftcard-cash/)
+- [食品・お酒の懸賞まとめ](/blog/kensho-food/)
+- [チケット・招待券の懸賞まとめ](/blog/kensho-ticket/)
+- [日用品・生活雑貨の懸賞まとめ](/blog/kensho-daily-goods/)
+- [サンプル・モニター・その他の懸賞まとめ](/blog/kensho-sample-other/)
+- [来月以降締切の懸賞まとめ](/blog/kensho-january-deadline/)
+- [当選人数100名以上の懸賞まとめ](/blog/kensho-many-winners/)
+- [高額賞品の懸賞まとめ](/blog/kensho-high-value/)
+- [X・LINEで応募できる懸賞まとめ](/blog/kensho-x-line/)

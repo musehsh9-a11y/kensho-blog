@@ -8,7 +8,9 @@ from the feed; nothing is invented.
 """
 import json
 import os
+import re
 import sys
+from datetime import datetime, timedelta, timezone
 from concurrent.futures import ThreadPoolExecutor
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -19,7 +21,14 @@ FEED = os.path.join(ROOT, "public", "data", "campaigns.json")
 POSTS = os.path.join(ROOT, "src", "content", "posts")
 CARDS_DIR = os.path.join(ROOT, "public", "images", "kensho-genre-cards", "cards")
 TODAY_CARDS = os.path.join(ROOT, "public", "images", "kensho-today-deadline", "cards")
-TODAY = "2026-12-15"
+JST = timezone(timedelta(hours=9))
+TODAY_DT = datetime.now(JST).date()
+TODAY = TODAY_DT.isoformat()
+MONTH_LABEL = f"{TODAY_DT.year}年{TODAY_DT.month}月"
+# 「来月以降締切」ページ: slugは kensho-january-deadline のまま、対象月だけ繰り上げる
+_next = (TODAY_DT.replace(day=28) + timedelta(days=4)).replace(day=1)
+NEXT_MONTH = _next.strftime("%Y-%m")
+NEXT_MONTH_LABEL = f"{_next.year}年{_next.month}月"
 
 
 def download(c):
@@ -77,13 +86,13 @@ def main():
     def genre(*gs):
         return [c for c in active if c["genre"] in gs]
 
-    jan = [c for c in active if c["deadline"][:7] >= "2027-01"]
-    jan_only = [c for c in jan if c["deadline"][:7] == "2027-01"]
+    jan = [c for c in active if c["deadline"][:7] >= NEXT_MONTH]
+    jan_only = [c for c in jan if c["deadline"][:7] == NEXT_MONTH]
     many = [c for c in active if (c.get("winnerCount") or 0) >= 100]
     high = [c for c in active if (c.get("prizeYenValue") or 0) >= 1000]
     xl = [c for c in active if c["entryMethod"] in ("x", "line")]
-    max_winners = max(c["winnerCount"] for c in many)
-    top_prize = max(high, key=lambda c: c["prizeYenValue"])
+    max_winners = max((c["winnerCount"] for c in many), default=0)
+    top_prize = max(high, key=lambda c: c["prizeYenValue"], default=None)
 
     specs = [
         ("kensho-food", "食品・お酒の懸賞まとめ", genre("food"),
@@ -98,15 +107,15 @@ def main():
         ("kensho-sample-other", "サンプル・モニター・その他ジャンルの懸賞まとめ", genre("sample", "other"),
          "/images/kensho-beginner-guide/hero.jpg", ["懸賞", "サンプル", "モニター"],
          "サンプル・モニター系と、その他ジャンルに分類した懸賞を合わせて{n}件。ジャンル分けしにくいけど面白いものが混ざってるよ。締切が近い順に並べたから、気になるものから見てね。"),
-        ("kensho-january-deadline", "2027年1月以降締切の懸賞まとめ", jan,
+        ("kensho-january-deadline", f"{NEXT_MONTH_LABEL}以降締切の懸賞まとめ", jan,
          "/images/kensho-today-deadline/hero.jpg", ["懸賞", "1月", "締切"],
-         "2027年1月以降が締切の懸賞、{n}件まとめたよ。うち1月締切が" + str(len(jan_only)) + "件で、残りは2月・3月締切。年内に慌てなくていい分、じっくり選べるのがいいところ。締切が近い順だよ。"),
+         f"{NEXT_MONTH_LABEL}以降が締切の懸賞、{{n}}件まとめたよ。うち{_next.month}月締切が" + str(len(jan_only)) + "件で、残りはその先の締切。慌てなくていい分、じっくり選べるのがいいところ。締切が近い順だよ。"),
         ("kensho-many-winners", "当選人数100名以上の懸賞まとめ", many,
          "/images/kensho-win-announcement/hero.jpg", ["懸賞", "当選人数", "大枠"],
          "当選人数が100名以上の大枠懸賞だけを{n}件集めたよ。一番多いのは" + f"{max_winners:,}名" + "枠。人数が多いからって当たるとは限らないけど、10名枠よりは気持ち的に狙いやすいよね。締切が近い順に並べたよ。"),
         ("kensho-high-value", "高額賞品の懸賞まとめ", high,
          "/images/kensho-giftcard-cash/hero.jpg", ["懸賞", "高額", "ギフトカード"],
-         "賞品の金額が公表されてる中で、1,000円以上のものを{n}件集めたよ。一番大きいのは" + top_prize["organiser"] + "の" + top_prize["prize"] + "。夢があるよね。締切が近い順に並べたよ。"),
+         "賞品の金額が公表されてる中で、1,000円以上のものを{n}件集めたよ。" + (f"一番大きいのは{top_prize['organiser']}の{top_prize['prize']}。夢があるよね。" if top_prize else "") + "締切が近い順に並べたよ。"),
         ("kensho-x-line", "X・LINEで応募できる懸賞まとめ", xl,
          "/images/kensho-closed-open/hero.jpg", ["懸賞", "X", "LINE"],
          "フォームじゃなくてX・LINEから応募する懸賞、{n}件まとめたよ。フォロー＆リポストとか、LINEの友だち追加が条件のものが多いから、応募前に公式ページで条件を確認してね。締切が近い順だよ。"),
@@ -122,21 +131,28 @@ def main():
     for slug, label, rows, hero, tags, intro in specs:
         n = len(rows)
         names = top_names(rows)
-        title = f"{label}{n}件【2026年12月】{'・'.join(names)}ほか"
+        title = f"{label}{n}件【{MONTH_LABEL}】{'・'.join(names)}ほか"
         if slug == "kensho-many-winners":
-            title = f"{label}{n}件｜最大{max_winners:,}名【2026年12月】"
-        if slug == "kensho-high-value":
-            title = f"{label}{n}件｜{top_prize['prize']}ほか【2026年12月】"
+            title = f"{label}{n}件｜最大{max_winners:,}名【{MONTH_LABEL}】"
+        if slug == "kensho-high-value" and top_prize:
+            title = f"{label}{n}件｜{top_prize['prize']}ほか【{MONTH_LABEL}】"
         if slug == "kensho-january-deadline":
-            title = f"{label}{n}件｜1月締切{len(jan_only)}件ほか【2026年12月】"
+            title = f"{label}{n}件｜{_next.month}月締切{len(jan_only)}件ほか【{MONTH_LABEL}】"
         desc_names = "、".join(top_names(rows, 3))
         desc = (f"{desc_names}など、{label}を{n}件まとめたよ。"
                 "全部公式のキャンペーンで、賞品・当選人数・締切つき。"
-                "カードをタップすると公式の応募ページに飛ぶよ（2026年12月15日時点）。")
+                f"カードをタップすると公式の応募ページに飛ぶよ（{TODAY_DT.year}年{TODAY_DT.month}月{TODAY_DT.day}日時点）。")
+        path = os.path.join(POSTS, slug + ".md")
+        published = TODAY
+        if os.path.exists(path):
+            m = re.search(r"^published:\s*(\S+)", open(path, encoding="utf-8").read(), re.M)
+            if m:
+                published = m.group(1)
         lines = [
             "---",
             f"title: {q(title)}",
-            f"published: {TODAY}",
+            f"published: {published}",
+            f"updated: {TODAY}",
             f"description: {q(desc)}",
             f"image: {q(hero)}",
             f"tags: {tags}",
@@ -171,10 +187,13 @@ def main():
             if s2 != slug:
                 lines.append(f"- [{l2}{n2}件](/blog/{s2}/)")
         lines.append("")
-        path = os.path.join(POSTS, slug + ".md")
         with open(path, "w", encoding="utf-8") as f:
             f.write("\n".join(lines))
         print(slug, n, title)
+    if os.path.isdir(CARDS_DIR):
+        for fn in os.listdir(CARDS_DIR):
+            if os.path.splitext(fn)[0] not in used:
+                os.remove(os.path.join(CARDS_DIR, fn))
 
 
 if __name__ == "__main__":

@@ -282,6 +282,14 @@ draft: false
 - [当選連絡の記事](/blog/kensho-win-announcement/)
 - [応募管理表の記事](/blog/kensho-management-table/)
 - [懸賞の期待値シミュレーター](https://musehsh9-a11y.github.io/sweepstakes-app/kitaichi/)
+- [食品・お酒の懸賞まとめ](/blog/kensho-food/)
+- [チケット・招待券の懸賞まとめ](/blog/kensho-ticket/)
+- [日用品・生活雑貨の懸賞まとめ](/blog/kensho-daily-goods/)
+- [サンプル・モニター・その他の懸賞まとめ](/blog/kensho-sample-other/)
+- [来月以降締切の懸賞まとめ](/blog/kensho-january-deadline/)
+- [当選人数100名以上の懸賞まとめ](/blog/kensho-many-winners/)
+- [高額賞品の懸賞まとめ](/blog/kensho-high-value/)
+- [X・LINEで応募できる懸賞まとめ](/blog/kensho-x-line/)
 
 ## まとめ：12月締切の懸賞は日付と時刻を見て早い順に
 
