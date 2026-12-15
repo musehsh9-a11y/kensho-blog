@@ -1,91 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T11:10:00+09:00",
+  "updatedAt": "2026-12-15T12:10:00+09:00",
   "campaigns": [
-    {
-      "id": "sakuranbo-xmas-2026",
-      "organiser": "さくらんぼテレビ",
-      "name": "Xmas BIG プレゼント '26",
-      "prize": "B賞 ブックオフ買物券3,000円分",
-      "prizeYenValue": 3000,
-      "winnerCount": 5,
-      "deadline": "2026-12-14T23:59:00+09:00",
-      "entryMethod": "form",
-      "formOnly": true,
-      "genre": "giftCard",
-      "entryURL": "https://www.sakuranbo.co.jp/present/xmas2026/",
-      "imageURL": null
-    },
-    {
-      "id": "chunichi-quiz-1474",
-      "organiser": "中日新聞Web",
-      "name": "ご当地ニュースクイズ（1474）",
-      "prize": "QUOカード1,000円分",
-      "prizeYenValue": 1000,
-      "winnerCount": 5,
-      "deadline": "2026-12-14T23:59:00+09:00",
-      "entryMethod": "form",
-      "formOnly": true,
-      "genre": "giftCard",
-      "entryURL": "https://plus.chunichi.co.jp/present/article/73/25964/",
-      "imageURL": null
-    },
-    {
-      "id": "chunichi-quiz-1473",
-      "organiser": "中日新聞Web",
-      "name": "ご当地ニュースクイズ（1473）",
-      "prize": "QUOカード1,000円分",
-      "prizeYenValue": 1000,
-      "winnerCount": 5,
-      "deadline": "2026-12-14T23:59:00+09:00",
-      "entryMethod": "form",
-      "formOnly": true,
-      "genre": "giftCard",
-      "entryURL": "https://plus.chunichi.co.jp/present/article/73/25963/",
-      "imageURL": null
-    },
-    {
-      "id": "chunichi-comet-book-202612",
-      "organiser": "中日新聞Web",
-      "name": "絵本『コメットのはじめてのクリスマス』プレゼント",
-      "prize": "絵本『コメットのはじめてのクリスマス』",
-      "prizeYenValue": null,
-      "winnerCount": 1,
-      "deadline": "2026-12-14T23:59:00+09:00",
-      "entryMethod": "form",
-      "formOnly": true,
-      "genre": "other",
-      "entryURL": "https://plus.chunichi.co.jp/present/article/73/25959/",
-      "imageURL": null
-    },
-    {
-      "id": "chunichi-kurouma-book-202612",
-      "organiser": "中日新聞Web",
-      "name": "絵本『くろうまブランキー』プレゼント",
-      "prize": "絵本『くろうまブランキー』",
-      "prizeYenValue": null,
-      "winnerCount": 1,
-      "deadline": "2026-12-14T23:59:00+09:00",
-      "entryMethod": "form",
-      "formOnly": true,
-      "genre": "other",
-      "entryURL": "https://plus.chunichi.co.jp/present/article/73/25958/",
-      "imageURL": null
-    },
-    {
-      "id": "andrew-eggtart-x-4",
-      "organiser": "アンドリューのエッグタルト",
-      "name": "公式Xフォロー＆リポストキャンペーン（第4弾）",
-      "prize": "エッグタルト12個入り＋保冷バッグ",
-      "prizeYenValue": null,
-      "winnerCount": 5,
-      "deadline": "2026-12-14T23:59:00+09:00",
-      "entryMethod": "x",
-      "formOnly": false,
-      "genre": "food",
-      "entryURL": "https://eggtart.jp/x%e3%83%95%e3%82%a9%e3%83%ad%e3%83%bc%ef%bc%86%e3%83%aa%e3%83%9d%e3%82%b9%e3%83%88%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%9a%e3%83%bc%e3%83%b3-%e5%bf%9c%e5%8b%9f%e8%a6%8f%e7%b4%84/",
-      "imageURL": null
-    },
     {
       "id": "ja-yanagawa-202612",
       "organiser": "JA柳川",
@@ -185,6 +101,34 @@
       "imageURL": null
     },
     {
+      "id": "jatown-x-20261214",
+      "organiser": "JAタウン",
+      "name": "Xフォロー＆リポスト キャンペーン（2026年12月14日〜12月17日）",
+      "prize": "湘南ゴールドブレンドティー",
+      "prizeYenValue": null,
+      "winnerCount": 1,
+      "deadline": "2026-12-17T23:59:00+09:00",
+      "entryMethod": "x",
+      "formOnly": false,
+      "genre": "food",
+      "entryURL": "https://www.ja-town.com/shop/twitternews/twitter-campaign20261214-1217.aspx",
+      "imageURL": null
+    },
+    {
+      "id": "mynavi-news-x-kitkat-202612",
+      "organiser": "マイナビニュース",
+      "name": "公式Xフォロー＆RPキャンペーン",
+      "prize": "キットカット ホリデイサンタ3点セット",
+      "prizeYenValue": null,
+      "winnerCount": 3,
+      "deadline": "2026-12-17T23:59:00+09:00",
+      "entryMethod": "x",
+      "formOnly": false,
+      "genre": "food",
+      "entryURL": "https://news.mynavi.jp/article/20261208-5453388/",
+      "imageURL": null
+    },
+    {
       "id": "fct-christmas-dream-2026",
       "organiser": "福島中央テレビ",
       "name": "中テレクリスマスドリーム2026 プレゼントキャンペーン",
@@ -196,6 +140,20 @@
       "formOnly": true,
       "genre": "giftCard",
       "entryURL": "https://www.fct.co.jp/form/594",
+      "imageURL": null
+    },
+    {
+      "id": "tvk-kanaful-20261213",
+      "organiser": "tvk",
+      "name": "カナフルTVプレゼント 2026年12月13日分",
+      "prize": "久津間製粉株式会社「特撰詰合せ」",
+      "prizeYenValue": null,
+      "winnerCount": 3,
+      "deadline": "2026-12-18T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "food",
+      "entryURL": "https://www.tvk-yokohama.com/kanaful/present.html",
       "imageURL": null
     },
     {
@@ -423,6 +381,20 @@
       "imageURL": null
     },
     {
+      "id": "chunichi-quiz-1476",
+      "organiser": "中日新聞Web",
+      "name": "ご当地ニュースクイズ（1476）",
+      "prize": "QUOカード5,000円分",
+      "prizeYenValue": 5000,
+      "winnerCount": 3,
+      "deadline": "2026-12-21T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "giftCard",
+      "entryURL": "https://plus.chunichi.co.jp/present/article/73/25977/",
+      "imageURL": null
+    },
+    {
       "id": "hotel1899-presentclub-2026",
       "organiser": "ホテル1899東京",
       "name": "1899プレゼントクラブ",
@@ -644,6 +616,34 @@
       "formOnly": false,
       "genre": "ticket",
       "entryURL": "https://bandainamco-am.co.jp/others/capsule-toy-store/topics/2026Xmas_cp.html",
+      "imageURL": null
+    },
+    {
+      "id": "ponta-xmas-mission-2026-x",
+      "organiser": "Ponta",
+      "name": "ざっくぅとPontaのXmas MISSION 2026",
+      "prize": "JTB旅行券10万円分、Pontaポイント10,000ポイント、Amazonギフトカード5,000円分など",
+      "prizeYenValue": null,
+      "winnerCount": 1000,
+      "deadline": "2026-12-25T23:59:00+09:00",
+      "entryMethod": "x",
+      "formOnly": false,
+      "genre": "giftCard",
+      "entryURL": "https://www.ponta.jp/c/campaign/xmasmission2026/",
+      "imageURL": null
+    },
+    {
+      "id": "izumi-youme-line-202612",
+      "organiser": "イズミ・ゆめタウン",
+      "name": "youme×お文具といっしょ ゆめクリスマスLINEスタンプラリー",
+      "prize": "お文具といっしょ ラバーキーホルダー等",
+      "prizeYenValue": null,
+      "winnerCount": 100,
+      "deadline": "2026-12-25T23:59:00+09:00",
+      "entryMethod": "line",
+      "formOnly": false,
+      "genre": "other",
+      "entryURL": "https://www.izumi.jp/tenpo/saijo/event/20261120-614698",
       "imageURL": null
     },
     {
@@ -941,6 +941,34 @@
       "imageURL": null
     },
     {
+      "id": "bsasahi-sokoyama-202612",
+      "organiser": "BS朝日",
+      "name": "そこに山があるから 番組プレゼント",
+      "prize": "マムート「マクン 2.0 ソフトシェル フーデッド ジャケット」",
+      "prizeYenValue": null,
+      "winnerCount": 5,
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "other",
+      "entryURL": "https://www.bs-asahi.co.jp/sokoyama/present/20261201/",
+      "imageURL": null
+    },
+    {
+      "id": "sugi-line-quopay-202612",
+      "organiser": "スギ薬局グループ",
+      "name": "最大1万円分のスギ薬局グループ専用QUOカードPayが当たる！LINEお友だちキャンペーン",
+      "prize": "スギ薬局グループ専用QUOカードPay 最大1万円分",
+      "prizeYenValue": null,
+      "winnerCount": 196,
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "entryMethod": "line",
+      "formOnly": false,
+      "genre": "giftCard",
+      "entryURL": "https://www.sugi-net.jp/sugi-channel/4986",
+      "imageURL": null
+    },
+    {
       "id": "toshocard-quiz-202612",
       "organiser": "日本図書普及",
       "name": "図書カードNEXT 今月のクイズ 12月分",
@@ -983,6 +1011,20 @@
       "imageURL": null
     },
     {
+      "id": "chunichi-res-tote-202612",
+      "organiser": "中日新聞Web",
+      "name": "Re-S（リーズ）折りたためるエアバッグトート 90周年記念ロゴ",
+      "prize": "Re-S（リーズ）折りたためるエアバッグトート 90周年記念ロゴ",
+      "prizeYenValue": null,
+      "winnerCount": 5,
+      "deadline": "2027-01-04T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "dailyGoods",
+      "entryURL": "https://plus.chunichi.co.jp/present/article/73/25994/",
+      "imageURL": null
+    },
+    {
       "id": "moranbon-sukiyaki-202612",
       "organiser": "モランボン",
       "name": "すき焼のたれ＆しゃぶしゃぶ プレゼントキャンペーン",
@@ -1022,6 +1064,20 @@
       "formOnly": true,
       "genre": "ticket",
       "entryURL": "https://crea.bunshun.jp/articles/-/60832",
+      "imageURL": null
+    },
+    {
+      "id": "chunichi-vivant-sticker-202612",
+      "organiser": "中日新聞Web",
+      "name": "映画『VIVANT』オリジナルステッカー（非売品）",
+      "prize": "映画『VIVANT』オリジナルステッカー（非売品）",
+      "prizeYenValue": null,
+      "winnerCount": 2,
+      "deadline": "2027-01-07T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "other",
+      "entryURL": "https://plus.chunichi.co.jp/present/article/73/25989/",
       "imageURL": null
     },
     {
