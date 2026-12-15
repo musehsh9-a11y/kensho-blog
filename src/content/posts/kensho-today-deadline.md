@@ -35,6 +35,7 @@ draft: false
 
 懸賞は締切日がバラバラで、気づいたら終わってたってことが多いんだよね。うちは応募したものを全部記録して、締切順に並べて管理してるよ。その仕組みをそのままアプリにしたのが「懸賞カレンダー」で、締切前日に通知が来るから取りこぼしが減るよ。
 
+- [今月締切の懸賞まとめ](/blog/kensho-monthly-deadline/)
 - [12月締切の懸賞まとめ52件](/blog/kensho-december-deadline/)
 - [現金・Amazonギフトカード・JCBギフトカードが当たる懸賞まとめ30件](/blog/kensho-giftcard-cash/)
 - [食品・お酒の懸賞まとめ](/blog/kensho-food/)
