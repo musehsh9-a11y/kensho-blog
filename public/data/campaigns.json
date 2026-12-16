@@ -1,77 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T12:10:00+09:00",
+  "updatedAt": "2026-12-16T11:30:53+09:00",
   "campaigns": [
-    {
-      "id": "ja-yanagawa-202612",
-      "organiser": "JA柳川",
-      "name": "12月のクイズ",
-      "prize": "JA柳川農産物加工品",
-      "prizeYenValue": null,
-      "winnerCount": 10,
-      "deadline": "2026-12-15T23:59:00+09:00",
-      "entryMethod": "form",
-      "formOnly": true,
-      "genre": "food",
-      "entryURL": "https://www.yanagawa-fk-ja.or.jp/2026_11_31504.html",
-      "imageURL": null
-    },
-    {
-      "id": "cocola-202612",
-      "organiser": "web cocola",
-      "name": "12月号 総勢40名様に当たる 読者プレゼント",
-      "prize": "A賞『中島みゆき 劇場版「夜会」セレクション』ムビチケ鑑賞券 1組2名（総勢40名）",
-      "prizeYenValue": null,
-      "winnerCount": 40,
-      "deadline": "2026-12-15T23:59:00+09:00",
-      "entryMethod": "form",
-      "formOnly": true,
-      "genre": "ticket",
-      "entryURL": "https://cocola.jp/12%e6%9c%88%e5%8f%b7%e3%80%80%e7%b7%8f%e5%8b%a240%e5%90%8d%e6%a7%98%e3%81%ab%e5%bd%93%e3%81%9f%e3%82%8b-%e8%aa%ad%e8%80%85%e3%83%97%e3%83%ac%e3%82%bc%e3%83%b3%e3%83%88/",
-      "imageURL": null
-    },
-    {
-      "id": "saitama-sainokuni-202612",
-      "organiser": "埼玉県",
-      "name": "「彩の国だより」令和8年12月号 クイズ＆プレゼント",
-      "prize": "COEDO瓶6本入りテイスティングセットほか",
-      "prizeYenValue": null,
-      "winnerCount": 50,
-      "deadline": "2026-12-15T23:59:00+09:00",
-      "entryMethod": "form",
-      "formOnly": true,
-      "genre": "other",
-      "entryURL": "https://www.pref.saitama.lg.jp/a0314/sainokuni/sainokuni-kensei-202612p12.html",
-      "imageURL": null
-    },
-    {
-      "id": "chunichi-asao-talk-2027",
-      "organiser": "中日新聞Web",
-      "name": "浅尾拓也新春トークショー2027",
-      "prize": "2027年1月11日開催ペアチケット",
-      "prizeYenValue": null,
-      "winnerCount": null,
-      "deadline": "2026-12-15T23:59:00+09:00",
-      "entryMethod": "form",
-      "formOnly": true,
-      "genre": "ticket",
-      "entryURL": "https://plus.chunichi.co.jp/present/article/73/25961/",
-      "imageURL": null
-    },
-    {
-      "id": "jrc-akita-x-202612",
-      "organiser": "日本赤十字社秋田県支部",
-      "name": "公式Xフォロー＆リポストキャンペーン",
-      "prize": "公式キャラクター「ハートラちゃん」ぬいぐるみ（大）",
-      "prizeYenValue": null,
-      "winnerCount": 1,
-      "deadline": "2026-12-15T23:59:00+09:00",
-      "entryMethod": "x",
-      "formOnly": false,
-      "genre": "other",
-      "entryURL": "https://www.jrc.or.jp/chapter/akita/news/2026/1201_057068.html",
-      "imageURL": null
-    },
     {
       "id": "seria-senryu-2026",
       "organiser": "セリア",
@@ -126,6 +56,20 @@
       "formOnly": false,
       "genre": "food",
       "entryURL": "https://news.mynavi.jp/article/20261208-5453388/",
+      "imageURL": null
+    },
+    {
+      "id": "takanofoods-line-202612",
+      "organiser": "タカノフーズ",
+      "name": "便利絹豆腐発売記念 料理派vsそのまま派 どっち？キャンペーン",
+      "prize": "詰め合わせ等",
+      "prizeYenValue": null,
+      "winnerCount": 100,
+      "deadline": "2026-12-18T17:00:00+09:00",
+      "entryMethod": "line",
+      "formOnly": false,
+      "genre": "food",
+      "entryURL": "https://clcpn.jp/m/takanofoods2612/",
       "imageURL": null
     },
     {
@@ -325,6 +269,34 @@
       "imageURL": null
     },
     {
+      "id": "rcc-fukutomi-ticket",
+      "organiser": "RCC中国放送",
+      "name": "コレクター福富太郎の眼 チケプレ",
+      "prize": "展覧会チケット ペア",
+      "prizeYenValue": null,
+      "winnerCount": 10,
+      "deadline": "2026-12-20T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "ticket",
+      "entryURL": "https://club.rcc.jp/campaigns/a1885945-5b64-4b4b-bd8b-f2b5e238ace1",
+      "imageURL": null
+    },
+    {
+      "id": "boatrace-pregacha-2026",
+      "organiser": "BOAT RACE",
+      "name": "ボートレースプレゼントガチャ（SG第41回グランプリ）",
+      "prize": "出場レーサーサイン入りGPジャンパー、大会記念Tシャツ、大会記念トートバッグ、ウッド調ラウンド加湿器",
+      "prizeYenValue": null,
+      "winnerCount": 135,
+      "deadline": "2026-12-20T23:59:00+09:00",
+      "entryMethod": "line",
+      "formOnly": false,
+      "genre": "other",
+      "entryURL": "https://www.br-pregacha.jp/",
+      "imageURL": null
+    },
+    {
       "id": "kewpie-quiz-202611",
       "organiser": "キユーピー",
       "name": "おしえて！キユーピー クイズキャンペーン 2026年11月分",
@@ -521,6 +493,34 @@
       "imageURL": null
     },
     {
+      "id": "jcom-quo-quiz-2",
+      "organiser": "J:COM",
+      "name": "クイズに答えてQUOカードPayプレゼント＜第2弾＞",
+      "prize": "QUOカードPay 500円分",
+      "prizeYenValue": 500,
+      "winnerCount": 50,
+      "deadline": "2026-12-24T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "giftCard",
+      "entryURL": "https://fun.myjcom.jp/user/present/present3503.html",
+      "imageURL": null
+    },
+    {
+      "id": "chintai-youtrust-line",
+      "organiser": "CHINTAI×YOUTRUST",
+      "name": "住まいも、仕事もアップデート！社会人応援キャンペーン",
+      "prize": "tower（山崎実業）ギフト",
+      "prizeYenValue": null,
+      "winnerCount": 300,
+      "deadline": "2026-12-24T23:59:00+09:00",
+      "entryMethod": "line",
+      "formOnly": false,
+      "genre": "dailyGoods",
+      "entryURL": "https://prtimes.jp/main/html/rd/p/000000235.000003782.html",
+      "imageURL": null
+    },
+    {
       "id": "marine-diving-202611",
       "organiser": "Marine Diving web",
       "name": "今月のプレゼント",
@@ -644,6 +644,20 @@
       "formOnly": false,
       "genre": "other",
       "entryURL": "https://www.izumi.jp/tenpo/saijo/event/20261120-614698",
+      "imageURL": null
+    },
+    {
+      "id": "suntory-allfree-line-202612",
+      "organiser": "サントリー",
+      "name": "オールフリー 20万名様プレゼントキャンペーン",
+      "prize": "オールフリー350ml無料引き換えクーポン",
+      "prizeYenValue": null,
+      "winnerCount": 200000,
+      "deadline": "2026-12-25T23:59:00+09:00",
+      "entryMethod": "line",
+      "formOnly": false,
+      "genre": "food",
+      "entryURL": "https://mobile.suntory.co.jp/cpn/non-al/allfree/B2612ALF1/",
       "imageURL": null
     },
     {
@@ -969,6 +983,62 @@
       "imageURL": null
     },
     {
+      "id": "fukuoka-quiz-202612",
+      "organiser": "福岡県農林水産物ブランド化推進協議会",
+      "name": "クイズ＆プレゼント12月",
+      "prize": "八女電照菊のブーケ",
+      "prizeYenValue": null,
+      "winnerCount": 5,
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "other",
+      "entryURL": "https://www.fs-fukuoka.com/enjoy/present",
+      "imageURL": null
+    },
+    {
+      "id": "weltec-concool-sample-2026",
+      "organiser": "ウエルテック",
+      "name": "コンクールＦミニサンプル4本プレゼント",
+      "prize": "コンクールFミニサンプル4本セット",
+      "prizeYenValue": null,
+      "winnerCount": 4500,
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "sample",
+      "entryURL": "https://beauty-wellness.net/concool/ctrl/1451",
+      "imageURL": null
+    },
+    {
+      "id": "hakira-newflavor-2026",
+      "organiser": "まめコミ／ハキラ",
+      "name": "「ハキラ」新フレーバー発売キャンペーン",
+      "prize": "A賞 ハキラオリジナル厚手キャンバスポケットマルチトート",
+      "prizeYenValue": null,
+      "winnerCount": 50,
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "dailyGoods",
+      "entryURL": "https://www.mamecomi.jp/trial/302/detail",
+      "imageURL": null
+    },
+    {
+      "id": "jcom-hazumie-202612",
+      "organiser": "J:COM",
+      "name": "トリニティーライン Hazumie エッセンスジェル 3本セットプレゼント",
+      "prize": "Hazumie エッセンスジェル3本セット",
+      "prizeYenValue": null,
+      "winnerCount": 387,
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "dailyGoods",
+      "entryURL": "https://fun.myjcom.jp/user/present/precam202612mgk_t.html",
+      "imageURL": null
+    },
+    {
       "id": "toshocard-quiz-202612",
       "organiser": "日本図書普及",
       "name": "図書カードNEXT 今月のクイズ 12月分",
@@ -1095,6 +1165,20 @@
       "imageURL": null
     },
     {
+      "id": "toyoalumi-ekco-photo",
+      "organiser": "東洋アルミエコープロダクツ",
+      "name": "写真で教えて！おうちの換気扇キャンペーン",
+      "prize": "QUOカード10,000円分",
+      "prizeYenValue": 10000,
+      "winnerCount": 30,
+      "deadline": "2027-01-10T23:59:00+09:00",
+      "entryMethod": "line",
+      "formOnly": false,
+      "genre": "giftCard",
+      "entryURL": "https://geppy-cms.com/toyoalumi-ekco-photoCP/",
+      "imageURL": null
+    },
+    {
       "id": "hisamitsu-feitas-202612",
       "organiser": "久光製薬",
       "name": "フェイタスZプレミアム 効きめで選ぶ キャンペーン",
@@ -1106,6 +1190,20 @@
       "formOnly": true,
       "genre": "other",
       "entryURL": "https://www.hisamitsu.info/feitas/campaign/",
+      "imageURL": null
+    },
+    {
+      "id": "jema-kanki-day-2026",
+      "organiser": "日本電機工業会",
+      "name": "11月9日（いい空気）は換気の日 プレゼントキャンペーン",
+      "prize": "神戸牛／Wチャンス賞品",
+      "prizeYenValue": null,
+      "winnerCount": 110,
+      "deadline": "2027-01-11T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "food",
+      "entryURL": "https://www.kanki-day.jp/campaign2026/",
       "imageURL": null
     },
     {
@@ -1193,6 +1291,20 @@
       "imageURL": null
     },
     {
+      "id": "keiba-chikusan-2026-5",
+      "organiser": "馬事畜産振興協議会",
+      "name": "KEIBA♡CHIKUSANキャンペーン2026 第5期",
+      "prize": "銘柄和牛1万円相当",
+      "prizeYenValue": 10000,
+      "winnerCount": 20,
+      "deadline": "2027-01-28T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "food",
+      "entryURL": "https://www.keibalovechikusan.com/lp/klc2026cp/",
+      "imageURL": null
+    },
+    {
       "id": "tokyo-np-winter-2026",
       "organiser": "東京新聞",
       "name": "冬のプレゼントキャンペーン 2026-2027",
@@ -1246,6 +1358,20 @@
       "formOnly": true,
       "genre": "other",
       "entryURL": "https://www.tfm.co.jp/present/olympics/",
+      "imageURL": null
+    },
+    {
+      "id": "ja-tokyo-agripark-028",
+      "organiser": "JA東京アグリパーク",
+      "name": "第28回プレゼント企画",
+      "prize": "イチゴ",
+      "prizeYenValue": null,
+      "winnerCount": 10,
+      "deadline": "2027-01-31T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "food",
+      "entryURL": "https://mailmagazine.agripark.tokyo/present/2026/028/",
       "imageURL": null
     },
     {
