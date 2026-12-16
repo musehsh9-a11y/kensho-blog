@@ -1,25 +1,27 @@
 ---
-title: '日用品・生活雑貨の懸賞まとめ12件【2026年12月】セメダイン・エバラ食品ほか'
+title: '日用品・生活雑貨の懸賞まとめ15件【2026年12月】セメダイン・J:COMほか'
 published: 2026-12-15
-updated: 2026-12-15
-description: 'セメダイン、エバラ食品、第一三共ヘルスケアなど、日用品・生活雑貨の懸賞まとめを12件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月15日時点）。'
+updated: 2026-12-16
+description: 'セメダイン、J:COM、CHINTAI×YOUTRUSTなど、日用品・生活雑貨の懸賞まとめを15件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月16日時点）。'
 image: '/images/kensho-form-only/hero.jpg'
 tags: ['懸賞', '日用品', '生活雑貨']
 category: '懸賞解説'
 draft: false
 ---
 
-洗剤とか家庭紙とか、生活にそのまま使える日用品・生活雑貨の懸賞が12件。地味だけど当たったら普通にうれしいやつ。締切が近い順に並べたよ。
+洗剤とか家庭紙とか、生活にそのまま使える日用品・生活雑貨の懸賞が15件。地味だけど当たったら普通にうれしいやつ。締切が近い順に並べたよ。
 
 <a href="https://apps.apple.com/jp/app/id6838990413" target="_blank" rel="noopener" style="display:flex;gap:14px;align-items:center;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:14px;text-decoration:none;color:inherit;margin:0 0 20px;"><span role="img" aria-label="懸賞カレンダー アプリアイコン" style="display:block;width:72px;height:72px;border-radius:22%;flex-shrink:0;background-image:url('/images/kensho-calendar/icon.png');background-size:cover;background-position:center;"></span><span><strong style="display:block;font-size:1.05em;">懸賞カレンダー｜締切管理アプリ</strong><span style="display:block;opacity:.75;font-size:.9em;margin-top:4px;">締切前日に通知が来るから取りこぼしなし。毎朝おすすめ3件、応募記録もワンタップ。無料・iPhone対応</span><span style="display:block;margin-top:6px;font-weight:700;">App Storeでダウンロード →</span></span></a>
 
-## 日用品・生活雑貨の懸賞まとめ12件（締切順）
+## 日用品・生活雑貨の懸賞まとめ15件（締切順）
 
 <a href="https://www.kewpie.co.jp/cp/202611-quiz/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="キユーピー おしえて！キユーピー クイズキャンペーン 2026年11月分" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/kewpie-quiz-202611.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">キユーピー｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">おしえて！キユーピー クイズキャンペーン 2026年11月分</div><div style="line-height:1.5;">賞品：スモールバスタオル（30名）</div><div style="font-weight:700;color:#c0392b;">締切：12月21日 15:00</div></div></div></a>
 
 <a href="https://www.daiichisankyo-hc.co.jp/site_lulu/lulu-a/75th/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="第一三共ヘルスケア ルル75周年かぜのマストアイテムプレゼントキャンペーン" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/lulu-75th-2026.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">第一三共ヘルスケア｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">ルル75周年かぜのマストアイテムプレゼントキャンペーン</div><div style="line-height:1.5;">賞品：ルルおかゆ用の茶碗とレンゲセット（229名）</div><div style="font-weight:700;color:#c0392b;">締切：12月23日 17:00</div></div></div></a>
 
 <a href="https://iko-yo.net/articles/26483" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="いこーよ 日本製マーク家庭紙プレゼント" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/ikoyo-kateishi-2026.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">いこーよ｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">日本製マーク家庭紙プレゼント</div><div style="line-height:1.5;">賞品：段ボールいっぱいの家庭紙詰め合わせ（3,000円相当）（30名）</div><div style="font-weight:700;color:#c0392b;">締切：12月24日 12:00</div></div></div></a>
+
+<a href="https://prtimes.jp/main/html/rd/p/000000235.000003782.html" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="CHINTAI×YOUTRUST 住まいも、仕事もアップデート！社会人応援キャンペーン" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/chintai-youtrust-line.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">CHINTAI×YOUTRUST｜LINE応募</div><div style="font-weight:700;line-height:1.4;">住まいも、仕事もアップデート！社会人応援キャンペーン</div><div style="line-height:1.5;">賞品：tower（山崎実業）ギフト（300名）</div><div style="font-weight:700;color:#c0392b;">締切：12月24日 23:59</div></div></div></a>
 
 <a href="https://www.nakabayashi.co.jp/product/present/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background:#f7efe8;display:flex;align-items:center;justify-content:center;"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#c0392b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">ナカバヤシ｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">今月のプレゼント 12月分</div><div style="line-height:1.5;">賞品：めくりやすいクリアホルダー A4（ブラック／クリア）1点（10名）</div><div style="font-weight:700;color:#c0392b;">締切：12月25日 23:59</div></div></div></a>
 
@@ -28,6 +30,10 @@ draft: false
 <a href="https://tdy-remodel.com/rf/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="TOTO・DAIKEN・YKK AP TDYリモデルテラス第2弾キャンペーン" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/tdy-remodel-2026-2.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">TOTO・DAIKEN・YKK AP｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">TDYリモデルテラス第2弾キャンペーン</div><div style="line-height:1.5;">賞品：A賞 THERMOSスープジャー（B賞 オリジナルブランケット／C賞 キャンバスポーチ）（170名）</div><div style="font-weight:700;color:#c0392b;">締切：12月31日 23:59</div></div></div></a>
 
 <a href="https://imabari-towel.jp/shop/pages/monthly-present.aspx" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="今治タオル 今月のプレゼント 12月分" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/imabari-towel-202612.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">今治タオル｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">今月のプレゼント 12月分</div><div style="line-height:1.5;">賞品：今治タオル×バスクリン詰め合わせ（10名）</div><div style="font-weight:700;color:#c0392b;">締切：12月31日 23:59</div></div></div></a>
+
+<a href="https://www.mamecomi.jp/trial/302/detail" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="まめコミ／ハキラ 「ハキラ」新フレーバー発売キャンペーン" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/hakira-newflavor-2026.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">まめコミ／ハキラ｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">「ハキラ」新フレーバー発売キャンペーン</div><div style="line-height:1.5;">賞品：A賞 ハキラオリジナル厚手キャンバスポケットマルチトート（50名）</div><div style="font-weight:700;color:#c0392b;">締切：12月31日 23:59</div></div></div></a>
+
+<a href="https://fun.myjcom.jp/user/present/precam202612mgk_t.html" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="J:COM トリニティーライン Hazumie エッセンスジェル 3本セットプレゼント" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/jcom-hazumie-202612.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">J:COM｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">トリニティーライン Hazumie エッセンスジェル 3本セットプレゼント</div><div style="line-height:1.5;">賞品：Hazumie エッセンスジェル3本セット（387名）</div><div style="font-weight:700;color:#c0392b;">締切：12月31日 23:59</div></div></div></a>
 
 <a href="https://plus.chunichi.co.jp/present/article/73/25994/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background:#f7efe8;display:flex;align-items:center;justify-content:center;"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#c0392b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">中日新聞Web｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">Re-S（リーズ）折りたためるエアバッグトート 90周年記念ロゴ</div><div style="line-height:1.5;">賞品：Re-S（リーズ）折りたためるエアバッグトート 90周年記念ロゴ（5名）</div><div style="font-weight:700;color:#c0392b;">締切：1月4日 23:59</div></div></div></a>
 
@@ -49,10 +55,10 @@ draft: false
 - [今日締切の懸賞まとめ](/blog/kensho-today-deadline/)
 - [12月締切の懸賞まとめ52件](/blog/kensho-december-deadline/)
 - [現金・Amazonギフトカード・JCBギフトカードが当たる懸賞まとめ30件](/blog/kensho-giftcard-cash/)
-- [食品・お酒の懸賞まとめ33件](/blog/kensho-food/)
-- [チケット・招待券の懸賞まとめ13件](/blog/kensho-ticket/)
-- [サンプル・モニター・その他ジャンルの懸賞まとめ17件](/blog/kensho-sample-other/)
-- [2027年1月以降締切の懸賞まとめ24件](/blog/kensho-january-deadline/)
-- [当選人数100名以上の懸賞まとめ20件](/blog/kensho-many-winners/)
-- [高額賞品の懸賞まとめ15件](/blog/kensho-high-value/)
-- [X・LINEで応募できる懸賞まとめ9件](/blog/kensho-x-line/)
+- [食品・お酒の懸賞まとめ37件](/blog/kensho-food/)
+- [チケット・招待券の懸賞まとめ12件](/blog/kensho-ticket/)
+- [サンプル・モニター・その他ジャンルの懸賞まとめ18件](/blog/kensho-sample-other/)
+- [2027年1月以降締切の懸賞まとめ28件](/blog/kensho-january-deadline/)
+- [当選人数100名以上の懸賞まとめ27件](/blog/kensho-many-winners/)
+- [高額賞品の懸賞まとめ17件](/blog/kensho-high-value/)
+- [X・LINEで応募できる懸賞まとめ13件](/blog/kensho-x-line/)

@@ -1,25 +1,23 @@
 ---
-title: 'チケット・招待券の懸賞まとめ13件【2026年12月】バンダイナムコ アミューズメント（ガシャポンのデパート）・A2Careほか'
+title: 'チケット・招待券の懸賞まとめ12件【2026年12月】バンダイナムコ アミューズメント（ガシャポンのデパート）・A2Careほか'
 published: 2026-12-15
-updated: 2026-12-15
-description: 'バンダイナムコ アミューズメント（ガシャポンのデパート）、A2Care、web cocolaなど、チケット・招待券の懸賞まとめを13件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月15日時点）。'
+updated: 2026-12-16
+description: 'バンダイナムコ アミューズメント（ガシャポンのデパート）、A2Care、島根県など、チケット・招待券の懸賞まとめを12件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月16日時点）。'
 image: '/images/kensho-easy-win-guide/hero.jpg'
 tags: ['懸賞', 'チケット', '招待券']
 category: '懸賞解説'
 draft: false
 ---
 
-映画・舞台・イベントのチケットや招待券が当たる懸賞、13件まとめたよ。チケット系は日程が決まってるものが多いから、締切だけじゃなく公演日も公式ページで確認してね。締切が近い順だよ。
+映画・舞台・イベントのチケットや招待券が当たる懸賞、12件まとめたよ。チケット系は日程が決まってるものが多いから、締切だけじゃなく公演日も公式ページで確認してね。締切が近い順だよ。
 
 <a href="https://apps.apple.com/jp/app/id6838990413" target="_blank" rel="noopener" style="display:flex;gap:14px;align-items:center;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:14px;text-decoration:none;color:inherit;margin:0 0 20px;"><span role="img" aria-label="懸賞カレンダー アプリアイコン" style="display:block;width:72px;height:72px;border-radius:22%;flex-shrink:0;background-image:url('/images/kensho-calendar/icon.png');background-size:cover;background-position:center;"></span><span><strong style="display:block;font-size:1.05em;">懸賞カレンダー｜締切管理アプリ</strong><span style="display:block;opacity:.75;font-size:.9em;margin-top:4px;">締切前日に通知が来るから取りこぼしなし。毎朝おすすめ3件、応募記録もワンタップ。無料・iPhone対応</span><span style="display:block;margin-top:6px;font-weight:700;">App Storeでダウンロード →</span></span></a>
 
-## チケット・招待券の懸賞まとめ13件（締切順）
-
-<a href="https://cocola.jp/12%e6%9c%88%e5%8f%b7%e3%80%80%e7%b7%8f%e5%8b%a240%e5%90%8d%e6%a7%98%e3%81%ab%e5%bd%93%e3%81%9f%e3%82%8b-%e8%aa%ad%e8%80%85%e3%83%97%e3%83%ac%e3%82%bc%e3%83%b3%e3%83%88/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="web cocola 12月号 総勢40名様に当たる 読者プレゼント" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-today-deadline/cards/cocola-202612.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">web cocola｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">12月号 総勢40名様に当たる 読者プレゼント</div><div style="line-height:1.5;">賞品：A賞『中島みゆき 劇場版「夜会」セレクション』ムビチケ鑑賞券 1組2名（総勢40名）（40名）</div><div style="font-weight:700;color:#c0392b;">締切：12月15日 23:59</div></div></div></a>
-
-<a href="https://plus.chunichi.co.jp/present/article/73/25961/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background:#f7efe8;display:flex;align-items:center;justify-content:center;"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#c0392b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">中日新聞Web｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">浅尾拓也新春トークショー2027</div><div style="line-height:1.5;">賞品：2027年1月11日開催ペアチケット（人数未公表）</div><div style="font-weight:700;color:#c0392b;">締切：12月15日 23:59</div></div></div></a>
+## チケット・招待券の懸賞まとめ12件（締切順）
 
 <a href="https://www.kankou-shimane.com/shimaneengi2026/campaign.html" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="島根県 はじまりの理由を知る 縁起実感キャンペーン" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/shimane-engi-2026.webp');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">島根県｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">はじまりの理由を知る 縁起実感キャンペーン</div><div style="line-height:1.5;">賞品：県内宿泊補助券10,000円分×9名／日比谷しまね館買物券2,000円分×5名（14名）</div><div style="font-weight:700;color:#c0392b;">締切：12月20日 23:59</div></div></div></a>
+
+<a href="https://club.rcc.jp/campaigns/a1885945-5b64-4b4b-bd8b-f2b5e238ace1" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="RCC中国放送 コレクター福富太郎の眼 チケプレ" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/rcc-fukutomi-ticket.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">RCC中国放送｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">コレクター福富太郎の眼 チケプレ</div><div style="line-height:1.5;">賞品：展覧会チケット ペア（10名）</div><div style="font-weight:700;color:#c0392b;">締切：12月20日 23:59</div></div></div></a>
 
 <a href="https://www.tv-asahi.co.jp/minato/present/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background:#f7efe8;display:flex;align-items:center;justify-content:center;"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#c0392b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">テレビ朝日｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">港時間 プレゼント</div><div style="line-height:1.5;">賞品：ヨット（セーリング）スクール乗船券（ペア）（4名）</div><div style="font-weight:700;color:#c0392b;">締切：12月21日 23:59</div></div></div></a>
 
@@ -51,10 +49,10 @@ draft: false
 - [今日締切の懸賞まとめ](/blog/kensho-today-deadline/)
 - [12月締切の懸賞まとめ52件](/blog/kensho-december-deadline/)
 - [現金・Amazonギフトカード・JCBギフトカードが当たる懸賞まとめ30件](/blog/kensho-giftcard-cash/)
-- [食品・お酒の懸賞まとめ33件](/blog/kensho-food/)
-- [日用品・生活雑貨の懸賞まとめ12件](/blog/kensho-daily-goods/)
-- [サンプル・モニター・その他ジャンルの懸賞まとめ17件](/blog/kensho-sample-other/)
-- [2027年1月以降締切の懸賞まとめ24件](/blog/kensho-january-deadline/)
-- [当選人数100名以上の懸賞まとめ20件](/blog/kensho-many-winners/)
-- [高額賞品の懸賞まとめ15件](/blog/kensho-high-value/)
-- [X・LINEで応募できる懸賞まとめ9件](/blog/kensho-x-line/)
+- [食品・お酒の懸賞まとめ37件](/blog/kensho-food/)
+- [日用品・生活雑貨の懸賞まとめ15件](/blog/kensho-daily-goods/)
+- [サンプル・モニター・その他ジャンルの懸賞まとめ18件](/blog/kensho-sample-other/)
+- [2027年1月以降締切の懸賞まとめ28件](/blog/kensho-january-deadline/)
+- [当選人数100名以上の懸賞まとめ27件](/blog/kensho-many-winners/)
+- [高額賞品の懸賞まとめ17件](/blog/kensho-high-value/)
+- [X・LINEで応募できる懸賞まとめ13件](/blog/kensho-x-line/)
