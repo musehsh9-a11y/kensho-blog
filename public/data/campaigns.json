@@ -1,21 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T11:30:53+09:00",
+  "updatedAt": "2026-12-17T10:59:52+09:00",
   "campaigns": [
-    {
-      "id": "seria-senryu-2026",
-      "organiser": "セリア",
-      "name": "セリアde川柳2026",
-      "prize": "現金5万円×5名・QUOカードPayなど",
-      "prizeYenValue": null,
-      "winnerCount": 55,
-      "deadline": "2026-12-16T23:59:00+09:00",
-      "entryMethod": "form",
-      "formOnly": true,
-      "genre": "giftCard",
-      "entryURL": "https://senryu.seria-group.com/",
-      "imageURL": null
-    },
     {
       "id": "akita-townjoho-202612",
       "organiser": "あきたタウン情報",
@@ -101,6 +87,20 @@
       "imageURL": null
     },
     {
+      "id": "itepremium-x-202612",
+      "organiser": "ITE Premium",
+      "name": "公式X 第5回プレゼントキャンペーン（クリスマスプレゼント）",
+      "prize": "ケラチンシャンプー＆ケラチントリートメントのセット",
+      "prizeYenValue": null,
+      "winnerCount": 3,
+      "deadline": "2026-12-18T23:59:00+09:00",
+      "entryMethod": "x",
+      "formOnly": false,
+      "genre": "dailyGoods",
+      "entryURL": "https://itepremium.jp/pages/x-campaign-202612-xmas",
+      "imageURL": null
+    },
+    {
       "id": "prostaff-senryu-2026",
       "organiser": "プロスタッフ",
       "name": "第4回 あなたと愛車、川柳コンテスト",
@@ -112,6 +112,20 @@
       "formOnly": true,
       "genre": "other",
       "entryURL": "https://prostaff-jp.com/promo_campaign/senryu2026/",
+      "imageURL": null
+    },
+    {
+      "id": "lululun-monaki-202612",
+      "organiser": "ルルルン",
+      "name": "モナキ×ルルルン プレゼントキャンペーン",
+      "prize": "フェイスマスク ハイドラEX／ID／V 各1枚の3種セット",
+      "prizeYenValue": null,
+      "winnerCount": 100,
+      "deadline": "2026-12-19T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "sample",
+      "entryURL": "https://lululun.com/shop/information/20261215",
       "imageURL": null
     },
     {
@@ -294,6 +308,20 @@
       "formOnly": false,
       "genre": "other",
       "entryURL": "https://www.br-pregacha.jp/",
+      "imageURL": null
+    },
+    {
+      "id": "tvasahi-activechoice-x-202612",
+      "organiser": "テレビ朝日",
+      "name": "Active Choice Project Xフォロー＆リポストプレゼントキャンペーン",
+      "prize": "赤てん＆ふぐの味醂干しセット",
+      "prizeYenValue": null,
+      "winnerCount": 10,
+      "deadline": "2026-12-20T23:59:00+09:00",
+      "entryMethod": "x",
+      "formOnly": false,
+      "genre": "food",
+      "entryURL": "https://activechoice.tv-asahi.co.jp/x-presentcp/49450",
       "imageURL": null
     },
     {
@@ -521,6 +549,20 @@
       "imageURL": null
     },
     {
+      "id": "bunri-line-202612",
+      "organiser": "文理",
+      "name": "2026クリスマスキャンペーン",
+      "prize": "図書カードネットギフト500円分",
+      "prizeYenValue": 500,
+      "winnerCount": 5,
+      "deadline": "2026-12-24T23:59:00+09:00",
+      "entryMethod": "line",
+      "formOnly": false,
+      "genre": "giftCard",
+      "entryURL": "https://portal.bunri.jp/naruhodo/news_christmascp2026",
+      "imageURL": null
+    },
+    {
       "id": "marine-diving-202611",
       "organiser": "Marine Diving web",
       "name": "今月のプレゼント",
@@ -658,6 +700,20 @@
       "formOnly": false,
       "genre": "food",
       "entryURL": "https://mobile.suntory.co.jp/cpn/non-al/allfree/B2612ALF1/",
+      "imageURL": null
+    },
+    {
+      "id": "jtb-x-2026christmas",
+      "organiser": "JTB",
+      "name": "JTB公式X じぇいとんのクリスマスプレゼントキャンペーン",
+      "prize": "QUOカードPay500円分・Nintendo Switch 2・国内旅行10,000円引クーポン",
+      "prizeYenValue": 500,
+      "winnerCount": 1006,
+      "deadline": "2026-12-25T23:59:00+09:00",
+      "entryMethod": "x",
+      "formOnly": false,
+      "genre": "giftCard",
+      "entryURL": "https://www.jtb.co.jp/myjtb/campaign/x_2026christmas/",
       "imageURL": null
     },
     {
@@ -1039,6 +1095,20 @@
       "imageURL": null
     },
     {
+      "id": "pafema-x-202612",
+      "organiser": "株式会社パフェマ",
+      "name": "Amazonギフトプレゼントキャンペーン第2弾",
+      "prize": "Amazonギフト1,000円分",
+      "prizeYenValue": 1000,
+      "winnerCount": 250,
+      "deadline": "2026-12-31T23:59:00+09:00",
+      "entryMethod": "x",
+      "formOnly": false,
+      "genre": "giftCard",
+      "entryURL": "https://pafema.co.jp/archives/3001",
+      "imageURL": null
+    },
+    {
       "id": "toshocard-quiz-202612",
       "organiser": "日本図書普及",
       "name": "図書カードNEXT 今月のクイズ 12月分",
@@ -1092,6 +1162,20 @@
       "formOnly": true,
       "genre": "dailyGoods",
       "entryURL": "https://plus.chunichi.co.jp/present/article/73/25994/",
+      "imageURL": null
+    },
+    {
+      "id": "tvguide-bigp2027",
+      "organiser": "TVガイドWeb",
+      "name": "2027新春お年玉BIGプレゼントクイズ C賞",
+      "prize": "かねふく詰め合わせ",
+      "prizeYenValue": null,
+      "winnerCount": 10,
+      "deadline": "2027-01-04T23:59:00+09:00",
+      "entryMethod": "form",
+      "formOnly": true,
+      "genre": "food",
+      "entryURL": "https://www.tvguide.or.jp/news/bigp2027/",
       "imageURL": null
     },
     {
