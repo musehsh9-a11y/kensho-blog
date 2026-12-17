@@ -1,8 +1,8 @@
 ---
 title: 'チケット・招待券の懸賞まとめ12件【2026年12月】バンダイナムコ アミューズメント（ガシャポンのデパート）・A2Careほか'
 published: 2026-12-15
-updated: 2026-12-16
-description: 'バンダイナムコ アミューズメント（ガシャポンのデパート）、A2Care、島根県など、チケット・招待券の懸賞まとめを12件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月16日時点）。'
+updated: 2026-12-17
+description: 'バンダイナムコ アミューズメント（ガシャポンのデパート）、A2Care、島根県など、チケット・招待券の懸賞まとめを12件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月17日時点）。'
 image: '/images/kensho-easy-win-guide/hero.jpg'
 tags: ['懸賞', 'チケット', '招待券']
 category: '懸賞解説'
@@ -49,10 +49,10 @@ draft: false
 - [今日締切の懸賞まとめ](/blog/kensho-today-deadline/)
 - [12月締切の懸賞まとめ52件](/blog/kensho-december-deadline/)
 - [現金・Amazonギフトカード・JCBギフトカードが当たる懸賞まとめ30件](/blog/kensho-giftcard-cash/)
-- [食品・お酒の懸賞まとめ37件](/blog/kensho-food/)
-- [日用品・生活雑貨の懸賞まとめ15件](/blog/kensho-daily-goods/)
-- [サンプル・モニター・その他ジャンルの懸賞まとめ18件](/blog/kensho-sample-other/)
-- [2027年1月以降締切の懸賞まとめ28件](/blog/kensho-january-deadline/)
-- [当選人数100名以上の懸賞まとめ27件](/blog/kensho-many-winners/)
-- [高額賞品の懸賞まとめ17件](/blog/kensho-high-value/)
-- [X・LINEで応募できる懸賞まとめ13件](/blog/kensho-x-line/)
+- [食品・お酒の懸賞まとめ39件](/blog/kensho-food/)
+- [日用品・生活雑貨の懸賞まとめ16件](/blog/kensho-daily-goods/)
+- [サンプル・モニター・その他ジャンルの懸賞まとめ19件](/blog/kensho-sample-other/)
+- [2027年1月以降締切の懸賞まとめ29件](/blog/kensho-january-deadline/)
+- [当選人数100名以上の懸賞まとめ30件](/blog/kensho-many-winners/)
+- [高額賞品の懸賞まとめ18件](/blog/kensho-high-value/)
+- [X・LINEで応募できる懸賞まとめ18件](/blog/kensho-x-line/)
