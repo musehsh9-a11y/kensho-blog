@@ -1,8 +1,8 @@
 ---
 title: 'チケット・招待券の懸賞まとめ12件【2026年12月】バンダイナムコ アミューズメント（ガシャポンのデパート）・A2Careほか'
 published: 2026-12-15
-updated: 2026-12-17
-description: 'バンダイナムコ アミューズメント（ガシャポンのデパート）、A2Care、島根県など、チケット・招待券の懸賞まとめを12件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月17日時点）。'
+updated: 2026-12-18
+description: 'バンダイナムコ アミューズメント（ガシャポンのデパート）、A2Care、島根県など、チケット・招待券の懸賞まとめを12件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月18日時点）。'
 image: '/images/kensho-easy-win-guide/hero.jpg'
 tags: ['懸賞', 'チケット', '招待券']
 category: '懸賞解説'
@@ -25,7 +25,7 @@ draft: false
 
 <a href="https://fujimaki-select.com/apply.html?id=APPLY6&amp;bno=fb" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="藤巻百貨店 大人の贅沢ステイ プレゼントキャンペーン" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/fujimaki-202612.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">藤巻百貨店｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">大人の贅沢ステイ プレゼントキャンペーン</div><div style="line-height:1.5;">賞品：星野リゾート宿泊ギフト券5万円分（2名）</div><div style="font-weight:700;color:#c0392b;">締切：12月25日 23:59</div></div></div></a>
 
-<a href="https://www.a2ry.com/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background:#f7efe8;display:flex;align-items:center;justify-content:center;"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#c0392b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">A2Care｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">答えて当てよう！キャンペーン</div><div style="line-height:1.5;">賞品：東京宝塚劇場 月組公演チケット（1000名）</div><div style="font-weight:700;color:#c0392b;">締切：12月25日 23:59</div></div></div></a>
+<a href="https://www.a2ry.com/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="A2Care 答えて当てよう！キャンペーン" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/a2care-takarazuka-2026.webp');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">A2Care｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">答えて当てよう！キャンペーン</div><div style="line-height:1.5;">賞品：東京宝塚劇場 月組公演チケット（1000名）</div><div style="font-weight:700;color:#c0392b;">締切：12月25日 23:59</div></div></div></a>
 
 <a href="https://bandainamco-am.co.jp/others/capsule-toy-store/topics/2026Xmas_cp.html" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="バンダイナムコ アミューズメント（ガシャポンのデパート） クリスマスプレゼント！Xフォロー＆リポストキャンペーン" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/bandainamco-gashapon-xmas-x.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">バンダイナムコ アミューズメント（ガシャポンのデパート）｜X応募</div><div style="font-weight:700;line-height:1.4;">クリスマスプレゼント！Xフォロー＆リポストキャンペーン</div><div style="line-height:1.5;">賞品：Coke ONドリンクチケット3枚（1225名）</div><div style="font-weight:700;color:#c0392b;">締切：12月25日 23:59</div></div></div></a>
 
@@ -49,10 +49,10 @@ draft: false
 - [今日締切の懸賞まとめ](/blog/kensho-today-deadline/)
 - [12月締切の懸賞まとめ52件](/blog/kensho-december-deadline/)
 - [現金・Amazonギフトカード・JCBギフトカードが当たる懸賞まとめ30件](/blog/kensho-giftcard-cash/)
-- [食品・お酒の懸賞まとめ39件](/blog/kensho-food/)
+- [食品・お酒の懸賞まとめ36件](/blog/kensho-food/)
 - [日用品・生活雑貨の懸賞まとめ16件](/blog/kensho-daily-goods/)
 - [サンプル・モニター・その他ジャンルの懸賞まとめ19件](/blog/kensho-sample-other/)
 - [2027年1月以降締切の懸賞まとめ29件](/blog/kensho-january-deadline/)
 - [当選人数100名以上の懸賞まとめ30件](/blog/kensho-many-winners/)
 - [高額賞品の懸賞まとめ18件](/blog/kensho-high-value/)
-- [X・LINEで応募できる懸賞まとめ18件](/blog/kensho-x-line/)
+- [X・LINEで応募できる懸賞まとめ16件](/blog/kensho-x-line/)
