@@ -1,21 +1,19 @@
 ---
-title: '日用品・生活雑貨の懸賞まとめ16件【2026年12月】セメダイン・J:COMほか'
+title: '日用品・生活雑貨の懸賞まとめ15件【2026年12月】セメダイン・J:COMほか'
 published: 2026-12-15
-updated: 2026-12-18
-description: 'セメダイン、J:COM、CHINTAI×YOUTRUSTなど、日用品・生活雑貨の懸賞まとめを16件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月18日時点）。'
+updated: 2026-12-19
+description: 'セメダイン、J:COM、CHINTAI×YOUTRUSTなど、日用品・生活雑貨の懸賞まとめを15件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月19日時点）。'
 image: '/images/kensho-form-only/hero.jpg'
 tags: ['懸賞', '日用品', '生活雑貨']
 category: '懸賞解説'
 draft: false
 ---
 
-洗剤とか家庭紙とか、生活にそのまま使える日用品・生活雑貨の懸賞が16件。地味だけど当たったら普通にうれしいやつ。締切が近い順に並べたよ。
+洗剤とか家庭紙とか、生活にそのまま使える日用品・生活雑貨の懸賞が15件。地味だけど当たったら普通にうれしいやつ。締切が近い順に並べたよ。
 
 <a href="https://apps.apple.com/jp/app/id6838990413" target="_blank" rel="noopener" style="display:flex;gap:14px;align-items:center;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:14px;text-decoration:none;color:inherit;margin:0 0 20px;"><span role="img" aria-label="懸賞カレンダー アプリアイコン" style="display:block;width:72px;height:72px;border-radius:22%;flex-shrink:0;background-image:url('/images/kensho-calendar/icon.png');background-size:cover;background-position:center;"></span><span><strong style="display:block;font-size:1.05em;">懸賞カレンダー｜締切管理アプリ</strong><span style="display:block;opacity:.75;font-size:.9em;margin-top:4px;">締切前日に通知が来るから取りこぼしなし。毎朝おすすめ3件、応募記録もワンタップ。無料・iPhone対応</span><span style="display:block;margin-top:6px;font-weight:700;">App Storeでダウンロード →</span></span></a>
 
-## 日用品・生活雑貨の懸賞まとめ16件（締切順）
-
-<a href="https://itepremium.jp/pages/x-campaign-202612-xmas" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="ITE Premium 公式X 第5回プレゼントキャンペーン（クリスマスプレゼント）" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-today-deadline/cards/itepremium-x-202612.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">ITE Premium｜X応募</div><div style="font-weight:700;line-height:1.4;">公式X 第5回プレゼントキャンペーン（クリスマスプレゼント）</div><div style="line-height:1.5;">賞品：ケラチンシャンプー＆ケラチントリートメントのセット（3名）</div><div style="font-weight:700;color:#c0392b;">締切：12月18日 23:59</div></div></div></a>
+## 日用品・生活雑貨の懸賞まとめ15件（締切順）
 
 <a href="https://www.kewpie.co.jp/cp/202611-quiz/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="キユーピー おしえて！キユーピー クイズキャンペーン 2026年11月分" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/kewpie-quiz-202611.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">キユーピー｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">おしえて！キユーピー クイズキャンペーン 2026年11月分</div><div style="line-height:1.5;">賞品：スモールバスタオル（30名）</div><div style="font-weight:700;color:#c0392b;">締切：12月21日 15:00</div></div></div></a>
 
@@ -57,10 +55,10 @@ draft: false
 - [今日締切の懸賞まとめ](/blog/kensho-today-deadline/)
 - [12月締切の懸賞まとめ52件](/blog/kensho-december-deadline/)
 - [現金・Amazonギフトカード・JCBギフトカードが当たる懸賞まとめ30件](/blog/kensho-giftcard-cash/)
-- [食品・お酒の懸賞まとめ36件](/blog/kensho-food/)
+- [食品・お酒の懸賞まとめ34件](/blog/kensho-food/)
 - [チケット・招待券の懸賞まとめ12件](/blog/kensho-ticket/)
 - [サンプル・モニター・その他ジャンルの懸賞まとめ19件](/blog/kensho-sample-other/)
 - [2027年1月以降締切の懸賞まとめ29件](/blog/kensho-january-deadline/)
-- [当選人数100名以上の懸賞まとめ30件](/blog/kensho-many-winners/)
-- [高額賞品の懸賞まとめ18件](/blog/kensho-high-value/)
-- [X・LINEで応募できる懸賞まとめ16件](/blog/kensho-x-line/)
+- [当選人数100名以上の懸賞まとめ29件](/blog/kensho-many-winners/)
+- [高額賞品の懸賞まとめ17件](/blog/kensho-high-value/)
+- [X・LINEで応募できる懸賞まとめ14件](/blog/kensho-x-line/)
