@@ -1,8 +1,8 @@
 ---
 title: 'X・LINEで応募できる懸賞まとめ14件【2026年12月】サントリー・バンダイナムコ アミューズメント（ガシャポンのデパート）ほか'
 published: 2026-12-15
-updated: 2026-12-19
-description: 'サントリー、バンダイナムコ アミューズメント（ガシャポンのデパート）、JTBなど、X・LINEで応募できる懸賞まとめを14件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月19日時点）。'
+updated: 2026-12-20
+description: 'サントリー、バンダイナムコ アミューズメント（ガシャポンのデパート）、JTBなど、X・LINEで応募できる懸賞まとめを14件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月20日時点）。'
 image: '/images/kensho-closed-open/hero.jpg'
 tags: ['懸賞', 'X', 'LINE']
 category: '懸賞解説'
@@ -51,12 +51,15 @@ draft: false
 ## 他のまとめ
 
 - [今日締切の懸賞まとめ](/blog/kensho-today-deadline/)
-- [12月締切の懸賞まとめ52件](/blog/kensho-december-deadline/)
+- [12月締切の懸賞まとめ](/blog/kensho-december-deadline/)
+- [今月締切の懸賞まとめ（恒久URL・毎日更新）](/blog/kensho-monthly-deadline/)
 - [現金・Amazonギフトカード・JCBギフトカードが当たる懸賞まとめ30件](/blog/kensho-giftcard-cash/)
 - [食品・お酒の懸賞まとめ34件](/blog/kensho-food/)
 - [チケット・招待券の懸賞まとめ12件](/blog/kensho-ticket/)
 - [日用品・生活雑貨の懸賞まとめ15件](/blog/kensho-daily-goods/)
-- [サンプル・モニター・その他ジャンルの懸賞まとめ19件](/blog/kensho-sample-other/)
-- [2027年1月以降締切の懸賞まとめ29件](/blog/kensho-january-deadline/)
-- [当選人数100名以上の懸賞まとめ29件](/blog/kensho-many-winners/)
+- [サンプル・モニター・その他ジャンルの懸賞まとめ17件](/blog/kensho-sample-other/)
+- [2027年1月締切の懸賞まとめ28件](/blog/kensho-january-deadline/)
+- [当選人数100名以上の懸賞まとめ27件](/blog/kensho-many-winners/)
 - [高額賞品の懸賞まとめ17件](/blog/kensho-high-value/)
+- [今週締切×フォーム応募のみの懸賞まとめ33件](/blog/kensho-this-week-form/)
+- [フォーム応募のみ×当選100名以上の懸賞まとめ17件](/blog/kensho-form-many-winners/)
