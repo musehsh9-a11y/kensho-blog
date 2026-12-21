@@ -159,13 +159,23 @@ def main():
         if slug == "kensho-many-winners":
             title = f"{label}{n}件｜最大{max_winners:,}名【{MONTH_LABEL}】"
         if slug == "kensho-high-value" and top_prize:
-            title = f"{label}{n}件｜{top_prize['prize']}ほか【{MONTH_LABEL}】"
+            title = f"ギフトカード・高額賞品の懸賞まとめ{n}件｜{top_prize['prize']}ほか【{MONTH_LABEL}】"
+        if slug == "kensho-food":
+            title = f"食品・お酒の懸賞まとめ{n}件｜クイズ・応募フォームで当たる【{MONTH_LABEL}】"
         if extra.get("title"):
             title = extra["title"].format(n=n)
         desc_names = "、".join(top_names(rows, 3))
         desc = extra.get("desc") or (f"{desc_names}など、{label}を{n}件まとめたよ。"
                 "全部公式のキャンペーンで、賞品・当選人数・締切つき。"
                 f"カードをタップすると公式の応募ページに飛ぶよ（{TODAY_DT.year}年{TODAY_DT.month}月{TODAY_DT.day}日時点）。")
+        if slug == "kensho-food":
+            desc = (f"{desc_names}など、クイズや応募フォームで応募できる食品・お酒の懸賞を{n}件まとめたよ。"
+                    "全部公式のキャンペーンで、賞品・当選人数・締切と公式応募ページへのリンクつき。"
+                    f"締切が近い順に並べてあるよ（{TODAY_DT.year}年{TODAY_DT.month}月{TODAY_DT.day}日時点）。")
+        if slug == "kensho-high-value" and top_prize:
+            desc = (f"{top_prize['prize']}をはじめ、ギフトカードや高額賞品が当たる懸賞を{n}件まとめたよ。"
+                    "全部公式のキャンペーンで、賞品・当選人数・締切と公式応募ページへのリンクつき。"
+                    f"締切が近い順に並べてあるよ（{TODAY_DT.year}年{TODAY_DT.month}月{TODAY_DT.day}日時点）。")
         path = os.path.join(POSTS, slug + ".md")
         published = TODAY
         if os.path.exists(path):

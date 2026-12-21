@@ -1,37 +1,27 @@
 ---
-title: '今週締切の懸賞まとめ26件｜フォーム応募のみ【2026年12月】'
+title: '今週締切の懸賞まとめ21件｜フォーム応募のみ【2026年12月】'
 published: 2026-12-20
-updated: 2026-12-21
-description: 'A2Care、マリンフード、第一三共ヘルスケアなど、今週締切×フォーム応募のみの懸賞まとめを26件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月21日時点）。'
+updated: 2026-12-22
+description: 'A2Care、マリンフード、第一三共ヘルスケアなど、今週締切×フォーム応募のみの懸賞まとめを21件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月22日時点）。'
 image: '/images/kensho-december-deadline/hero.jpg'
 tags: ['懸賞', '今週締切', 'フォーム応募']
 category: '懸賞解説'
 draft: false
 ---
 
-今日から1週間以内（12月21日〜12月28日）が締切で、フォーム応募だけで狙える懸賞を26件まとめたよ。登録もフォローもなしで、その場で応募が終わるものだけ。締切が近い順に並べたから、上から片づけていくのがおすすめだよ。このページは毎日更新してるよ。
+今日から1週間以内（12月22日〜12月29日）が締切で、フォーム応募だけで狙える懸賞を21件まとめたよ。登録もフォローもなしで、その場で応募が終わるものだけ。締切が近い順に並べたから、上から片づけていくのがおすすめだよ。このページは毎日更新してるよ。
 
 <a href="https://apps.apple.com/jp/app/id6838990413" target="_blank" rel="noopener" style="display:flex;gap:14px;align-items:center;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:14px;text-decoration:none;color:inherit;margin:0 0 20px;"><span role="img" aria-label="懸賞カレンダー アプリアイコン" style="display:block;width:72px;height:72px;border-radius:22%;flex-shrink:0;background-image:url('/images/kensho-calendar/icon.png');background-size:cover;background-position:center;"></span><span><strong style="display:block;font-size:1.05em;">懸賞カレンダー｜締切管理アプリ</strong><span style="display:block;opacity:.75;font-size:.9em;margin-top:4px;">締切前日に通知が来るから取りこぼしなし。毎朝おすすめ3件、応募記録もワンタップ。無料・iPhone対応</span><span style="display:block;margin-top:6px;font-weight:700;">App Storeでダウンロード →</span></span></a>
 
 ## わたしのおすすめ3件と選び方
 
-締切が1週間以内って、後回しにすると一瞬で終わっちゃうんだよね。わたしの選び方は、まず当選人数が大きいものから応募して、残りは締切が近い順に潰していく感じ。フォームだけなら1件1〜2分で終わるから、26件でも今日中にだいぶ片づくよ。
+締切が1週間以内って、後回しにすると一瞬で終わっちゃうんだよね。わたしの選び方は、まず当選人数が大きいものから応募して、残りは締切が近い順に潰していく感じ。フォームだけなら1件1〜2分で終わるから、21件でも今日中にだいぶ片づくよ。
 
 - **A2Care**（東京宝塚劇場 月組公演チケット／当選1000名／締切12月25日）：当選枠が大きいから、まず応募しておきたい1件だよ
 - **マリンフード**（北海道 The プレミアムケーキ（フロマージュブリュレ）1箱／当選300名／締切12月24日）：当選枠が大きいから、まず応募しておきたい1件だよ
 - **第一三共ヘルスケア**（ルルおかゆ用の茶碗とレンゲセット／当選229名／締切12月23日）：当選枠が大きいから、まず応募しておきたい1件だよ
 
-## 今週締切×フォーム応募のみの懸賞まとめ26件（締切順）
-
-<a href="https://www.kewpie.co.jp/cp/202611-quiz/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="キユーピー おしえて！キユーピー クイズキャンペーン 2026年11月分" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/kewpie-quiz-202611.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">キユーピー｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">おしえて！キユーピー クイズキャンペーン 2026年11月分</div><div style="line-height:1.5;">賞品：スモールバスタオル（30名）</div><div style="font-weight:700;color:#c0392b;">締切：12月21日 15:00</div></div></div></a>
-
-<a href="https://946tanchou-aigokai.com/cranequiz30/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="釧路市タンチョウ鶴愛護会 第30回 阿寒丹頂の里 鶴クイズ" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/tanchou-crane-quiz-30.png');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">釧路市タンチョウ鶴愛護会｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">第30回 阿寒丹頂の里 鶴クイズ</div><div style="line-height:1.5;">賞品：釧路の特産品（飛翔賞10,000円相当ほか）（51名）</div><div style="font-weight:700;color:#c0392b;">締切：12月21日 23:59</div></div></div></a>
-
-<a href="https://www.tv-asahi.co.jp/minato/present/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background:#f7efe8;display:flex;align-items:center;justify-content:center;"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#c0392b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">テレビ朝日｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">港時間 プレゼント</div><div style="line-height:1.5;">賞品：ヨット（セーリング）スクール乗船券（ペア）（4名）</div><div style="font-weight:700;color:#c0392b;">締切：12月21日 23:59</div></div></div></a>
-
-<a href="https://www.city.sapporo.jp/s015/230662.html" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="札幌市 広報クイズ令和8年12月号" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/sapporo-koho-quiz-202612.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">札幌市｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">広報クイズ令和8年12月号</div><div style="line-height:1.5;">賞品：QUOカード等（人数未公表）</div><div style="font-weight:700;color:#c0392b;">締切：12月21日 23:59</div></div></div></a>
-
-<a href="https://plus.chunichi.co.jp/present/article/73/25977/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background:#f7efe8;display:flex;align-items:center;justify-content:center;"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#c0392b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">中日新聞Web｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">ご当地ニュースクイズ（1476）</div><div style="line-height:1.5;">賞品：QUOカード5,000円分（3名）</div><div style="font-weight:700;color:#c0392b;">締切：12月21日 23:59</div></div></div></a>
+## 今週締切×フォーム応募のみの懸賞まとめ21件（締切順）
 
 <a href="https://1899.jp/1899park/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="ホテル1899東京 1899プレゼントクラブ" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/hotel1899-presentclub-2026.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">ホテル1899東京｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">1899プレゼントクラブ</div><div style="line-height:1.5;">賞品：ホテル1899東京 ペア宿泊券（1名）</div><div style="font-weight:700;color:#c0392b;">締切：12月22日 10:00</div></div></div></a>
 
@@ -87,11 +77,11 @@ draft: false
 - [今月締切の懸賞まとめ（恒久URL・毎日更新）](/blog/kensho-monthly-deadline/)
 - [現金・Amazonギフトカード・JCBギフトカードが当たる懸賞まとめ30件](/blog/kensho-giftcard-cash/)
 - [食品・お酒の懸賞まとめ26件](/blog/kensho-food/)
-- [チケット・招待券の懸賞まとめ12件](/blog/kensho-ticket/)
-- [日用品・生活雑貨の懸賞まとめ15件](/blog/kensho-daily-goods/)
-- [サンプル・モニター・その他ジャンルの懸賞まとめ18件](/blog/kensho-sample-other/)
+- [チケット・招待券の懸賞まとめ11件](/blog/kensho-ticket/)
+- [日用品・生活雑貨の懸賞まとめ14件](/blog/kensho-daily-goods/)
+- [サンプル・モニター・その他ジャンルの懸賞まとめ17件](/blog/kensho-sample-other/)
 - [2027年1月締切の懸賞まとめ29件](/blog/kensho-january-deadline/)
 - [当選人数100名以上の懸賞まとめ26件](/blog/kensho-many-winners/)
-- [高額賞品の懸賞まとめ16件](/blog/kensho-high-value/)
+- [高額賞品の懸賞まとめ15件](/blog/kensho-high-value/)
 - [X・LINEで応募できる懸賞まとめ15件](/blog/kensho-x-line/)
 - [フォーム応募のみ×当選100名以上の懸賞まとめ16件](/blog/kensho-form-many-winners/)

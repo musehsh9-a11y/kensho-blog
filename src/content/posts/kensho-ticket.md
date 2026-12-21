@@ -1,21 +1,19 @@
 ---
-title: 'チケット・招待券の懸賞まとめ12件【2026年12月】バンダイナムコ アミューズメント（ガシャポンのデパート）・A2Careほか'
+title: 'チケット・招待券の懸賞まとめ11件【2026年12月】バンダイナムコ アミューズメント（ガシャポンのデパート）・A2Careほか'
 published: 2026-12-15
-updated: 2026-12-21
-description: 'バンダイナムコ アミューズメント（ガシャポンのデパート）、A2Care、ほっとこうちなど、チケット・招待券の懸賞まとめを12件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月21日時点）。'
+updated: 2026-12-22
+description: 'バンダイナムコ アミューズメント（ガシャポンのデパート）、A2Care、ほっとこうちなど、チケット・招待券の懸賞まとめを11件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月22日時点）。'
 image: '/images/kensho-easy-win-guide/hero.jpg'
 tags: ['懸賞', 'チケット', '招待券']
 category: '懸賞解説'
 draft: false
 ---
 
-映画・舞台・イベントのチケットや招待券が当たる懸賞、12件まとめたよ。チケット系は日程が決まってるものが多いから、締切だけじゃなく公演日も公式ページで確認してね。締切が近い順だよ。
+映画・舞台・イベントのチケットや招待券が当たる懸賞、11件まとめたよ。チケット系は日程が決まってるものが多いから、締切だけじゃなく公演日も公式ページで確認してね。締切が近い順だよ。
 
 <a href="https://apps.apple.com/jp/app/id6838990413" target="_blank" rel="noopener" style="display:flex;gap:14px;align-items:center;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:14px;text-decoration:none;color:inherit;margin:0 0 20px;"><span role="img" aria-label="懸賞カレンダー アプリアイコン" style="display:block;width:72px;height:72px;border-radius:22%;flex-shrink:0;background-image:url('/images/kensho-calendar/icon.png');background-size:cover;background-position:center;"></span><span><strong style="display:block;font-size:1.05em;">懸賞カレンダー｜締切管理アプリ</strong><span style="display:block;opacity:.75;font-size:.9em;margin-top:4px;">締切前日に通知が来るから取りこぼしなし。毎朝おすすめ3件、応募記録もワンタップ。無料・iPhone対応</span><span style="display:block;margin-top:6px;font-weight:700;">App Storeでダウンロード →</span></span></a>
 
-## チケット・招待券の懸賞まとめ12件（締切順）
-
-<a href="https://www.tv-asahi.co.jp/minato/present/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background:#f7efe8;display:flex;align-items:center;justify-content:center;"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#c0392b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">テレビ朝日｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">港時間 プレゼント</div><div style="line-height:1.5;">賞品：ヨット（セーリング）スクール乗船券（ペア）（4名）</div><div style="font-weight:700;color:#c0392b;">締切：12月21日 23:59</div></div></div></a>
+## チケット・招待券の懸賞まとめ11件（締切順）
 
 <a href="https://1899.jp/1899park/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="ホテル1899東京 1899プレゼントクラブ" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/hotel1899-presentclub-2026.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">ホテル1899東京｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">1899プレゼントクラブ</div><div style="line-height:1.5;">賞品：ホテル1899東京 ペア宿泊券（1名）</div><div style="font-weight:700;color:#c0392b;">締切：12月22日 10:00</div></div></div></a>
 
@@ -51,11 +49,11 @@ draft: false
 - [今月締切の懸賞まとめ（恒久URL・毎日更新）](/blog/kensho-monthly-deadline/)
 - [現金・Amazonギフトカード・JCBギフトカードが当たる懸賞まとめ30件](/blog/kensho-giftcard-cash/)
 - [食品・お酒の懸賞まとめ26件](/blog/kensho-food/)
-- [日用品・生活雑貨の懸賞まとめ15件](/blog/kensho-daily-goods/)
-- [サンプル・モニター・その他ジャンルの懸賞まとめ18件](/blog/kensho-sample-other/)
+- [日用品・生活雑貨の懸賞まとめ14件](/blog/kensho-daily-goods/)
+- [サンプル・モニター・その他ジャンルの懸賞まとめ17件](/blog/kensho-sample-other/)
 - [2027年1月締切の懸賞まとめ29件](/blog/kensho-january-deadline/)
 - [当選人数100名以上の懸賞まとめ26件](/blog/kensho-many-winners/)
-- [高額賞品の懸賞まとめ16件](/blog/kensho-high-value/)
+- [高額賞品の懸賞まとめ15件](/blog/kensho-high-value/)
 - [X・LINEで応募できる懸賞まとめ15件](/blog/kensho-x-line/)
-- [今週締切×フォーム応募のみの懸賞まとめ26件](/blog/kensho-this-week-form/)
+- [今週締切×フォーム応募のみの懸賞まとめ21件](/blog/kensho-this-week-form/)
 - [フォーム応募のみ×当選100名以上の懸賞まとめ16件](/blog/kensho-form-many-winners/)
