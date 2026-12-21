@@ -1,15 +1,15 @@
 ---
-title: 'フォーム応募のみ×当選100名以上の懸賞まとめ17件【2026年12月】'
+title: 'フォーム応募のみ×当選100名以上の懸賞まとめ16件【2026年12月】'
 published: 2026-12-20
-updated: 2026-12-20
-description: 'ウエルテック、全国ビスケット協会、A2Careなど、フォーム応募のみ×当選100名以上の懸賞まとめを17件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月20日時点）。'
+updated: 2026-12-21
+description: 'ウエルテック、全国ビスケット協会、A2Careなど、フォーム応募のみ×当選100名以上の懸賞まとめを16件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月21日時点）。'
 image: '/images/kensho-win-announcement/hero.jpg'
 tags: ['懸賞', '当選人数', 'フォーム応募']
 category: '懸賞解説'
 draft: false
 ---
 
-フォーム応募だけで狙えて、しかも当選人数が100名以上の大枠懸賞だけを17件集めたよ。登録もフォローもいらないのに枠が大きい、初心者に一番やさしい組み合わせだと思う。締切が近い順に並べたよ。このページは毎日更新してるよ。
+フォーム応募だけで狙えて、しかも当選人数が100名以上の大枠懸賞だけを16件集めたよ。登録もフォローもいらないのに枠が大きい、初心者に一番やさしい組み合わせだと思う。締切が近い順に並べたよ。このページは毎日更新してるよ。
 
 <a href="https://apps.apple.com/jp/app/id6838990413" target="_blank" rel="noopener" style="display:flex;gap:14px;align-items:center;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:14px;text-decoration:none;color:inherit;margin:0 0 20px;"><span role="img" aria-label="懸賞カレンダー アプリアイコン" style="display:block;width:72px;height:72px;border-radius:22%;flex-shrink:0;background-image:url('/images/kensho-calendar/icon.png');background-size:cover;background-position:center;"></span><span><strong style="display:block;font-size:1.05em;">懸賞カレンダー｜締切管理アプリ</strong><span style="display:block;opacity:.75;font-size:.9em;margin-top:4px;">締切前日に通知が来るから取りこぼしなし。毎朝おすすめ3件、応募記録もワンタップ。無料・iPhone対応</span><span style="display:block;margin-top:6px;font-weight:700;">App Storeでダウンロード →</span></span></a>
 
@@ -21,9 +21,7 @@ draft: false
 - **全国ビスケット協会**（A賞 近ツーリスト旅行券フリーセレクション10万円分×28名／B賞 ビスケットセット×2,280名／当選2308名／締切3月8日）：当選枠が大きいから、まず応募しておきたい1件だよ
 - **A2Care**（東京宝塚劇場 月組公演チケット／当選1000名／締切12月25日）：当選枠が大きいから、まず応募しておきたい1件だよ
 
-## フォーム応募のみ×当選100名以上の懸賞まとめ17件（締切順）
-
-<a href="https://goods.jccu.coop/cp/hccp2026/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="日本生活協同組合連合会 ヘルシーコープ プレゼントキャンペーン2026" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/jccu-healthycoop-2026.png');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">日本生活協同組合連合会｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">ヘルシーコープ プレゼントキャンペーン2026</div><div style="line-height:1.5;">賞品：コープ商品詰合せ（200名）</div><div style="font-weight:700;color:#c0392b;">締切：12月20日 23:59</div></div></div></a>
+## フォーム応募のみ×当選100名以上の懸賞まとめ16件（締切順）
 
 <a href="https://www.daiichisankyo-hc.co.jp/site_lulu/lulu-a/75th/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="第一三共ヘルスケア ルル75周年かぜのマストアイテムプレゼントキャンペーン" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/lulu-75th-2026.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">第一三共ヘルスケア｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">ルル75周年かぜのマストアイテムプレゼントキャンペーン</div><div style="line-height:1.5;">賞品：ルルおかゆ用の茶碗とレンゲセット（229名）</div><div style="font-weight:700;color:#c0392b;">締切：12月23日 17:00</div></div></div></a>
 
@@ -68,12 +66,12 @@ draft: false
 - [12月締切の懸賞まとめ](/blog/kensho-december-deadline/)
 - [今月締切の懸賞まとめ（恒久URL・毎日更新）](/blog/kensho-monthly-deadline/)
 - [現金・Amazonギフトカード・JCBギフトカードが当たる懸賞まとめ30件](/blog/kensho-giftcard-cash/)
-- [食品・お酒の懸賞まとめ34件](/blog/kensho-food/)
+- [食品・お酒の懸賞まとめ26件](/blog/kensho-food/)
 - [チケット・招待券の懸賞まとめ12件](/blog/kensho-ticket/)
 - [日用品・生活雑貨の懸賞まとめ15件](/blog/kensho-daily-goods/)
-- [サンプル・モニター・その他ジャンルの懸賞まとめ17件](/blog/kensho-sample-other/)
-- [2027年1月締切の懸賞まとめ28件](/blog/kensho-january-deadline/)
-- [当選人数100名以上の懸賞まとめ27件](/blog/kensho-many-winners/)
-- [高額賞品の懸賞まとめ17件](/blog/kensho-high-value/)
-- [X・LINEで応募できる懸賞まとめ14件](/blog/kensho-x-line/)
-- [今週締切×フォーム応募のみの懸賞まとめ33件](/blog/kensho-this-week-form/)
+- [サンプル・モニター・その他ジャンルの懸賞まとめ18件](/blog/kensho-sample-other/)
+- [2027年1月締切の懸賞まとめ29件](/blog/kensho-january-deadline/)
+- [当選人数100名以上の懸賞まとめ26件](/blog/kensho-many-winners/)
+- [高額賞品の懸賞まとめ16件](/blog/kensho-high-value/)
+- [X・LINEで応募できる懸賞まとめ15件](/blog/kensho-x-line/)
+- [今週締切×フォーム応募のみの懸賞まとめ26件](/blog/kensho-this-week-form/)

@@ -1,35 +1,19 @@
 ---
-title: '食品・お酒の懸賞まとめ34件【2026年12月】サントリー・全国ビスケット協会ほか'
+title: '食品・お酒の懸賞まとめ26件【2026年12月】サントリー・全国ビスケット協会ほか'
 published: 2026-12-15
-updated: 2026-12-20
-description: 'サントリー、全国ビスケット協会、マリンフードなど、食品・お酒の懸賞まとめを34件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月20日時点）。'
+updated: 2026-12-21
+description: 'サントリー、全国ビスケット協会、マリンフードなど、食品・お酒の懸賞まとめを26件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月21日時点）。'
 image: '/images/kensho-december-deadline/hero.jpg'
 tags: ['懸賞', '食品', 'お酒']
 category: '懸賞解説'
 draft: false
 ---
 
-食べ物・飲み物系の懸賞、公式のものだけで34件あったよ。お菓子もお酒も調味料も入ってる。食品系は当選人数が多めのものが多いから、初心者でも狙いやすいジャンルだと思う。締切が近い順に並べたから、上からチェックしてね。
+食べ物・飲み物系の懸賞、公式のものだけで26件あったよ。お菓子もお酒も調味料も入ってる。食品系は当選人数が多めのものが多いから、初心者でも狙いやすいジャンルだと思う。締切が近い順に並べたから、上からチェックしてね。
 
 <a href="https://apps.apple.com/jp/app/id6838990413" target="_blank" rel="noopener" style="display:flex;gap:14px;align-items:center;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:14px;text-decoration:none;color:inherit;margin:0 0 20px;"><span role="img" aria-label="懸賞カレンダー アプリアイコン" style="display:block;width:72px;height:72px;border-radius:22%;flex-shrink:0;background-image:url('/images/kensho-calendar/icon.png');background-size:cover;background-position:center;"></span><span><strong style="display:block;font-size:1.05em;">懸賞カレンダー｜締切管理アプリ</strong><span style="display:block;opacity:.75;font-size:.9em;margin-top:4px;">締切前日に通知が来るから取りこぼしなし。毎朝おすすめ3件、応募記録もワンタップ。無料・iPhone対応</span><span style="display:block;margin-top:6px;font-weight:700;">App Storeでダウンロード →</span></span></a>
 
-## 食品・お酒の懸賞まとめ34件（締切順）
-
-<a href="https://goods.jccu.coop/cp/hccp2026/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="日本生活協同組合連合会 ヘルシーコープ プレゼントキャンペーン2026" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/jccu-healthycoop-2026.png');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">日本生活協同組合連合会｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">ヘルシーコープ プレゼントキャンペーン2026</div><div style="line-height:1.5;">賞品：コープ商品詰合せ（200名）</div><div style="font-weight:700;color:#c0392b;">締切：12月20日 23:59</div></div></div></a>
-
-<a href="https://www.denroku.co.jp/present_info/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="でん六 今月のプレゼント 12月分" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/denroku-202612.png');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">でん六｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">今月のプレゼント 12月分</div><div style="line-height:1.5;">賞品：ピーナッツチョコ 56g 2箱（20名）</div><div style="font-weight:700;color:#c0392b;">締切：12月20日 23:59</div></div></div></a>
-
-<a href="https://jakikuchi.jp/178562.html" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="JA菊池 12月のプレゼントクイズ" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/ja-kikuchi-202612.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">JA菊池｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">12月のプレゼントクイズ</div><div style="line-height:1.5;">賞品：「和王」ロースすきやき用（2名）</div><div style="font-weight:700;color:#c0392b;">締切：12月20日 23:59</div></div></div></a>
-
-<a href="https://form.ja-group.or.jp/ja0243/quiz" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="JA全農あきた 今月のクイズ" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/ja-zennoh-akita-quiz.png');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">JA全農あきた｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">今月のクイズ</div><div style="line-height:1.5;">賞品：稲庭うどん・JA全農あきた自慢の農産物加工品詰め合わせ（10名）</div><div style="font-weight:700;color:#c0392b;">締切：12月20日 23:59</div></div></div></a>
-
-<a href="https://www.ibaraki-shokusai.net/present/detail/18399" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="茨城をたべよう 第625回プレゼント企画" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/ibaraki-duocube-202612.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">茨城をたべよう｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">第625回プレゼント企画</div><div style="line-height:1.5;">賞品：ラ・リヴィエ・ドゥ・サーブル DUO CUBE ～ほしいもショコラ～（3名）</div><div style="font-weight:700;color:#c0392b;">締切：12月20日 23:59</div></div></div></a>
-
-<a href="https://www.oppen.co.jp/present/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="オッペン化粧品 Beauty News 今月のプレゼント" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/oppen-beautynews-202612.png');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">オッペン化粧品｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">Beauty News 今月のプレゼント</div><div style="line-height:1.5;">賞品：春華堂 五穀屋 山むすび（10名）</div><div style="font-weight:700;color:#c0392b;">締切：12月20日 23:59</div></div></div></a>
-
-<a href="https://apron-web.jp/entry/present/27264/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="全農の情報誌Apron 三浦野菜ボックスを20名様に" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/apron-miura-202612.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">全農の情報誌Apron｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">三浦野菜ボックスを20名様に</div><div style="line-height:1.5;">賞品：三浦野菜ボックス（20名）</div><div style="font-weight:700;color:#c0392b;">締切：12月20日 23:59</div></div></div></a>
-
-<a href="https://activechoice.tv-asahi.co.jp/x-presentcp/49450" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background:#f7efe8;display:flex;align-items:center;justify-content:center;"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#c0392b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">テレビ朝日｜X応募</div><div style="font-weight:700;line-height:1.4;">Active Choice Project Xフォロー＆リポストプレゼントキャンペーン</div><div style="line-height:1.5;">賞品：赤てん＆ふぐの味醂干しセット（10名）</div><div style="font-weight:700;color:#c0392b;">締切：12月20日 23:59</div></div></div></a>
+## 食品・お酒の懸賞まとめ26件（締切順）
 
 <a href="https://www.sumitomolife.co.jp/djm/monetality/campaign202610/mail/#173" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="住友生命 くらしの安心＆ウェルビーイングキャンペーン" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/kewpie-quiz-sumisei.png');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">住友生命｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">くらしの安心＆ウェルビーイングキャンペーン</div><div style="line-height:1.5;">賞品：九州産黒毛和牛おまかせ焼肉(500g)eギフト、giftee Café Box 500円分など（人数未公表）</div><div style="font-weight:700;color:#c0392b;">締切：12月22日 23:59</div></div></div></a>
 
@@ -96,10 +80,10 @@ draft: false
 - [現金・Amazonギフトカード・JCBギフトカードが当たる懸賞まとめ30件](/blog/kensho-giftcard-cash/)
 - [チケット・招待券の懸賞まとめ12件](/blog/kensho-ticket/)
 - [日用品・生活雑貨の懸賞まとめ15件](/blog/kensho-daily-goods/)
-- [サンプル・モニター・その他ジャンルの懸賞まとめ17件](/blog/kensho-sample-other/)
-- [2027年1月締切の懸賞まとめ28件](/blog/kensho-january-deadline/)
-- [当選人数100名以上の懸賞まとめ27件](/blog/kensho-many-winners/)
-- [高額賞品の懸賞まとめ17件](/blog/kensho-high-value/)
-- [X・LINEで応募できる懸賞まとめ14件](/blog/kensho-x-line/)
-- [今週締切×フォーム応募のみの懸賞まとめ33件](/blog/kensho-this-week-form/)
-- [フォーム応募のみ×当選100名以上の懸賞まとめ17件](/blog/kensho-form-many-winners/)
+- [サンプル・モニター・その他ジャンルの懸賞まとめ18件](/blog/kensho-sample-other/)
+- [2027年1月締切の懸賞まとめ29件](/blog/kensho-january-deadline/)
+- [当選人数100名以上の懸賞まとめ26件](/blog/kensho-many-winners/)
+- [高額賞品の懸賞まとめ16件](/blog/kensho-high-value/)
+- [X・LINEで応募できる懸賞まとめ15件](/blog/kensho-x-line/)
+- [今週締切×フォーム応募のみの懸賞まとめ26件](/blog/kensho-this-week-form/)
+- [フォーム応募のみ×当選100名以上の懸賞まとめ16件](/blog/kensho-form-many-winners/)
