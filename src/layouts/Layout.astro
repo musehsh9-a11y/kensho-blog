@@ -149,6 +149,15 @@ const bannerOffset =
 
 		<script is:inline async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1068770674982885" crossorigin="anonymous"></script>
 
+		<!-- Google Analytics (GA4). Swup遷移はGA4拡張計測の履歴変更イベントで数えるため、手動のpage_view送信は追加しない（二重計上防止） -->
+		<script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-JFH2QJYZLL"></script>
+		<script is:inline>
+			window.dataLayer = window.dataLayer || [];
+			function gtag(){dataLayer.push(arguments);}
+			gtag('js', new Date());
+			gtag('config', 'G-JFH2QJYZLL');
+		</script>
+
 	</head>
 	<body class=" min-h-screen transition " class:list={[{"lg:is-home": isHomePage, "enable-banner": enableBanner}]}
 		  data-overlayscrollbars-initialize
