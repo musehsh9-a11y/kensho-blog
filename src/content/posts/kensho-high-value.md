@@ -1,8 +1,8 @@
 ---
 title: 'ギフトカード・高額賞品の懸賞まとめ15件｜JCBギフトカード100万円分ほか【2026年12月】'
 published: 2026-12-15
-updated: 2026-12-22
-description: 'JCBギフトカード100万円分をはじめ、ギフトカードや高額賞品が当たる懸賞を15件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切と公式応募ページへのリンクつき。締切が近い順に並べてあるよ（2026年12月22日時点）。'
+updated: 2026-12-23
+description: 'JCBギフトカード100万円分をはじめ、ギフトカードや高額賞品が当たる懸賞を15件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切と公式応募ページへのリンクつき。締切が近い順に並べてあるよ（2026年12月23日時点）。'
 image: '/images/kensho-giftcard-cash/hero.jpg'
 tags: ['懸賞', '高額', 'ギフトカード']
 category: '懸賞解説'
@@ -56,12 +56,12 @@ draft: false
 - [12月締切の懸賞まとめ](/blog/kensho-december-deadline/)
 - [今月締切の懸賞まとめ（恒久URL・毎日更新）](/blog/kensho-monthly-deadline/)
 - [現金・Amazonギフトカード・JCBギフトカードが当たる懸賞まとめ30件](/blog/kensho-giftcard-cash/)
-- [食品・お酒の懸賞まとめ26件](/blog/kensho-food/)
-- [チケット・招待券の懸賞まとめ11件](/blog/kensho-ticket/)
+- [食品・お酒の懸賞まとめ24件](/blog/kensho-food/)
+- [チケット・招待券の懸賞まとめ10件](/blog/kensho-ticket/)
 - [日用品・生活雑貨の懸賞まとめ14件](/blog/kensho-daily-goods/)
 - [サンプル・モニター・その他ジャンルの懸賞まとめ17件](/blog/kensho-sample-other/)
 - [2027年1月締切の懸賞まとめ29件](/blog/kensho-january-deadline/)
 - [当選人数100名以上の懸賞まとめ26件](/blog/kensho-many-winners/)
 - [X・LINEで応募できる懸賞まとめ15件](/blog/kensho-x-line/)
-- [今週締切×フォーム応募のみの懸賞まとめ21件](/blog/kensho-this-week-form/)
+- [今週締切×フォーム応募のみの懸賞まとめ18件](/blog/kensho-this-week-form/)
 - [フォーム応募のみ×当選100名以上の懸賞まとめ16件](/blog/kensho-form-many-winners/)
