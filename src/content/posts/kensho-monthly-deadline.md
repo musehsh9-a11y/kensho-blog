@@ -1,23 +1,19 @@
 ---
-title: '2026年12月締切の懸賞まとめ51件｜今月締切の公式キャンペーン'
+title: '2026年12月締切の懸賞まとめ49件｜今月締切の公式キャンペーン'
 published: 2026-12-15
-updated: 2026-12-23
-description: '第一三共ヘルスケア、イートアンドフーズ（大阪王将）、いこーよなど、2026年12月が締切の懸賞51件を締切日順にまとめたよ。全部公式のキャンペーンで、毎日更新してるから締切を逃さずチェックしてね。'
+updated: 2026-12-24
+description: 'いこーよ、クラシエ、第一三共ヘルスケアなど、2026年12月が締切の懸賞49件を締切日順にまとめたよ。全部公式のキャンペーンで、毎日更新してるから締切を逃さずチェックしてね。'
 image: '/images/kensho-monthly-deadline/hero.jpg'
 tags: ['懸賞', '12月', '締切']
 category: '懸賞解説'
 draft: false
 ---
 
-2026年12月が締切の懸賞は、まだ**51件**残ってるよ（当選枠は合計212,487名分）。全部、公式のキャンペーンだけを締切が近い順に並べたよ。カードをタップすると公式の応募ページに飛ぶから、気になるものから先に応募してね。このページは毎日更新してるから、ブックマークしておくと締切を逃さないよ。
+2026年12月が締切の懸賞は、まだ**49件**残ってるよ（当選枠は合計212,248名分）。全部、公式のキャンペーンだけを締切が近い順に並べたよ。カードをタップすると公式の応募ページに飛ぶから、気になるものから先に応募してね。このページは毎日更新してるから、ブックマークしておくと締切を逃さないよ。
 
 <a href="https://apps.apple.com/jp/app/id6838990413" target="_blank" rel="noopener" style="display:flex;gap:14px;align-items:center;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:14px;text-decoration:none;color:inherit;margin:0 0 20px;"><span role="img" aria-label="懸賞カレンダー アプリアイコン" style="display:block;width:72px;height:72px;border-radius:22%;flex-shrink:0;background-image:url('/images/kensho-calendar/icon.png');background-size:cover;background-position:center;"></span><span><strong style="display:block;font-size:1.05em;">懸賞カレンダー｜締切管理アプリ</strong><span style="display:block;opacity:.75;font-size:.9em;margin-top:4px;">締切前日に通知が来るから取りこぼしなし。毎朝おすすめ3件、応募記録もワンタップ。無料・iPhone対応</span><span style="display:block;margin-top:6px;font-weight:700;">App Storeでダウンロード →</span></span></a>
 
-## 今週締切（12月23日〜12月29日）：27件
-
-<a href="https://www.daiichisankyo-hc.co.jp/site_lulu/lulu-a/75th/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="第一三共ヘルスケア ルル75周年かぜのマストアイテムプレゼントキャンペーン" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-monthly-deadline/cards/lulu-75th-2026.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">第一三共ヘルスケア｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">ルル75周年かぜのマストアイテムプレゼントキャンペーン</div><div style="line-height:1.5;">賞品：ルルおかゆ用の茶碗とレンゲセット（229名）</div><div style="font-weight:700;color:#c0392b;">締切：12月23日 17:00</div></div></div></a>
-
-<a href="https://www.eat-and.jp/foods/enjoy/information/27.html" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="イートアンドフーズ（大阪王将） 素材のおいしさクイズキャンペーン" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-monthly-deadline/cards/eatand-sozai-quiz-202612.png');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">イートアンドフーズ（大阪王将）｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">素材のおいしさクイズキャンペーン</div><div style="line-height:1.5;">賞品：ぷるもち水餃子を含む冷凍食品セット（6パック）（10名）</div><div style="font-weight:700;color:#c0392b;">締切：12月23日 23:59</div></div></div></a>
+## 今週締切（12月24日〜12月30日）：25件
 
 <a href="https://iko-yo.net/articles/26483" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="いこーよ 日本製マーク家庭紙プレゼント" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-monthly-deadline/cards/ikoyo-kateishi-2026.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">いこーよ｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">日本製マーク家庭紙プレゼント</div><div style="line-height:1.5;">賞品：段ボールいっぱいの家庭紙詰め合わせ（3,000円相当）（30名）</div><div style="font-weight:700;color:#c0392b;">締切：12月24日 12:00</div></div></div></a>
 
