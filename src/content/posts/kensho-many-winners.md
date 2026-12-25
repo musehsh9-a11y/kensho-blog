@@ -1,23 +1,19 @@
 ---
-title: '当選人数100名以上の懸賞まとめ25件｜最大200,000名【2026年12月】'
+title: '当選人数100名以上の懸賞まとめ23件｜最大200,000名【2026年12月】'
 published: 2026-12-15
-updated: 2026-12-24
-description: 'サントリー、ウエルテック、かんぽ生命保険など、当選人数100名以上の懸賞まとめを25件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月24日時点）。'
+updated: 2026-12-25
+description: 'サントリー、ウエルテック、かんぽ生命保険など、当選人数100名以上の懸賞まとめを23件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月25日時点）。'
 image: '/images/kensho-win-announcement/hero.jpg'
 tags: ['懸賞', '当選人数', '大枠']
 category: '懸賞解説'
 draft: false
 ---
 
-当選人数が100名以上の大枠懸賞だけを25件集めたよ。一番多いのは200,000名枠。人数が多いからって当たるとは限らないけど、10名枠よりは気持ち的に狙いやすいよね。締切が近い順に並べたよ。
+当選人数が100名以上の大枠懸賞だけを23件集めたよ。一番多いのは200,000名枠。人数が多いからって当たるとは限らないけど、10名枠よりは気持ち的に狙いやすいよね。締切が近い順に並べたよ。
 
 <a href="https://apps.apple.com/jp/app/id6838990413" target="_blank" rel="noopener" style="display:flex;gap:14px;align-items:center;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:14px;text-decoration:none;color:inherit;margin:0 0 20px;"><span role="img" aria-label="懸賞カレンダー アプリアイコン" style="display:block;width:72px;height:72px;border-radius:22%;flex-shrink:0;background-image:url('/images/kensho-calendar/icon.png');background-size:cover;background-position:center;"></span><span><strong style="display:block;font-size:1.05em;">懸賞カレンダー｜締切管理アプリ</strong><span style="display:block;opacity:.75;font-size:.9em;margin-top:4px;">締切前日に通知が来るから取りこぼしなし。毎朝おすすめ3件、応募記録もワンタップ。無料・iPhone対応</span><span style="display:block;margin-top:6px;font-weight:700;">App Storeでダウンロード →</span></span></a>
 
-## 当選人数100名以上の懸賞まとめ25件（締切順）
-
-<a href="https://www.marinfood.co.jp/campaign/monthly/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="マリンフード 毎月のプレゼント 2026年12月分" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/marinfood-monthly-202612.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">マリンフード｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">毎月のプレゼント 2026年12月分</div><div style="line-height:1.5;">賞品：北海道 The プレミアムケーキ（フロマージュブリュレ）1箱（300名）</div><div style="font-weight:700;color:#c0392b;">締切：12月24日 23:59</div></div></div></a>
-
-<a href="https://prtimes.jp/main/html/rd/p/000000235.000003782.html" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="CHINTAI×YOUTRUST 住まいも、仕事もアップデート！社会人応援キャンペーン" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/chintai-youtrust-line.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">CHINTAI×YOUTRUST｜LINE応募</div><div style="font-weight:700;line-height:1.4;">住まいも、仕事もアップデート！社会人応援キャンペーン</div><div style="line-height:1.5;">賞品：tower（山崎実業）ギフト（300名）</div><div style="font-weight:700;color:#c0392b;">締切：12月24日 23:59</div></div></div></a>
+## 当選人数100名以上の懸賞まとめ23件（締切順）
 
 <a href="https://www.a2ry.com/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="A2Care 答えて当てよう！キャンペーン" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/a2care-takarazuka-2026.webp');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">A2Care｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">答えて当てよう！キャンペーン</div><div style="line-height:1.5;">賞品：東京宝塚劇場 月組公演チケット（1000名）</div><div style="font-weight:700;color:#c0392b;">締切：12月25日 23:59</div></div></div></a>
 
@@ -76,12 +72,12 @@ draft: false
 - [12月締切の懸賞まとめ](/blog/kensho-december-deadline/)
 - [今月締切の懸賞まとめ（恒久URL・毎日更新）](/blog/kensho-monthly-deadline/)
 - [現金・Amazonギフトカード・JCBギフトカードが当たる懸賞まとめ30件](/blog/kensho-giftcard-cash/)
-- [食品・お酒の懸賞まとめ23件](/blog/kensho-food/)
-- [チケット・招待券の懸賞まとめ10件](/blog/kensho-ticket/)
-- [日用品・生活雑貨の懸賞まとめ13件](/blog/kensho-daily-goods/)
-- [サンプル・モニター・その他ジャンルの懸賞まとめ17件](/blog/kensho-sample-other/)
+- [食品・お酒の懸賞まとめ22件](/blog/kensho-food/)
+- [チケット・招待券の懸賞まとめ9件](/blog/kensho-ticket/)
+- [日用品・生活雑貨の懸賞まとめ11件](/blog/kensho-daily-goods/)
+- [サンプル・モニター・その他ジャンルの懸賞まとめ15件](/blog/kensho-sample-other/)
 - [2027年1月締切の懸賞まとめ29件](/blog/kensho-january-deadline/)
-- [高額賞品の懸賞まとめ15件](/blog/kensho-high-value/)
-- [X・LINEで応募できる懸賞まとめ15件](/blog/kensho-x-line/)
-- [今週締切×フォーム応募のみの懸賞まとめ37件](/blog/kensho-this-week-form/)
-- [フォーム応募のみ×当選100名以上の懸賞まとめ15件](/blog/kensho-form-many-winners/)
+- [高額賞品の懸賞まとめ14件](/blog/kensho-high-value/)
+- [X・LINEで応募できる懸賞まとめ12件](/blog/kensho-x-line/)
+- [今週締切×フォーム応募のみの懸賞まとめ32件](/blog/kensho-this-week-form/)
+- [フォーム応募のみ×当選100名以上の懸賞まとめ14件](/blog/kensho-form-many-winners/)
