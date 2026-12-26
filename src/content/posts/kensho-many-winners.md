@@ -1,31 +1,19 @@
 ---
-title: '当選人数100名以上の懸賞まとめ23件｜最大200,000名【2026年12月】'
+title: '当選人数100名以上の懸賞まとめ17件｜最大4,500名【2026年12月】'
 published: 2026-12-15
-updated: 2026-12-25
-description: 'サントリー、ウエルテック、かんぽ生命保険など、当選人数100名以上の懸賞まとめを23件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月25日時点）。'
+updated: 2026-12-26
+description: 'ウエルテック、かんぽ生命保険、全国ビスケット協会など、当選人数100名以上の懸賞まとめを17件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月26日時点）。'
 image: '/images/kensho-win-announcement/hero.jpg'
 tags: ['懸賞', '当選人数', '大枠']
 category: '懸賞解説'
 draft: false
 ---
 
-当選人数が100名以上の大枠懸賞だけを23件集めたよ。一番多いのは200,000名枠。人数が多いからって当たるとは限らないけど、10名枠よりは気持ち的に狙いやすいよね。締切が近い順に並べたよ。
+当選人数が100名以上の大枠懸賞だけを17件集めたよ。一番多いのは4,500名枠。人数が多いからって当たるとは限らないけど、10名枠よりは気持ち的に狙いやすいよね。締切が近い順に並べたよ。
 
 <a href="https://apps.apple.com/jp/app/id6838990413" target="_blank" rel="noopener" style="display:flex;gap:14px;align-items:center;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:14px;text-decoration:none;color:inherit;margin:0 0 20px;"><span role="img" aria-label="懸賞カレンダー アプリアイコン" style="display:block;width:72px;height:72px;border-radius:22%;flex-shrink:0;background-image:url('/images/kensho-calendar/icon.png');background-size:cover;background-position:center;"></span><span><strong style="display:block;font-size:1.05em;">懸賞カレンダー｜締切管理アプリ</strong><span style="display:block;opacity:.75;font-size:.9em;margin-top:4px;">締切前日に通知が来るから取りこぼしなし。毎朝おすすめ3件、応募記録もワンタップ。無料・iPhone対応</span><span style="display:block;margin-top:6px;font-weight:700;">App Storeでダウンロード →</span></span></a>
 
-## 当選人数100名以上の懸賞まとめ23件（締切順）
-
-<a href="https://www.a2ry.com/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="A2Care 答えて当てよう！キャンペーン" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/a2care-takarazuka-2026.webp');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">A2Care｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">答えて当てよう！キャンペーン</div><div style="line-height:1.5;">賞品：東京宝塚劇場 月組公演チケット（1000名）</div><div style="font-weight:700;color:#c0392b;">締切：12月25日 23:59</div></div></div></a>
-
-<a href="https://bandainamco-am.co.jp/others/capsule-toy-store/topics/2026Xmas_cp.html" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="バンダイナムコ アミューズメント（ガシャポンのデパート） クリスマスプレゼント！Xフォロー＆リポストキャンペーン" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/bandainamco-gashapon-xmas-x.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">バンダイナムコ アミューズメント（ガシャポンのデパート）｜X応募</div><div style="font-weight:700;line-height:1.4;">クリスマスプレゼント！Xフォロー＆リポストキャンペーン</div><div style="line-height:1.5;">賞品：Coke ONドリンクチケット3枚（1225名）</div><div style="font-weight:700;color:#c0392b;">締切：12月25日 23:59</div></div></div></a>
-
-<a href="https://www.ponta.jp/c/campaign/xmasmission2026/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="Ponta ざっくぅとPontaのXmas MISSION 2026" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/ponta-xmas-mission-2026-x.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">Ponta｜X応募</div><div style="font-weight:700;line-height:1.4;">ざっくぅとPontaのXmas MISSION 2026</div><div style="line-height:1.5;">賞品：JTB旅行券10万円分、Pontaポイント10,000ポイント、Amazonギフトカード5,000円分など（1000名）</div><div style="font-weight:700;color:#c0392b;">締切：12月25日 23:59</div></div></div></a>
-
-<a href="https://www.izumi.jp/tenpo/saijo/event/20261120-614698" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="イズミ・ゆめタウン youme×お文具といっしょ ゆめクリスマスLINEスタンプラリー" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/izumi-youme-line-202612.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">イズミ・ゆめタウン｜LINE応募</div><div style="font-weight:700;line-height:1.4;">youme×お文具といっしょ ゆめクリスマスLINEスタンプラリー</div><div style="line-height:1.5;">賞品：お文具といっしょ ラバーキーホルダー等（100名）</div><div style="font-weight:700;color:#c0392b;">締切：12月25日 23:59</div></div></div></a>
-
-<a href="https://mobile.suntory.co.jp/cpn/non-al/allfree/B2612ALF1/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background:#f7efe8;display:flex;align-items:center;justify-content:center;"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#c0392b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">サントリー｜LINE応募</div><div style="font-weight:700;line-height:1.4;">オールフリー 20万名様プレゼントキャンペーン</div><div style="line-height:1.5;">賞品：オールフリー350ml無料引き換えクーポン（200000名）</div><div style="font-weight:700;color:#c0392b;">締切：12月25日 23:59</div></div></div></a>
-
-<a href="https://www.jtb.co.jp/myjtb/campaign/x_2026christmas/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="JTB JTB公式X じぇいとんのクリスマスプレゼントキャンペーン" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/jtb-x-2026christmas.png');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">JTB｜X応募</div><div style="font-weight:700;line-height:1.4;">JTB公式X じぇいとんのクリスマスプレゼントキャンペーン</div><div style="line-height:1.5;">賞品：QUOカードPay500円分・Nintendo Switch 2・国内旅行10,000円引クーポン（1006名）</div><div style="font-weight:700;color:#c0392b;">締切：12月25日 23:59</div></div></div></a>
+## 当選人数100名以上の懸賞まとめ17件（締切順）
 
 <a href="https://tdy-remodel.com/rf/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="TOTO・DAIKEN・YKK AP TDYリモデルテラス第2弾キャンペーン" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/tdy-remodel-2026-2.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">TOTO・DAIKEN・YKK AP｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">TDYリモデルテラス第2弾キャンペーン</div><div style="line-height:1.5;">賞品：A賞 THERMOSスープジャー（B賞 オリジナルブランケット／C賞 キャンバスポーチ）（170名）</div><div style="font-weight:700;color:#c0392b;">締切：12月31日 23:59</div></div></div></a>
 
@@ -72,12 +60,12 @@ draft: false
 - [12月締切の懸賞まとめ](/blog/kensho-december-deadline/)
 - [今月締切の懸賞まとめ（恒久URL・毎日更新）](/blog/kensho-monthly-deadline/)
 - [現金・Amazonギフトカード・JCBギフトカードが当たる懸賞まとめ30件](/blog/kensho-giftcard-cash/)
-- [食品・お酒の懸賞まとめ22件](/blog/kensho-food/)
-- [チケット・招待券の懸賞まとめ9件](/blog/kensho-ticket/)
-- [日用品・生活雑貨の懸賞まとめ11件](/blog/kensho-daily-goods/)
-- [サンプル・モニター・その他ジャンルの懸賞まとめ15件](/blog/kensho-sample-other/)
+- [食品・お酒の懸賞まとめ19件](/blog/kensho-food/)
+- [チケット・招待券の懸賞まとめ6件](/blog/kensho-ticket/)
+- [日用品・生活雑貨の懸賞まとめ10件](/blog/kensho-daily-goods/)
+- [サンプル・モニター・その他ジャンルの懸賞まとめ13件](/blog/kensho-sample-other/)
 - [2027年1月締切の懸賞まとめ29件](/blog/kensho-january-deadline/)
-- [高額賞品の懸賞まとめ14件](/blog/kensho-high-value/)
-- [X・LINEで応募できる懸賞まとめ12件](/blog/kensho-x-line/)
-- [今週締切×フォーム応募のみの懸賞まとめ32件](/blog/kensho-this-week-form/)
-- [フォーム応募のみ×当選100名以上の懸賞まとめ14件](/blog/kensho-form-many-winners/)
+- [高額賞品の懸賞まとめ12件](/blog/kensho-high-value/)
+- [X・LINEで応募できる懸賞まとめ6件](/blog/kensho-x-line/)
+- [今週締切×フォーム応募のみの懸賞まとめ26件](/blog/kensho-this-week-form/)
+- [フォーム応募のみ×当選100名以上の懸賞まとめ13件](/blog/kensho-form-many-winners/)

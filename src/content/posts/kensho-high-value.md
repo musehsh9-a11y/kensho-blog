@@ -1,23 +1,19 @@
 ---
-title: 'ギフトカード・高額賞品の懸賞まとめ14件｜JCBギフトカード100万円分ほか【2026年12月】'
+title: 'ギフトカード・高額賞品の懸賞まとめ12件｜JCBギフトカード100万円分ほか【2026年12月】'
 published: 2026-12-15
-updated: 2026-12-25
-description: 'JCBギフトカード100万円分をはじめ、ギフトカードや高額賞品が当たる懸賞を14件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切と公式応募ページへのリンクつき。締切が近い順に並べてあるよ（2026年12月25日時点）。'
+updated: 2026-12-26
+description: 'JCBギフトカード100万円分をはじめ、ギフトカードや高額賞品が当たる懸賞を12件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切と公式応募ページへのリンクつき。締切が近い順に並べてあるよ（2026年12月26日時点）。'
 image: '/images/kensho-giftcard-cash/hero.jpg'
 tags: ['懸賞', '高額', 'ギフトカード']
 category: '懸賞解説'
 draft: false
 ---
 
-賞品の金額が公表されてる中で、1,000円以上のものを14件集めたよ。一番大きいのは旭化成ホームプロダクツのJCBギフトカード100万円分。夢があるよね。締切が近い順に並べたよ。
+賞品の金額が公表されてる中で、1,000円以上のものを12件集めたよ。一番大きいのは旭化成ホームプロダクツのJCBギフトカード100万円分。夢があるよね。締切が近い順に並べたよ。
 
 <a href="https://apps.apple.com/jp/app/id6838990413" target="_blank" rel="noopener" style="display:flex;gap:14px;align-items:center;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:14px;text-decoration:none;color:inherit;margin:0 0 20px;"><span role="img" aria-label="懸賞カレンダー アプリアイコン" style="display:block;width:72px;height:72px;border-radius:22%;flex-shrink:0;background-image:url('/images/kensho-calendar/icon.png');background-size:cover;background-position:center;"></span><span><strong style="display:block;font-size:1.05em;">懸賞カレンダー｜締切管理アプリ</strong><span style="display:block;opacity:.75;font-size:.9em;margin-top:4px;">締切前日に通知が来るから取りこぼしなし。毎朝おすすめ3件、応募記録もワンタップ。無料・iPhone対応</span><span style="display:block;margin-top:6px;font-weight:700;">App Storeでダウンロード →</span></span></a>
 
-## 高額賞品の懸賞まとめ14件（締切順）
-
-<a href="https://fujimaki-select.com/apply.html?id=APPLY6&amp;bno=fb" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="藤巻百貨店 大人の贅沢ステイ プレゼントキャンペーン" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/fujimaki-202612.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">藤巻百貨店｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">大人の贅沢ステイ プレゼントキャンペーン</div><div style="line-height:1.5;">賞品：星野リゾート宿泊ギフト券5万円分（2名）</div><div style="font-weight:700;color:#c0392b;">締切：12月25日 23:59</div></div></div></a>
-
-<a href="https://www.creativevillage.ne.jp/category/news/notices/180682/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="CREATIVE VILLAGE クリスマスプレゼントキャンペーン&#x27;26" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/creativevillage-christmas-2026.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">CREATIVE VILLAGE｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">クリスマスプレゼントキャンペーン&#x27;26</div><div style="line-height:1.5;">賞品：Amazonギフトカード3,000円分（3名）</div><div style="font-weight:700;color:#c0392b;">締切：12月25日 23:59</div></div></div></a>
+## 高額賞品の懸賞まとめ12件（締切順）
 
 <a href="https://www.mbs.jp/gobugobu/2026-12-19-present.shtml" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="MBS（毎日放送） ごぶごぶ 視聴者プレゼント（2026年12月19日放送分）" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/mbs-gobugobu-20261219.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">MBS（毎日放送）｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">ごぶごぶ 視聴者プレゼント（2026年12月19日放送分）</div><div style="line-height:1.5;">賞品：「かに道楽」5,000円分お食事券（4名）</div><div style="font-weight:700;color:#c0392b;">締切：12月26日 14:59</div></div></div></a>
 
@@ -54,12 +50,12 @@ draft: false
 - [12月締切の懸賞まとめ](/blog/kensho-december-deadline/)
 - [今月締切の懸賞まとめ（恒久URL・毎日更新）](/blog/kensho-monthly-deadline/)
 - [現金・Amazonギフトカード・JCBギフトカードが当たる懸賞まとめ30件](/blog/kensho-giftcard-cash/)
-- [食品・お酒の懸賞まとめ22件](/blog/kensho-food/)
-- [チケット・招待券の懸賞まとめ9件](/blog/kensho-ticket/)
-- [日用品・生活雑貨の懸賞まとめ11件](/blog/kensho-daily-goods/)
-- [サンプル・モニター・その他ジャンルの懸賞まとめ15件](/blog/kensho-sample-other/)
+- [食品・お酒の懸賞まとめ19件](/blog/kensho-food/)
+- [チケット・招待券の懸賞まとめ6件](/blog/kensho-ticket/)
+- [日用品・生活雑貨の懸賞まとめ10件](/blog/kensho-daily-goods/)
+- [サンプル・モニター・その他ジャンルの懸賞まとめ13件](/blog/kensho-sample-other/)
 - [2027年1月締切の懸賞まとめ29件](/blog/kensho-january-deadline/)
-- [当選人数100名以上の懸賞まとめ23件](/blog/kensho-many-winners/)
-- [X・LINEで応募できる懸賞まとめ12件](/blog/kensho-x-line/)
-- [今週締切×フォーム応募のみの懸賞まとめ32件](/blog/kensho-this-week-form/)
-- [フォーム応募のみ×当選100名以上の懸賞まとめ14件](/blog/kensho-form-many-winners/)
+- [当選人数100名以上の懸賞まとめ17件](/blog/kensho-many-winners/)
+- [X・LINEで応募できる懸賞まとめ6件](/blog/kensho-x-line/)
+- [今週締切×フォーム応募のみの懸賞まとめ26件](/blog/kensho-this-week-form/)
+- [フォーム応募のみ×当選100名以上の懸賞まとめ13件](/blog/kensho-form-many-winners/)

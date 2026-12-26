@@ -1,39 +1,27 @@
 ---
-title: '今週締切の懸賞まとめ32件｜フォーム応募のみ【2026年12月】'
+title: '今週締切の懸賞まとめ26件｜フォーム応募のみ【2026年12月】'
 published: 2026-12-20
-updated: 2026-12-25
-description: 'ウエルテック、A2Care、J:COMなど、今週締切×フォーム応募のみの懸賞まとめを32件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月25日時点）。'
+updated: 2026-12-26
+description: 'ウエルテック、J:COM、GAORAなど、今週締切×フォーム応募のみの懸賞まとめを26件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月26日時点）。'
 image: '/images/kensho-december-deadline/hero.jpg'
 tags: ['懸賞', '今週締切', 'フォーム応募']
 category: '懸賞解説'
 draft: false
 ---
 
-今日から1週間以内（12月25日〜1月1日）が締切で、フォーム応募だけで狙える懸賞を32件まとめたよ。登録もフォローもなしで、その場で応募が終わるものだけ。締切が近い順に並べたから、上から片づけていくのがおすすめだよ。このページは毎日更新してるよ。
+今日から1週間以内（12月26日〜1月2日）が締切で、フォーム応募だけで狙える懸賞を26件まとめたよ。登録もフォローもなしで、その場で応募が終わるものだけ。締切が近い順に並べたから、上から片づけていくのがおすすめだよ。このページは毎日更新してるよ。
 
 <a href="https://apps.apple.com/jp/app/id6838990413" target="_blank" rel="noopener" style="display:flex;gap:14px;align-items:center;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:14px;text-decoration:none;color:inherit;margin:0 0 20px;"><span role="img" aria-label="懸賞カレンダー アプリアイコン" style="display:block;width:72px;height:72px;border-radius:22%;flex-shrink:0;background-image:url('/images/kensho-calendar/icon.png');background-size:cover;background-position:center;"></span><span><strong style="display:block;font-size:1.05em;">懸賞カレンダー｜締切管理アプリ</strong><span style="display:block;opacity:.75;font-size:.9em;margin-top:4px;">締切前日に通知が来るから取りこぼしなし。毎朝おすすめ3件、応募記録もワンタップ。無料・iPhone対応</span><span style="display:block;margin-top:6px;font-weight:700;">App Storeでダウンロード →</span></span></a>
 
 ## わたしのおすすめ3件と選び方
 
-締切が1週間以内って、後回しにすると一瞬で終わっちゃうんだよね。わたしの選び方は、まず当選人数が大きいものから応募して、残りは締切が近い順に潰していく感じ。フォームだけなら1件1〜2分で終わるから、32件でも今日中にだいぶ片づくよ。
+締切が1週間以内って、後回しにすると一瞬で終わっちゃうんだよね。わたしの選び方は、まず当選人数が大きいものから応募して、残りは締切が近い順に潰していく感じ。フォームだけなら1件1〜2分で終わるから、26件でも今日中にだいぶ片づくよ。
 
 - **ウエルテック**（コンクールFミニサンプル4本セット／当選4500名／締切12月31日）：当選枠が大きいから、まず応募しておきたい1件だよ
-- **A2Care**（東京宝塚劇場 月組公演チケット／当選1000名／締切12月25日）：当選枠が大きいから、まず応募しておきたい1件だよ
 - **J:COM**（Hazumie エッセンスジェル3本セット／当選387名／締切12月31日）：当選枠が大きいから、まず応募しておきたい1件だよ
+- **GAORA**（Hazumieエッセンスジェル／当選341名／締切12月31日）：当選枠が大きいから、まず応募しておきたい1件だよ
 
-## 今週締切×フォーム応募のみの懸賞まとめ32件（締切順）
-
-<a href="https://marinediving.com/present/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="Marine Diving web 今月のプレゼント" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/marine-diving-202611.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">Marine Diving web｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">今月のプレゼント</div><div style="line-height:1.5;">賞品：自家製たかしの餃子（幸家 冷凍餃子12個入り）×5パック（3名）</div><div style="font-weight:700;color:#c0392b;">締切：12月25日 12:00</div></div></div></a>
-
-<a href="https://www.nakabayashi.co.jp/product/present/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background:#f7efe8;display:flex;align-items:center;justify-content:center;"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#c0392b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">ナカバヤシ｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">今月のプレゼント 12月分</div><div style="line-height:1.5;">賞品：めくりやすいクリアホルダー A4（ブラック／クリア）1点（10名）</div><div style="font-weight:700;color:#c0392b;">締切：12月25日 23:59</div></div></div></a>
-
-<a href="https://fujimaki-select.com/apply.html?id=APPLY6&amp;bno=fb" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="藤巻百貨店 大人の贅沢ステイ プレゼントキャンペーン" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/fujimaki-202612.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">藤巻百貨店｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">大人の贅沢ステイ プレゼントキャンペーン</div><div style="line-height:1.5;">賞品：星野リゾート宿泊ギフト券5万円分（2名）</div><div style="font-weight:700;color:#c0392b;">締切：12月25日 23:59</div></div></div></a>
-
-<a href="https://www.creativevillage.ne.jp/category/news/notices/180682/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="CREATIVE VILLAGE クリスマスプレゼントキャンペーン&#x27;26" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/creativevillage-christmas-2026.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">CREATIVE VILLAGE｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">クリスマスプレゼントキャンペーン&#x27;26</div><div style="line-height:1.5;">賞品：Amazonギフトカード3,000円分（3名）</div><div style="font-weight:700;color:#c0392b;">締切：12月25日 23:59</div></div></div></a>
-
-<a href="https://www.ja-sakai.or.jp/tanken/present/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="JA堺市 コメルくんの挑戦状" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/ja-sakai-comel-202612.png');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">JA堺市｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">コメルくんの挑戦状</div><div style="line-height:1.5;">賞品：ケーキハウス リバージュ 堺ふるさとお菓子詰め合わせセット（3名）</div><div style="font-weight:700;color:#c0392b;">締切：12月25日 23:59</div></div></div></a>
-
-<a href="https://www.a2ry.com/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="A2Care 答えて当てよう！キャンペーン" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/a2care-takarazuka-2026.webp');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">A2Care｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">答えて当てよう！キャンペーン</div><div style="line-height:1.5;">賞品：東京宝塚劇場 月組公演チケット（1000名）</div><div style="font-weight:700;color:#c0392b;">締切：12月25日 23:59</div></div></div></a>
+## 今週締切×フォーム応募のみの懸賞まとめ26件（締切順）
 
 <a href="https://www.mbs.jp/gobugobu/2026-12-19-present.shtml" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="MBS（毎日放送） ごぶごぶ 視聴者プレゼント（2026年12月19日放送分）" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/mbs-gobugobu-20261219.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">MBS（毎日放送）｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">ごぶごぶ 視聴者プレゼント（2026年12月19日放送分）</div><div style="line-height:1.5;">賞品：「かに道楽」5,000円分お食事券（4名）</div><div style="font-weight:700;color:#c0392b;">締切：12月26日 14:59</div></div></div></a>
 
@@ -98,12 +86,12 @@ draft: false
 - [12月締切の懸賞まとめ](/blog/kensho-december-deadline/)
 - [今月締切の懸賞まとめ（恒久URL・毎日更新）](/blog/kensho-monthly-deadline/)
 - [現金・Amazonギフトカード・JCBギフトカードが当たる懸賞まとめ30件](/blog/kensho-giftcard-cash/)
-- [食品・お酒の懸賞まとめ22件](/blog/kensho-food/)
-- [チケット・招待券の懸賞まとめ9件](/blog/kensho-ticket/)
-- [日用品・生活雑貨の懸賞まとめ11件](/blog/kensho-daily-goods/)
-- [サンプル・モニター・その他ジャンルの懸賞まとめ15件](/blog/kensho-sample-other/)
+- [食品・お酒の懸賞まとめ19件](/blog/kensho-food/)
+- [チケット・招待券の懸賞まとめ6件](/blog/kensho-ticket/)
+- [日用品・生活雑貨の懸賞まとめ10件](/blog/kensho-daily-goods/)
+- [サンプル・モニター・その他ジャンルの懸賞まとめ13件](/blog/kensho-sample-other/)
 - [2027年1月締切の懸賞まとめ29件](/blog/kensho-january-deadline/)
-- [当選人数100名以上の懸賞まとめ23件](/blog/kensho-many-winners/)
-- [高額賞品の懸賞まとめ14件](/blog/kensho-high-value/)
-- [X・LINEで応募できる懸賞まとめ12件](/blog/kensho-x-line/)
-- [フォーム応募のみ×当選100名以上の懸賞まとめ14件](/blog/kensho-form-many-winners/)
+- [当選人数100名以上の懸賞まとめ17件](/blog/kensho-many-winners/)
+- [高額賞品の懸賞まとめ12件](/blog/kensho-high-value/)
+- [X・LINEで応募できる懸賞まとめ6件](/blog/kensho-x-line/)
+- [フォーム応募のみ×当選100名以上の懸賞まとめ13件](/blog/kensho-form-many-winners/)
