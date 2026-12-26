@@ -304,20 +304,27 @@ async function hirobaPage(request, env) {
 			: '<p class="text-sm opacity-60">まだ投稿がありません。</p>';
 		const html = await asset.text();
 		const placeholder = '<p class="text-sm opacity-60">読み込み中…</p>';
-		if (!html.includes(placeholder)) {
-			return new Response(html, { status: 200, headers: asset.headers });
-		}
+		// エッジキャッシュに乗るとWorkerを通らず統計が数え漏れるため常にno-store
 		const headers = new Headers(asset.headers);
 		headers.delete("content-length");
 		headers.delete("etag");
 		headers.set("cache-control", "no-store");
-		return new Response(html.replace(placeholder, postsHtml), {
-			status: 200,
-			headers,
-		});
+		return new Response(
+			html.includes(placeholder)
+				? html.replace(placeholder, postsHtml)
+				: html,
+			{ status: 200, headers },
+		);
 	} catch (e) {
 		console.error(e);
-		return env.ASSETS.fetch(request);
+		const fallback = await env.ASSETS.fetch(request);
+		const headers = new Headers(fallback.headers);
+		headers.delete("etag");
+		headers.set("cache-control", "no-store");
+		return new Response(fallback.body, {
+			status: fallback.status,
+			headers,
+		});
 	}
 }
 
