@@ -2,10 +2,13 @@
 const JSON_URL = "https://kensho-nikki.com/data/campaigns.json";
 const MAX_BODY_BYTES = 8192;
 
-function json(data, status = 200) {
+function json(data, status = 200, extraHeaders = {}) {
 	return new Response(JSON.stringify(data), {
 		status,
-		headers: { "content-type": "application/json; charset=utf-8" },
+		headers: {
+			"content-type": "application/json; charset=utf-8",
+			...extraHeaders,
+		},
 	});
 }
 
@@ -170,9 +173,128 @@ function postHtml(p, isReply) {
 	return html;
 }
 
+// アクセス統計（運営者用）。日別・UA分類別の集計のみで、IP等の個人情報は保存しない
+function uaClass(ua) {
+	if (!ua) return "other";
+	if (
+		ua.includes("Linux") &&
+		ua.includes("Chrome/") &&
+		!ua.includes("Android") &&
+		!ua.includes("Edg/") &&
+		!ua.includes("OPR/")
+	)
+		return "chrome_linux";
+	if (
+		ua.includes("Windows") &&
+		ua.includes("Chrome/") &&
+		!ua.includes("Edg/") &&
+		!ua.includes("OPR/")
+	)
+		return "chrome_windows";
+	if (ua.includes("iPhone") || ua.includes("iPad")) return "iphone";
+	if (ua.includes("Android")) return "android";
+	if (ua.toLowerCase().includes("meta-webindexer")) return "meta_webindexer";
+	if (ua.toLowerCase().includes("gptbot")) return "gptbot";
+	if (ua.toLowerCase().startsWith("curl/")) return "curl";
+	return "other";
+}
+
+function jstDay() {
+	return new Date(Date.now() + 9 * 60 * 60 * 1000)
+		.toISOString()
+		.slice(0, 10);
+}
+
+let statsTableReady = false;
+async function ensureStatsTable(env) {
+	if (statsTableReady) return;
+	await env.HIROBA_DB.prepare(
+		"CREATE TABLE IF NOT EXISTS stats (day TEXT, ua_class TEXT, count INTEGER, PRIMARY KEY(day, ua_class))",
+	).run();
+	statsTableReady = true;
+}
+
+// 失敗してもページ表示は止めない
+async function recordAccess(request, env) {
+	try {
+		await ensureStatsTable(env);
+		await env.HIROBA_DB.prepare(
+			`INSERT INTO stats (day, ua_class, count) VALUES (?, ?, 1)
+			 ON CONFLICT(day, ua_class) DO UPDATE SET count = count + 1`,
+		)
+			.bind(jstDay(), uaClass(request.headers.get("user-agent") || ""))
+			.run();
+	} catch (e) {
+		console.error(e);
+	}
+}
+
+function tokenMatches(given, expected) {
+	if (!given || !expected || given.length !== expected.length) return false;
+	let diff = 0;
+	for (let i = 0; i < given.length; i++)
+		diff |= given.charCodeAt(i) ^ expected.charCodeAt(i);
+	return diff === 0;
+}
+
+// GET /api/hiroba/stats?token=... 運営者だけが見る統計。不一致・未設定は404
+async function stats(request, env, url) {
+	if (!tokenMatches(url.searchParams.get("token") || "", env.HIROBA_STATS_TOKEN))
+		return json({ ok: false, error: "not found" }, 404);
+	await ensureStatsTable(env);
+	const { results } = await env.HIROBA_DB.prepare(
+		`SELECT day, ua_class, count FROM stats
+		  WHERE day >= date('now', '+9 hours', '-13 days')
+		  ORDER BY day DESC, ua_class`,
+	).all();
+	const days = [];
+	const totals = {};
+	let grandTotal = 0;
+	for (const row of results) {
+		let entry = days.find((d) => d.day === row.day);
+		if (!entry) {
+			entry = { day: row.day, total: 0, by_class: {} };
+			days.push(entry);
+		}
+		entry.by_class[row.ua_class] = row.count;
+		entry.total += row.count;
+		totals[row.ua_class] = (totals[row.ua_class] || 0) + row.count;
+		grandTotal += row.count;
+	}
+	const postRows = await env.HIROBA_DB.prepare(
+		"SELECT status, COUNT(*) AS c, MAX(created_at) AS latest FROM posts GROUP BY status",
+	).all();
+	const byStatus = {};
+	let postTotal = 0;
+	let latestPostAt = null;
+	for (const row of postRows.results) {
+		byStatus[row.status] = row.c;
+		postTotal += row.c;
+		if (row.latest && (!latestPostAt || row.latest > latestPostAt))
+			latestPostAt = row.latest;
+	}
+	return json(
+		{
+			ok: true,
+			days,
+			totals,
+			grand_total: grandTotal,
+			posts: {
+				by_status: byStatus,
+				total: postTotal,
+				latest_created_at: latestPostAt,
+			},
+		},
+		200,
+		{ "cache-control": "no-store" },
+	);
+}
+
 // 広場ページ: 静的HTMLの「読み込み中…」を承認済み投稿で置き換えて返す。
 // JSが動く環境では従来通りJSが再描画する。D1取得に失敗したら元のHTMLを返す。
 async function hirobaPage(request, env) {
+	if (new URL(request.url).pathname === "/hiroba/")
+		await recordAccess(request, env);
 	const asset = await env.ASSETS.fetch(request);
 	if (asset.status !== 200) return asset;
 	try {
@@ -301,6 +423,8 @@ export default {
 					return await createPost(request, env);
 				if (url.pathname === "/api/hiroba/like" && request.method === "POST")
 					return await like(request, env);
+				if (url.pathname === "/api/hiroba/stats" && request.method === "GET")
+					return await stats(request, env, url);
 				return json({ ok: false, error: "not found" }, 404);
 			} catch (e) {
 				console.error(e);
