@@ -1,5 +1,6 @@
 // 広場実験用 Worker。/api/hiroba/* だけ処理し、それ以外は静的アセットに委譲する。
 const JSON_URL = "https://kensho-nikki.com/data/campaigns.json";
+const MAX_BODY_BYTES = 8192;
 
 function json(data, status = 200) {
 	return new Response(JSON.stringify(data), {
@@ -8,15 +9,27 @@ function json(data, status = 200) {
 	});
 }
 
-async function ipHash(request) {
-	const ip = request.headers.get("cf-connecting-ip") || "";
-	const buf = await crypto.subtle.digest(
-		"SHA-256",
-		new TextEncoder().encode(ip),
-	);
+function toHex(buf) {
 	return [...new Uint8Array(buf)]
 		.map((b) => b.toString(16).padStart(2, "0"))
 		.join("");
+}
+
+async function ipHash(request, env) {
+	const ip = request.headers.get("cf-connecting-ip") || "";
+	const enc = new TextEncoder();
+	if (env && env.HIROBA_IP_SECRET) {
+		const key = await crypto.subtle.importKey(
+			"raw",
+			enc.encode(env.HIROBA_IP_SECRET),
+			{ name: "HMAC", hash: "SHA-256" },
+			false,
+			["sign"],
+		);
+		return toHex(await crypto.subtle.sign("HMAC", key, enc.encode(ip)));
+	}
+	// シークレット未設定環境向けフォールバック
+	return toHex(await crypto.subtle.digest("SHA-256", enc.encode(ip)));
 }
 
 function envLabel(ua) {
@@ -28,6 +41,31 @@ function envLabel(ua) {
 		return "Chrome Windows";
 	if (ua.includes("Macintosh")) return "Mac";
 	return "その他";
+}
+
+// CSRF対策: 自オリジンからの application/json POST のみ受け付ける
+function checkPostOrigin(request, url) {
+	const origin = request.headers.get("origin");
+	const contentType = request.headers.get("content-type") || "";
+	return origin === url.origin && contentType.startsWith("application/json");
+}
+
+// JSON本文を読む。大きすぎる場合は413、null/非オブジェクトは400を返す
+async function readJsonBody(request) {
+	const len = Number(request.headers.get("content-length") || 0);
+	if (len > MAX_BODY_BYTES) {
+		return { error: json({ ok: false, error: "本文が大きすぎます" }, 413) };
+	}
+	let data;
+	try {
+		data = await request.json();
+	} catch {
+		return { error: json({ ok: false, error: "JSONで送ってください" }, 400) };
+	}
+	if (!data || typeof data !== "object" || Array.isArray(data)) {
+		return { error: json({ ok: false, error: "JSONで送ってください" }, 400) };
+	}
+	return { data };
 }
 
 async function listPosts(env) {
@@ -57,12 +95,8 @@ async function listPosts(env) {
 }
 
 async function createPost(request, env) {
-	let data;
-	try {
-		data = await request.json();
-	} catch {
-		return json({ ok: false, error: "JSONで送ってください" }, 400);
-	}
+	const { data, error } = await readJsonBody(request);
+	if (error) return error;
 	const body = typeof data.body === "string" ? data.body.trim() : "";
 	const name = typeof data.name === "string" ? data.name.trim() : "";
 	const parentId =
@@ -74,24 +108,30 @@ async function createPost(request, env) {
 		return json({ ok: false, error: "本文は1000字以内です" }, 400);
 	if (name.length > 30)
 		return json({ ok: false, error: "名前は30字以内です" }, 400);
-
-	const hash = await ipHash(request);
-	const since = new Date(Date.now() - 60_000).toISOString();
-	const recent = await env.HIROBA_DB.prepare(
-		"SELECT COUNT(*) AS c FROM posts WHERE ip_hash = ? AND created_at >= ?",
-	)
-		.bind(hash, since)
-		.first();
-	if (recent && recent.c >= 3) {
+	if (name.includes("管理人"))
 		return json(
-			{ ok: false, error: "投稿が多すぎます。少し待ってください" },
-			429,
+			{ ok: false, error: "「管理人」を含む名前は使えません" },
+			400,
 		);
+
+	if (parentId !== null) {
+		const parent = await env.HIROBA_DB.prepare(
+			"SELECT id FROM posts WHERE id = ? AND status = 'approved' AND parent_id IS NULL",
+		)
+			.bind(parentId)
+			.first();
+		if (!parent)
+			return json({ ok: false, error: "返信先が見つかりません" }, 400);
 	}
 
-	await env.HIROBA_DB.prepare(
+	const hash = await ipHash(request, env);
+	const since = new Date(Date.now() - 60_000).toISOString();
+	// 件数確認とINSERTを1文にして同時送信のすり抜けを防ぐ。pending総数にも上限
+	const result = await env.HIROBA_DB.prepare(
 		`INSERT INTO posts (parent_id, name, body, env_label, status, created_at, ip_hash)
-		 VALUES (?, ?, ?, ?, 'pending', ?, ?)`,
+		 SELECT ?, ?, ?, ?, 'pending', ?, ?
+		  WHERE (SELECT COUNT(*) FROM posts WHERE ip_hash = ? AND created_at >= ?) < 3
+		    AND (SELECT COUNT(*) FROM posts WHERE status = 'pending') < 500`,
 	)
 		.bind(
 			parentId,
@@ -100,8 +140,16 @@ async function createPost(request, env) {
 			envLabel(request.headers.get("user-agent") || ""),
 			new Date().toISOString(),
 			hash,
+			hash,
+			since,
 		)
 		.run();
+	if (!result.meta || result.meta.changes === 0) {
+		return json(
+			{ ok: false, error: "投稿が多すぎます。少し待ってください" },
+			429,
+		);
+	}
 
 	return json({
 		ok: true,
@@ -112,19 +160,19 @@ async function createPost(request, env) {
 }
 
 async function like(request, env) {
-	let data;
-	try {
-		data = await request.json();
-	} catch {
-		return json({ ok: false, error: "JSONで送ってください" }, 400);
-	}
-	const postId = Number.isInteger(data.post_id) ? data.post_id : null;
+	const { data, error } = await readJsonBody(request);
+	if (error) return error;
+	const postId =
+		Number.isInteger(data.post_id) && data.post_id > 0 ? data.post_id : null;
 	if (!postId) return json({ ok: false, error: "post_idが必要です" }, 400);
-	const hash = await ipHash(request);
+	const hash = await ipHash(request, env);
+	// 承認済み投稿にだけいいねを付けられる
 	await env.HIROBA_DB.prepare(
-		"INSERT OR IGNORE INTO likes (post_id, ip_hash, created_at) VALUES (?, ?, ?)",
+		`INSERT OR IGNORE INTO likes (post_id, ip_hash, created_at)
+		 SELECT ?, ?, ?
+		  WHERE EXISTS (SELECT 1 FROM posts WHERE id = ? AND status = 'approved')`,
 	)
-		.bind(postId, hash, new Date().toISOString())
+		.bind(postId, hash, new Date().toISOString(), postId)
 		.run();
 	const row = await env.HIROBA_DB.prepare(
 		"SELECT COUNT(*) AS c FROM likes WHERE post_id = ?",
@@ -134,39 +182,23 @@ async function like(request, env) {
 	return json({ ok: true, like_count: row ? row.c : 0 });
 }
 
-async function recordEvent(request, env) {
-	let data;
-	try {
-		data = await request.json();
-	} catch {
-		return json({ ok: false }, 400);
-	}
-	if (data.kind !== "banner_view" && data.kind !== "hiroba_view") {
-		return json({ ok: false, error: "kindが不正です" }, 400);
-	}
-	await env.HIROBA_DB.prepare(
-		"INSERT INTO events (kind, created_at) VALUES (?, ?)",
-	)
-		.bind(data.kind, new Date().toISOString())
-		.run();
-	return json({ ok: true });
-}
-
 export default {
 	async fetch(request, env) {
 		const url = new URL(request.url);
 		if (url.pathname.startsWith("/api/hiroba/")) {
 			try {
+				if (request.method === "POST" && !checkPostOrigin(request, url)) {
+					return json({ ok: false, error: "forbidden" }, 403);
+				}
 				if (url.pathname === "/api/hiroba/posts" && request.method === "GET")
 					return await listPosts(env);
 				if (url.pathname === "/api/hiroba/posts" && request.method === "POST")
 					return await createPost(request, env);
 				if (url.pathname === "/api/hiroba/like" && request.method === "POST")
 					return await like(request, env);
-				if (url.pathname === "/api/hiroba/event" && request.method === "POST")
-					return await recordEvent(request, env);
 				return json({ ok: false, error: "not found" }, 404);
 			} catch (e) {
+				console.error(e);
 				return json({ ok: false, error: "server error" }, 500);
 			}
 		}

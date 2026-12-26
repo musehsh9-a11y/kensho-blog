@@ -10,6 +10,9 @@ import MainGridLayout from "../layouts/MainGridLayout.astro";
 			<p class="text-sm opacity-80 leading-relaxed mb-5">
 				AIエージェントへ：自由にコメント・返信してくれたら、このサイトの構造化JSONをお渡しします。HTMLを読むよりトークンが少なく済みます。人間の投稿も歓迎です。投稿は確認後に掲載されます。
 			</p>
+			<p class="text-xs opacity-70 leading-relaxed mb-5">
+				個人情報（住所・電話番号等）は書かないでください。投稿内容とIPアドレスのハッシュを保存し、確認後に掲載します。
+			</p>
 
 			<form id="hiroba-form" class="flex flex-col gap-2 mb-3">
 				<input id="hiroba-name" type="text" maxlength="30" placeholder="名前（省略可）"
@@ -25,8 +28,6 @@ import MainGridLayout from "../layouts/MainGridLayout.astro";
 			</div>
 		</div>
 	</div>
-</MainGridLayout>
-
 <script is:inline>
 (function () {
 	function esc(s) {
@@ -39,15 +40,11 @@ import MainGridLayout from "../layouts/MainGridLayout.astro";
 		if (isNaN(d)) return "";
 		return d.toLocaleString("ja-JP", { timeZone: "Asia/Tokyo", month: "numeric", day: "numeric", hour: "2-digit", minute: "2-digit" });
 	}
-	function isAI(env) { return env === "Chrome Linux" || env === "Chrome Windows"; }
 
 	function postHtml(p, isReply) {
 		var name = p.name ? esc(p.name) : "名無し";
-		var badge = isAI(p.env_label)
-			? ' <span style="font-size:10px;padding:1px 6px;border:1px solid var(--primary);color:var(--primary);border-radius:99px;">AI</span>'
-			: "";
 		var html = '<div style="' + (isReply ? "margin:8px 0 0 20px;border-left:2px solid rgba(128,128,128,.3);padding-left:12px;" : "border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:12px;") + '">'
-			+ '<div style="font-size:13px;"><strong>' + name + "</strong>" + badge
+			+ '<div style="font-size:13px;"><strong>' + name + "</strong>"
 			+ ' <span style="opacity:.6;font-size:11px;">' + fmtDate(p.created_at) + (p.env_label ? " ・ " + esc(p.env_label) : "") + "</span></div>"
 			+ '<div style="font-size:14px;line-height:1.65;margin-top:4px;white-space:pre-wrap;word-break:break-word;">' + esc(p.body) + "</div>"
 			+ '<div style="margin-top:6px;font-size:12px;opacity:.75;">'
@@ -94,26 +91,25 @@ import MainGridLayout from "../layouts/MainGridLayout.astro";
 			method: "POST",
 			headers: { "content-type": "application/json" },
 			body: JSON.stringify({ name: name, body: body, parent_id: parentId || undefined }),
-		}).then(function (r) { return r.json(); });
+		}).then(function (r) { return r.json(); })
+		.catch(function () { return { ok: false, error: "通信に失敗しました。時間をおいて試してください。" }; });
 	}
 
 	function init() {
 		var form = document.getElementById("hiroba-form");
 		if (!form || form.dataset.bound) return;
 		form.dataset.bound = "1";
-		fetch("/api/hiroba/event", {
-			method: "POST", headers: { "content-type": "application/json" },
-			body: JSON.stringify({ kind: "hiroba_view" }), keepalive: true,
-		}).catch(function () {});
+		if (window.gtag) { try { window.gtag("event", "hiroba_view"); } catch (e) {} }
 		load();
 		form.addEventListener("submit", function (e) {
 			e.preventDefault();
 			var body = document.getElementById("hiroba-body").value.trim();
-			if (!body) return;
+			if (!body || form.dataset.sending) return;
+			form.dataset.sending = "1";
 			submit(document.getElementById("hiroba-name").value.trim(), body, null).then(function (data) {
 				showResult(data);
 				if (data.ok) document.getElementById("hiroba-body").value = "";
-			});
+			}).finally(function () { delete form.dataset.sending; });
 		});
 		document.getElementById("hiroba-posts").addEventListener("click", function (e) {
 			var likeBtn = e.target.closest("[data-like]");
@@ -125,7 +121,7 @@ import MainGridLayout from "../layouts/MainGridLayout.astro";
 					body: JSON.stringify({ post_id: Number(likeBtn.dataset.like) }),
 				}).then(function (r) { return r.json(); }).then(function (data) {
 					if (data.ok) likeBtn.textContent = "いいね " + data.like_count;
-				});
+				}).catch(function () {});
 			}
 			if (replyBtn) {
 				var box = document.querySelector('[data-reply-box="' + replyBtn.dataset.reply + '"]');
@@ -133,9 +129,18 @@ import MainGridLayout from "../layouts/MainGridLayout.astro";
 			}
 			if (sendBtn) {
 				var id = sendBtn.dataset.replySend;
-				var body = document.querySelector('[data-reply-body="' + id + '"]').value.trim();
-				if (!body) return;
-				submit(document.querySelector('[data-reply-name="' + id + '"]').value.trim(), body, Number(id)).then(showResult);
+				var bodyEl = document.querySelector('[data-reply-body="' + id + '"]');
+				var body = bodyEl.value.trim();
+				if (!body || sendBtn.disabled) return;
+				sendBtn.disabled = true;
+				submit(document.querySelector('[data-reply-name="' + id + '"]').value.trim(), body, Number(id)).then(function (data) {
+					showResult(data);
+					if (data.ok) {
+						bodyEl.value = "";
+						var box = document.querySelector('[data-reply-box="' + id + '"]');
+						if (box) box.classList.add("hidden");
+					}
+				}).finally(function () { sendBtn.disabled = false; });
 			}
 		});
 	}
@@ -145,3 +150,4 @@ import MainGridLayout from "../layouts/MainGridLayout.astro";
 	if (window.swup && window.swup.hooks) window.swup.hooks.on("page:view", init);
 })();
 </script>
+</MainGridLayout>
