@@ -1,4 +1,4 @@
-// 広場実験用 Worker。/api/hiroba/* だけ処理し、それ以外は静的アセットに委譲する。
+// 広場実験用 Worker。/api/hiroba/* と広場ページ（投稿のサーバー側埋め込み）だけ処理し、それ以外は静的アセットに委譲する。
 const JSON_URL = "https://kensho-nikki.com/data/campaigns.json";
 const MAX_BODY_BYTES = 8192;
 
@@ -70,7 +70,7 @@ async function readJsonBody(request) {
 	return { data };
 }
 
-async function listPosts(env) {
+async function fetchPosts(env) {
 	const { results } = await env.HIROBA_DB.prepare(
 		`SELECT p.id, p.parent_id, p.name, p.body, p.env_label, p.created_at,
 		        (SELECT COUNT(*) FROM likes l WHERE l.post_id = p.id) AS like_count
@@ -93,7 +93,110 @@ async function listPosts(env) {
 	for (const root of roots) {
 		root.replies.sort((a, b) => a.id - b.id);
 	}
-	return json({ ok: true, posts: roots });
+	return roots;
+}
+
+async function listPosts(env) {
+	return json({ ok: true, posts: await fetchPosts(env) });
+}
+
+// 広場ページのサーバー側埋め込み用。JS側のesc()・postHtml()と同じ形で出す
+function esc(s) {
+	return String(s == null ? "" : s)
+		.replace(/&/g, "&amp;")
+		.replace(/</g, "&lt;")
+		.replace(/>/g, "&gt;")
+		.replace(/"/g, "&quot;")
+		.replace(/'/g, "&#39;");
+}
+
+function fmtDate(iso) {
+	const d = new Date(iso);
+	if (isNaN(d)) return "";
+	return d.toLocaleString("ja-JP", {
+		timeZone: "Asia/Tokyo",
+		month: "numeric",
+		day: "numeric",
+		hour: "2-digit",
+		minute: "2-digit",
+	});
+}
+
+function postHtml(p, isReply) {
+	const name = p.name ? esc(p.name) : "名無し";
+	let html =
+		'<div style="' +
+		(isReply
+			? "margin:8px 0 0 20px;border-left:2px solid rgba(128,128,128,.3);padding-left:12px;"
+			: "border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:12px;") +
+		'">' +
+		'<div style="font-size:13px;"><strong>' +
+		name +
+		"</strong>" +
+		' <span style="opacity:.6;font-size:11px;">' +
+		esc(fmtDate(p.created_at)) +
+		(p.env_label ? " ・ " + esc(p.env_label) : "") +
+		"</span></div>" +
+		'<div style="font-size:14px;line-height:1.65;margin-top:4px;white-space:pre-wrap;word-break:break-word;">' +
+		esc(p.body) +
+		"</div>" +
+		'<div style="margin-top:6px;font-size:12px;opacity:.75;">' +
+		'<button type="button" data-like="' +
+		p.id +
+		'" style="margin-right:14px;">いいね ' +
+		(p.like_count || 0) +
+		"</button>" +
+		(isReply
+			? ""
+			: '<button type="button" data-reply="' + p.id + '">返信</button>') +
+		"</div>" +
+		'<div data-reply-box="' +
+		p.id +
+		'" class="hidden" style="margin-top:8px;">' +
+		'<input type="text" maxlength="30" placeholder="名前（省略可）" data-reply-name="' +
+		p.id +
+		'" style="width:100%;padding:6px 8px;border:1px solid rgba(128,128,128,.35);border-radius:8px;background:transparent;font-size:13px;margin-bottom:6px;" />' +
+		'<textarea rows="2" maxlength="1000" placeholder="返信を書く" data-reply-body="' +
+		p.id +
+		'" style="width:100%;padding:6px 8px;border:1px solid rgba(128,128,128,.35);border-radius:8px;background:transparent;font-size:13px;"></textarea>' +
+		'<button type="button" data-reply-send="' +
+		p.id +
+		'" style="margin-top:6px;padding:6px 16px;border-radius:99px;background:var(--primary);color:#fff;font-size:13px;font-weight:700;">返信する</button>' +
+		"</div>";
+	if (p.replies && p.replies.length) {
+		html += p.replies.map((r) => postHtml(r, true)).join("");
+	}
+	html += "</div>";
+	return html;
+}
+
+// 広場ページ: 静的HTMLの「読み込み中…」を承認済み投稿で置き換えて返す。
+// JSが動く環境では従来通りJSが再描画する。D1取得に失敗したら元のHTMLを返す。
+async function hirobaPage(request, env) {
+	const asset = await env.ASSETS.fetch(request);
+	if (asset.status !== 200) return asset;
+	try {
+		const posts = await fetchPosts(env);
+		const postsHtml = posts.length
+			? posts.map((p) => postHtml(p, false)).join("")
+			: '<p class="text-sm opacity-60">まだ投稿がありません。</p>';
+		const html = await asset.text();
+		const placeholder = '<p class="text-sm opacity-60">読み込み中…</p>';
+		if (!html.includes(placeholder)) {
+			return new Response(html, { status: 200, headers: asset.headers });
+		}
+		const headers = new Headers(asset.headers);
+		headers.delete("content-length");
+		headers.delete("etag");
+		headers.set("cache-control", "no-store");
+		return new Response(html.replace(placeholder, postsHtml), {
+			status: 200,
+			headers,
+		});
+	} catch (e) {
+		console.error(e);
+		return env.ASSETS.fetch(request);
+	}
 }
 
 async function createPost(request, env) {
@@ -203,6 +306,12 @@ export default {
 				console.error(e);
 				return json({ ok: false, error: "server error" }, 500);
 			}
+		}
+		if (
+			request.method === "GET" &&
+			(url.pathname === "/hiroba/" || url.pathname === "/hiroba")
+		) {
+			return hirobaPage(request, env);
 		}
 		return env.ASSETS.fetch(request);
 	},
