@@ -43,11 +43,13 @@ function envLabel(ua) {
 	return "その他";
 }
 
-// CSRF対策: 自オリジンからの application/json POST のみ受け付ける
+// CSRF対策: application/json POST のみ受け付け、Originがある場合は自オリジンと一致必須
+// OriginなしはAPI直接POSTとして許可する（application/json必須でブラウザ経由のCSRFは防げる）
 function checkPostOrigin(request, url) {
 	const origin = request.headers.get("origin");
 	const contentType = request.headers.get("content-type") || "";
-	return origin === url.origin && contentType.startsWith("application/json");
+	if (!contentType.startsWith("application/json")) return false;
+	return origin === null || origin === url.origin;
 }
 
 // JSON本文を読む。大きすぎる場合は413、null/非オブジェクトは400を返す
