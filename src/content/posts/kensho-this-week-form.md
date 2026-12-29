@@ -1,15 +1,15 @@
 ---
 title: '今週締切の懸賞まとめ32件｜フォーム応募のみ【2026年12月】'
 published: 2026-12-20
-updated: 2026-12-28
-description: 'ウエルテック、J:COM、GAORAなど、今週締切×フォーム応募のみの懸賞まとめを32件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月28日時点）。'
+updated: 2026-12-29
+description: 'ウエルテック、J:COM、GAORAなど、今週締切×フォーム応募のみの懸賞まとめを32件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月29日時点）。'
 image: '/images/kensho-december-deadline/hero.jpg'
 tags: ['懸賞', '今週締切', 'フォーム応募']
 category: '懸賞解説'
 draft: false
 ---
 
-今日から1週間以内（12月28日〜1月4日）が締切で、フォーム応募だけで狙える懸賞を32件まとめたよ。登録もフォローもなしで、その場で応募が終わるものだけ。締切が近い順に並べたから、上から片づけていくのがおすすめだよ。このページは毎日更新してるよ。
+今日から1週間以内（12月29日〜1月5日）が締切で、フォーム応募だけで狙える懸賞を32件まとめたよ。登録もフォローもなしで、その場で応募が終わるものだけ。締切が近い順に並べたから、上から片づけていくのがおすすめだよ。このページは毎日更新してるよ。
 
 <a href="https://apps.apple.com/jp/app/id6838990413" target="_blank" rel="noopener" style="display:flex;gap:14px;align-items:center;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:14px;text-decoration:none;color:inherit;margin:0 0 20px;"><span role="img" aria-label="懸賞カレンダー アプリアイコン" style="display:block;width:72px;height:72px;border-radius:22%;flex-shrink:0;background-image:url('/images/kensho-calendar/icon.png');background-size:cover;background-position:center;"></span><span><strong style="display:block;font-size:1.05em;">懸賞カレンダー｜締切管理アプリ</strong><span style="display:block;opacity:.75;font-size:.9em;margin-top:4px;">締切前日に通知が来るから取りこぼしなし。毎朝おすすめ3件、応募記録もワンタップ。無料・iPhone対応</span><span style="display:block;margin-top:6px;font-weight:700;">App Storeでダウンロード →</span></span></a>
 
@@ -22,12 +22,6 @@ draft: false
 - **GAORA**（Hazumieエッセンスジェル／当選341名／締切12月31日）：当選枠が大きいから、まず応募しておきたい1件だよ
 
 ## 今週締切×フォーム応募のみの懸賞まとめ32件（締切順）
-
-<a href="https://www.yunker.jp/quiz_cp/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="佐藤製薬 ユンケルクイズチャレンジ 12月分" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/yunker-202612.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">佐藤製薬｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">ユンケルクイズチャレンジ 12月分</div><div style="line-height:1.5;">賞品：ユンケルオリジナルデザインQUOカードPay 500円分（3名）</div><div style="font-weight:700;color:#c0392b;">締切：12月28日 17:00</div></div></div></a>
-
-<a href="https://www.nipponham-furusato.jp/cp/202612_001" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="日本ハム 今月のプレゼント 12月分" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/nipponham-furusato-202612.webp');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">日本ハム｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">今月のプレゼント 12月分</div><div style="line-height:1.5;">賞品：三重県木曽岬町「チーズハンバーグ デミグラスソース」（250g×2個・計500g）（5名）</div><div style="font-weight:700;color:#c0392b;">締切：12月28日 23:59</div></div></div></a>
-
-<a href="https://www.tvguide.or.jp/news/present/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="TVガイド 2026年12月18日号 プレゼント＆アンケート" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/tvguide-20261218.png');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">TVガイド｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">2026年12月18日号 プレゼント＆アンケート</div><div style="line-height:1.5;">賞品：図書カードNEXT 1,000円分（5名）</div><div style="font-weight:700;color:#c0392b;">締切：12月28日 23:59</div></div></div></a>
 
 <a href="https://jasaga.or.jp/present/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background:#f7efe8;display:flex;align-items:center;justify-content:center;"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#c0392b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">JAさが｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">今月のプレゼント（12月分）</div><div style="line-height:1.5;">賞品：佐賀牛モモ肉しゃぶ・すき焼用300g（5名）</div><div style="font-weight:700;color:#c0392b;">締切：12月31日 17:00</div></div></div></a>
 
@@ -87,6 +81,12 @@ draft: false
 
 <a href="https://kaden.watch.impress.co.jp/docs/column_special/2155162.html" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="インプレス／ワン・パブリッシング（家電Watch×GetNavi） 家電大賞 2026-2027 投票プレゼント" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/kaden-award-2026-2027.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">インプレス／ワン・パブリッシング（家電Watch×GetNavi）｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">家電大賞 2026-2027 投票プレゼント</div><div style="line-height:1.5;">賞品：家電各種27名分＋Amazonギフト券1,000円分100名（127名）</div><div style="font-weight:700;color:#c0392b;">締切：1月4日 23:59</div></div></div></a>
 
+<a href="https://www.moranbong.co.jp/knowenjoy/detail/12083.html" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="モランボン すき焼のたれ＆しゃぶしゃぶ プレゼントキャンペーン" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/moranbon-sukiyaki-202612.png');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">モランボン｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">すき焼のたれ＆しゃぶしゃぶ プレゼントキャンペーン</div><div style="line-height:1.5;">賞品：すき焼のたれ・しゃぶしゃぶ関連4品セット（100名）</div><div style="font-weight:700;color:#c0392b;">締切：1月5日 23:59</div></div></div></a>
+
+<a href="https://f-portal.pref.fukushima.lg.jp/ja/portal/articles/detail?articleId=6b062c8b91f5c348f4d3ccd1" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="福島県 福島県トップブランド米「福、笑い」プレゼントキャンペーン" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/fukushima-fukuwarai-2026.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">福島県｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">福島県トップブランド米「福、笑い」プレゼントキャンペーン</div><div style="line-height:1.5;">賞品：福島県トップブランド米「福、笑い」（60名）</div><div style="font-weight:700;color:#c0392b;">締切：1月5日 23:59</div></div></div></a>
+
+<a href="https://www.jalbrand.co.jp/skyward202612/#155" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="JALブランドコミュニケーション SKYWARD今月のアンケート・プレゼント 12月号" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/jal-skyward-202612.png');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">JALブランドコミュニケーション｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">SKYWARD今月のアンケート・プレゼント 12月号</div><div style="line-height:1.5;">賞品：PGMホテルリゾート沖縄宿泊券、BEAMS GOLFボストンバッグ、QUOカード5,000円分など（14名）</div><div style="font-weight:700;color:#c0392b;">締切：1月5日 23:59</div></div></div></a>
+
 
 ## 締切を逃さないコツ
 
@@ -98,12 +98,12 @@ draft: false
 - [12月締切の懸賞まとめ](/blog/kensho-december-deadline/)
 - [今月締切の懸賞まとめ（恒久URL・毎日更新）](/blog/kensho-monthly-deadline/)
 - [現金・Amazonギフトカード・JCBギフトカードが当たる懸賞まとめ30件](/blog/kensho-giftcard-cash/)
-- [食品・お酒の懸賞まとめ26件](/blog/kensho-food/)
+- [食品・お酒の懸賞まとめ25件](/blog/kensho-food/)
 - [チケット・招待券の懸賞まとめ6件](/blog/kensho-ticket/)
 - [日用品・生活雑貨の懸賞まとめ11件](/blog/kensho-daily-goods/)
 - [サンプル・モニター・その他ジャンルの懸賞まとめ22件](/blog/kensho-sample-other/)
 - [2027年1月締切の懸賞まとめ45件](/blog/kensho-january-deadline/)
 - [当選人数100名以上の懸賞まとめ25件](/blog/kensho-many-winners/)
-- [高額賞品の懸賞まとめ14件](/blog/kensho-high-value/)
+- [高額賞品の懸賞まとめ13件](/blog/kensho-high-value/)
 - [X・LINEで応募できる懸賞まとめ13件](/blog/kensho-x-line/)
 - [フォーム応募のみ×当選100名以上の懸賞まとめ19件](/blog/kensho-form-many-winners/)

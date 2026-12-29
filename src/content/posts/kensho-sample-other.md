@@ -1,8 +1,8 @@
 ---
 title: 'サンプル・モニター・その他ジャンルの懸賞まとめ22件【2026年12月】ウエルテック・セイムスほか'
 published: 2026-12-15
-updated: 2026-12-28
-description: 'ウエルテック、セイムス、久光製薬など、サンプル・モニター・その他ジャンルの懸賞まとめを22件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月28日時点）。'
+updated: 2026-12-29
+description: 'ウエルテック、セイムス、久光製薬など、サンプル・モニター・その他ジャンルの懸賞まとめを22件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月29日時点）。'
 image: '/images/kensho-beginner-guide/hero.jpg'
 tags: ['懸賞', 'サンプル', 'モニター']
 category: '懸賞解説'
@@ -70,12 +70,12 @@ draft: false
 - [12月締切の懸賞まとめ](/blog/kensho-december-deadline/)
 - [今月締切の懸賞まとめ（恒久URL・毎日更新）](/blog/kensho-monthly-deadline/)
 - [現金・Amazonギフトカード・JCBギフトカードが当たる懸賞まとめ30件](/blog/kensho-giftcard-cash/)
-- [食品・お酒の懸賞まとめ26件](/blog/kensho-food/)
+- [食品・お酒の懸賞まとめ25件](/blog/kensho-food/)
 - [チケット・招待券の懸賞まとめ6件](/blog/kensho-ticket/)
 - [日用品・生活雑貨の懸賞まとめ11件](/blog/kensho-daily-goods/)
 - [2027年1月締切の懸賞まとめ45件](/blog/kensho-january-deadline/)
 - [当選人数100名以上の懸賞まとめ25件](/blog/kensho-many-winners/)
-- [高額賞品の懸賞まとめ14件](/blog/kensho-high-value/)
+- [高額賞品の懸賞まとめ13件](/blog/kensho-high-value/)
 - [X・LINEで応募できる懸賞まとめ13件](/blog/kensho-x-line/)
 - [今週締切×フォーム応募のみの懸賞まとめ32件](/blog/kensho-this-week-form/)
 - [フォーム応募のみ×当選100名以上の懸賞まとめ19件](/blog/kensho-form-many-winners/)

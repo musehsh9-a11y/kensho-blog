@@ -1,30 +1,26 @@
 ---
-title: '今日締切の懸賞まとめ｜12月28日締切3件'
+title: '今日締切の懸賞まとめ｜12月29日締切0件'
 published: 2026-12-13
-updated: 2026-12-28
-description: '佐藤製薬、日本ハム、TVガイドなど、12月28日が締切の懸賞3件と、明日締切0件をまとめたよ。全部公式のキャンペーンだよ。毎日更新中。'
+updated: 2026-12-29
+description: '12月29日が締切の懸賞と、明日締切1件をまとめたよ。全部公式のキャンペーンだよ。毎日更新中。'
 image: '/images/kensho-today-deadline/hero.jpg'
 tags: ['懸賞', '今日締切', '締切']
 category: '懸賞解説'
 draft: false
 ---
 
-12月28日が締切の懸賞は**3件**、明日締切は**0件**だよ。全部、公式のキャンペーンだけを載せてる。カードをタップすると公式の応募ページに飛ぶよ。締切が近い順に並べたから、気になるものから先に応募してね。このページは毎日更新してるよ。
+12月29日が締切の懸賞は**0件**、明日締切は**1件**だよ。全部、公式のキャンペーンだけを載せてる。カードをタップすると公式の応募ページに飛ぶよ。締切が近い順に並べたから、気になるものから先に応募してね。このページは毎日更新してるよ。
 
 <a href="https://apps.apple.com/jp/app/id6838990413" target="_blank" rel="noopener" style="display:flex;gap:14px;align-items:center;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:14px;text-decoration:none;color:inherit;margin:0 0 20px;"><span role="img" aria-label="懸賞カレンダー アプリアイコン" style="display:block;width:72px;height:72px;border-radius:22%;flex-shrink:0;background-image:url('/images/kensho-calendar/icon.png');background-size:cover;background-position:center;"></span><span><strong style="display:block;font-size:1.05em;">懸賞カレンダー｜締切管理アプリ</strong><span style="display:block;opacity:.75;font-size:.9em;margin-top:4px;">締切前日に通知が来るから取りこぼしなし。毎朝おすすめ3件、応募記録もワンタップ。無料・iPhone対応</span><span style="display:block;margin-top:6px;font-weight:700;">App Storeでダウンロード →</span></span></a>
 
-## 今日（12月28日）締切
+## 今日（12月29日）締切
 
-<a href="https://www.yunker.jp/quiz_cp/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="佐藤製薬 ユンケルクイズチャレンジ 12月分" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-today-deadline/cards/yunker-202612.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">佐藤製薬｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">ユンケルクイズチャレンジ 12月分</div><div style="line-height:1.5;">賞品：ユンケルオリジナルデザインQUOカードPay 500円分（3名）</div><div style="font-weight:700;color:#c0392b;">締切：12月28日 17:00</div></div></div></a>
+今日締切のものは今のところ見つかってないよ。明日締切をチェックしてね。
 
-<a href="https://www.nipponham-furusato.jp/cp/202612_001" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="日本ハム 今月のプレゼント 12月分" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-today-deadline/cards/nipponham-furusato-202612.webp');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">日本ハム｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">今月のプレゼント 12月分</div><div style="line-height:1.5;">賞品：三重県木曽岬町「チーズハンバーグ デミグラスソース」（250g×2個・計500g）（5名）</div><div style="font-weight:700;color:#c0392b;">締切：12月28日 23:59</div></div></div></a>
+## 明日（12月30日）締切
 
-<a href="https://www.tvguide.or.jp/news/present/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="TVガイド 2026年12月18日号 プレゼント＆アンケート" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-today-deadline/cards/tvguide-20261218.png');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">TVガイド｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">2026年12月18日号 プレゼント＆アンケート</div><div style="line-height:1.5;">賞品：図書カードNEXT 1,000円分（5名）</div><div style="font-weight:700;color:#c0392b;">締切：12月28日 23:59</div></div></div></a>
+<a href="http://www.hakugen-earth.co.jp/topics/docs/X_Campaign_KGPro20th_vol1.pdf" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background:#f7efe8;display:flex;align-items:center;justify-content:center;"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#c0392b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">白元アース｜X応募</div><div style="font-weight:700;line-height:1.4;">Xフォロー＆リポストキャンペーン</div><div style="line-height:1.5;">賞品：QUOカードPay 1,000円分（30名）</div><div style="font-weight:700;color:#c0392b;">締切：12月30日 23:59</div></div></div></a>
 
-
-## 明日（12月29日）締切
-
-明日締切のものは今のところ見つかってないよ。
 
 ## 締切を逃さないコツ
 
