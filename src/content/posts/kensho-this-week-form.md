@@ -1,15 +1,15 @@
 ---
 title: '今週締切の懸賞まとめ32件｜フォーム応募のみ【2026年12月】'
 published: 2026-12-20
-updated: 2026-12-29
-description: 'ウエルテック、J:COM、GAORAなど、今週締切×フォーム応募のみの懸賞まとめを32件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月29日時点）。'
+updated: 2026-12-30
+description: 'ウエルテック、J:COM、GAORAなど、今週締切×フォーム応募のみの懸賞まとめを32件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月30日時点）。'
 image: '/images/kensho-december-deadline/hero.jpg'
 tags: ['懸賞', '今週締切', 'フォーム応募']
 category: '懸賞解説'
 draft: false
 ---
 
-今日から1週間以内（12月29日〜1月5日）が締切で、フォーム応募だけで狙える懸賞を32件まとめたよ。登録もフォローもなしで、その場で応募が終わるものだけ。締切が近い順に並べたから、上から片づけていくのがおすすめだよ。このページは毎日更新してるよ。
+今日から1週間以内（12月30日〜1月6日）が締切で、フォーム応募だけで狙える懸賞を32件まとめたよ。登録もフォローもなしで、その場で応募が終わるものだけ。締切が近い順に並べたから、上から片づけていくのがおすすめだよ。このページは毎日更新してるよ。
 
 <a href="https://apps.apple.com/jp/app/id6838990413" target="_blank" rel="noopener" style="display:flex;gap:14px;align-items:center;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:14px;text-decoration:none;color:inherit;margin:0 0 20px;"><span role="img" aria-label="懸賞カレンダー アプリアイコン" style="display:block;width:72px;height:72px;border-radius:22%;flex-shrink:0;background-image:url('/images/kensho-calendar/icon.png');background-size:cover;background-position:center;"></span><span><strong style="display:block;font-size:1.05em;">懸賞カレンダー｜締切管理アプリ</strong><span style="display:block;opacity:.75;font-size:.9em;margin-top:4px;">締切前日に通知が来るから取りこぼしなし。毎朝おすすめ3件、応募記録もワンタップ。無料・iPhone対応</span><span style="display:block;margin-top:6px;font-weight:700;">App Storeでダウンロード →</span></span></a>
 

@@ -1,8 +1,8 @@
 ---
 title: '2027年1月締切の懸賞まとめ39件｜フォーム応募のみ厳選【2026年12月】'
 published: 2026-12-15
-updated: 2026-12-29
-description: '2027年1月が締切の懸賞を、フォーム応募だけで狙える39件に絞ってまとめたよ。その先の締切分6件も末尾に掲載。全部公式のキャンペーンで、賞品・当選人数・締切つき（2026年12月29日時点）。'
+updated: 2026-12-30
+description: '2027年1月が締切の懸賞を、フォーム応募だけで狙える39件に絞ってまとめたよ。その先の締切分6件も末尾に掲載。全部公式のキャンペーンで、賞品・当選人数・締切つき（2026年12月30日時点）。'
 image: '/images/kensho-today-deadline/hero.jpg'
 tags: ['懸賞', '1月', '締切']
 category: '懸賞解説'
@@ -95,7 +95,7 @@ draft: false
 
 ## 2月以降締切（フォーム応募のみ）6件（締切順）
 
-<a href="https://bunshun.jp/articles/-/93252" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background:#f7efe8;display:flex;align-items:center;justify-content:center;"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#c0392b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">文藝春秋｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">文藝春秋2027年1月号「アクティブに生きる処方箋」資料請求＆プレゼント</div><div style="line-height:1.5;">賞品：Visaギフトカード5,000円分または特製図書カード1,000円分（20名）</div><div style="font-weight:700;color:#c0392b;">締切：2月10日 23:59</div></div></div></a>
+<a href="https://bunshun.jp/articles/-/93252" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="文藝春秋 文藝春秋2027年1月号「アクティブに生きる処方箋」資料請求＆プレゼント" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/bungei-shunju-202701.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">文藝春秋｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">文藝春秋2027年1月号「アクティブに生きる処方箋」資料請求＆プレゼント</div><div style="line-height:1.5;">賞品：Visaギフトカード5,000円分または特製図書カード1,000円分（20名）</div><div style="font-weight:700;color:#c0392b;">締切：2月10日 23:59</div></div></div></a>
 
 <a href="https://jakyosai-safety.jp/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="JA共済 AKB48×JA共済 交通安全キャンペーン 第2弾" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/jakyosai-akb48-2nd.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">JA共済｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">AKB48×JA共済 交通安全キャンペーン 第2弾</div><div style="line-height:1.5;">賞品：オリジナルトートバッグ、光るアクリルキーホルダー、リフレクター缶バッジ、サイン入りポスター（906名）</div><div style="font-weight:700;color:#c0392b;">締切：2月19日 23:59</div></div></div></a>
 
