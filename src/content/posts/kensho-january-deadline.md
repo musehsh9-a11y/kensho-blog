@@ -1,8 +1,8 @@
 ---
 title: '2027年1月締切の懸賞まとめ39件｜フォーム応募のみ厳選【2026年12月】'
 published: 2026-12-15
-updated: 2026-12-30
-description: '2027年1月が締切の懸賞を、フォーム応募だけで狙える39件に絞ってまとめたよ。その先の締切分6件も末尾に掲載。全部公式のキャンペーンで、賞品・当選人数・締切つき（2026年12月30日時点）。'
+updated: 2026-12-31
+description: '2027年1月が締切の懸賞を、フォーム応募だけで狙える39件に絞ってまとめたよ。その先の締切分6件も末尾に掲載。全部公式のキャンペーンで、賞品・当選人数・締切つき（2026年12月31日時点）。'
 image: '/images/kensho-today-deadline/hero.jpg'
 tags: ['懸賞', '1月', '締切']
 category: '懸賞解説'
@@ -123,7 +123,7 @@ draft: false
 - [日用品・生活雑貨の懸賞まとめ11件](/blog/kensho-daily-goods/)
 - [サンプル・モニター・その他ジャンルの懸賞まとめ22件](/blog/kensho-sample-other/)
 - [当選人数100名以上の懸賞まとめ25件](/blog/kensho-many-winners/)
-- [高額賞品の懸賞まとめ13件](/blog/kensho-high-value/)
-- [X・LINEで応募できる懸賞まとめ13件](/blog/kensho-x-line/)
-- [今週締切×フォーム応募のみの懸賞まとめ32件](/blog/kensho-this-week-form/)
+- [高額賞品の懸賞まとめ12件](/blog/kensho-high-value/)
+- [X・LINEで応募できる懸賞まとめ12件](/blog/kensho-x-line/)
+- [今週締切×フォーム応募のみの懸賞まとめ34件](/blog/kensho-this-week-form/)
 - [フォーム応募のみ×当選100名以上の懸賞まとめ19件](/blog/kensho-form-many-winners/)

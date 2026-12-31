@@ -1,8 +1,8 @@
 ---
 title: '食品・お酒の懸賞まとめ25件｜クイズ・応募フォームで当たる【2026年12月】'
 published: 2026-12-15
-updated: 2026-12-30
-description: '全国ビスケット協会、マリンフード、日本電機工業会など、クイズや応募フォームで応募できる食品・お酒の懸賞を25件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切と公式応募ページへのリンクつき。締切が近い順に並べてあるよ（2026年12月30日時点）。'
+updated: 2026-12-31
+description: '全国ビスケット協会、マリンフード、日本電機工業会など、クイズや応募フォームで応募できる食品・お酒の懸賞を25件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切と公式応募ページへのリンクつき。締切が近い順に並べてあるよ（2026年12月31日時点）。'
 image: '/images/kensho-december-deadline/hero.jpg'
 tags: ['懸賞', '食品', 'お酒']
 category: '懸賞解説'
@@ -29,7 +29,7 @@ draft: false
 
 <a href="https://www.berry.co.jp/daikanshasai/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="RADIO BERRY FM栃木 大感謝祭2026 SPECIAL" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/radioberry-daikanshasai2026.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">RADIO BERRY FM栃木｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">大感謝祭2026 SPECIAL</div><div style="line-height:1.5;">賞品：栃木県産「和豚もちぶた」しゃぶしゃぶ用500g（20名）</div><div style="font-weight:700;color:#c0392b;">締切：12月31日 23:59</div></div></div></a>
 
-<a href="https://sangaria.co.jp/campaign-top/present/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background:#f7efe8;display:flex;align-items:center;justify-content:center;"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#c0392b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">日本サンガリアベバレッジカンパニー｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">今月のプレゼント 12月分</div><div style="line-height:1.5;">賞品：まろやかココア 190g缶 1ケース（10名）</div><div style="font-weight:700;color:#c0392b;">締切：12月31日 23:59</div></div></div></a>
+<a href="https://sangaria.co.jp/campaign-top/present/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="日本サンガリアベバレッジカンパニー 今月のプレゼント 12月分" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-today-deadline/cards/sangaria-present-202612.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">日本サンガリアベバレッジカンパニー｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">今月のプレゼント 12月分</div><div style="line-height:1.5;">賞品：まろやかココア 190g缶 1ケース（10名）</div><div style="font-weight:700;color:#c0392b;">締切：12月31日 23:59</div></div></div></a>
 
 <a href="https://www.tvguide.or.jp/news/bigp2027/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="TVガイドWeb 2027新春お年玉BIGプレゼントクイズ C賞" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-genre-cards/cards/tvguide-bigp2027.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">TVガイドWeb｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">2027新春お年玉BIGプレゼントクイズ C賞</div><div style="line-height:1.5;">賞品：かねふく詰め合わせ（10名）</div><div style="font-weight:700;color:#c0392b;">締切：1月4日 23:59</div></div></div></a>
 
@@ -81,7 +81,7 @@ draft: false
 - [サンプル・モニター・その他ジャンルの懸賞まとめ22件](/blog/kensho-sample-other/)
 - [2027年1月締切の懸賞まとめ45件](/blog/kensho-january-deadline/)
 - [当選人数100名以上の懸賞まとめ25件](/blog/kensho-many-winners/)
-- [高額賞品の懸賞まとめ13件](/blog/kensho-high-value/)
-- [X・LINEで応募できる懸賞まとめ13件](/blog/kensho-x-line/)
-- [今週締切×フォーム応募のみの懸賞まとめ32件](/blog/kensho-this-week-form/)
+- [高額賞品の懸賞まとめ12件](/blog/kensho-high-value/)
+- [X・LINEで応募できる懸賞まとめ12件](/blog/kensho-x-line/)
+- [今週締切×フォーム応募のみの懸賞まとめ34件](/blog/kensho-this-week-form/)
 - [フォーム応募のみ×当選100名以上の懸賞まとめ19件](/blog/kensho-form-many-winners/)

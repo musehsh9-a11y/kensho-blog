@@ -1,21 +1,19 @@
 ---
-title: '2026年12月締切の懸賞まとめ26件｜今月締切の公式キャンペーン'
+title: '2026年12月締切の懸賞まとめ25件｜今月締切の公式キャンペーン'
 published: 2026-12-15
-updated: 2026-12-30
-description: '白元アース、JAさが、gatta!webなど、2026年12月が締切の懸賞26件を締切日順にまとめたよ。全部公式のキャンペーンで、毎日更新してるから締切を逃さずチェックしてね。'
+updated: 2026-12-31
+description: 'JAさが、gatta!web、ニチレイフーズなど、2026年12月が締切の懸賞25件を締切日順にまとめたよ。全部公式のキャンペーンで、毎日更新してるから締切を逃さずチェックしてね。'
 image: '/images/kensho-monthly-deadline/hero.jpg'
 tags: ['懸賞', '12月', '締切']
 category: '懸賞解説'
 draft: false
 ---
 
-2026年12月が締切の懸賞は、まだ**26件**残ってるよ（当選枠は合計7,174名分）。全部、公式のキャンペーンだけを締切が近い順に並べたよ。カードをタップすると公式の応募ページに飛ぶから、気になるものから先に応募してね。このページは毎日更新してるから、ブックマークしておくと締切を逃さないよ。
+2026年12月が締切の懸賞は、まだ**25件**残ってるよ（当選枠は合計7,144名分）。全部、公式のキャンペーンだけを締切が近い順に並べたよ。カードをタップすると公式の応募ページに飛ぶから、気になるものから先に応募してね。このページは毎日更新してるから、ブックマークしておくと締切を逃さないよ。
 
 <a href="https://apps.apple.com/jp/app/id6838990413" target="_blank" rel="noopener" style="display:flex;gap:14px;align-items:center;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:14px;text-decoration:none;color:inherit;margin:0 0 20px;"><span role="img" aria-label="懸賞カレンダー アプリアイコン" style="display:block;width:72px;height:72px;border-radius:22%;flex-shrink:0;background-image:url('/images/kensho-calendar/icon.png');background-size:cover;background-position:center;"></span><span><strong style="display:block;font-size:1.05em;">懸賞カレンダー｜締切管理アプリ</strong><span style="display:block;opacity:.75;font-size:.9em;margin-top:4px;">締切前日に通知が来るから取りこぼしなし。毎朝おすすめ3件、応募記録もワンタップ。無料・iPhone対応</span><span style="display:block;margin-top:6px;font-weight:700;">App Storeでダウンロード →</span></span></a>
 
-## 今週締切（12月30日〜1月5日）：26件
-
-<a href="http://www.hakugen-earth.co.jp/topics/docs/X_Campaign_KGPro20th_vol1.pdf" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background:#f7efe8;display:flex;align-items:center;justify-content:center;"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#c0392b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">白元アース｜X応募</div><div style="font-weight:700;line-height:1.4;">Xフォロー＆リポストキャンペーン</div><div style="line-height:1.5;">賞品：QUOカードPay 1,000円分（30名）</div><div style="font-weight:700;color:#c0392b;">締切：12月30日 23:59</div></div></div></a>
+## 今週締切（12月31日〜1月6日）：25件
 
 <a href="https://jasaga.or.jp/present/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background:#f7efe8;display:flex;align-items:center;justify-content:center;"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#c0392b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">JAさが｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">今月のプレゼント（12月分）</div><div style="line-height:1.5;">賞品：佐賀牛モモ肉しゃぶ・すき焼用300g（5名）</div><div style="font-weight:700;color:#c0392b;">締切：12月31日 17:00</div></div></div></a>
 
@@ -65,7 +63,7 @@ draft: false
 
 <a href="https://pafema.co.jp/archives/3001" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="株式会社パフェマ Amazonギフトプレゼントキャンペーン第2弾" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-monthly-deadline/cards/pafema-x-202612.png');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">株式会社パフェマ｜X応募</div><div style="font-weight:700;line-height:1.4;">Amazonギフトプレゼントキャンペーン第2弾</div><div style="line-height:1.5;">賞品：Amazonギフト1,000円分（250名）</div><div style="font-weight:700;color:#c0392b;">締切：12月31日 23:59</div></div></div></a>
 
-<a href="https://sangaria.co.jp/campaign-top/present/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background:#f7efe8;display:flex;align-items:center;justify-content:center;"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#c0392b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">日本サンガリアベバレッジカンパニー｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">今月のプレゼント 12月分</div><div style="line-height:1.5;">賞品：まろやかココア 190g缶 1ケース（10名）</div><div style="font-weight:700;color:#c0392b;">締切：12月31日 23:59</div></div></div></a>
+<a href="https://sangaria.co.jp/campaign-top/present/" style="text-decoration:none;color:inherit;display:block;"><div style="display:flex;gap:12px;align-items:flex-start;border:1px solid rgba(128,128,128,.35);border-radius:12px;padding:12px;margin:0 0 12px;"><div role="img" aria-label="日本サンガリアベバレッジカンパニー 今月のプレゼント 12月分" style="width:112px;height:112px;border-radius:8px;flex-shrink:0;background-image:url('/images/kensho-monthly-deadline/cards/sangaria-present-202612.jpg');background-size:cover;background-position:center;"></div><div style="min-width:0;"><div style="font-size:.85em;opacity:.75;">日本サンガリアベバレッジカンパニー｜フォーム応募</div><div style="font-weight:700;line-height:1.4;">今月のプレゼント 12月分</div><div style="line-height:1.5;">賞品：まろやかココア 190g缶 1ケース（10名）</div><div style="font-weight:700;color:#c0392b;">締切：12月31日 23:59</div></div></div></a>
 
 
 ## 12月末まで締切：0件

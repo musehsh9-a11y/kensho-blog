@@ -1,8 +1,8 @@
 ---
 title: 'チケット・招待券の懸賞まとめ6件【2026年12月】A2Care・CREA（文藝春秋）ほか'
 published: 2026-12-15
-updated: 2026-12-30
-description: 'A2Care、CREA（文藝春秋）、ホテルエピナール那須など、チケット・招待券の懸賞まとめを6件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月30日時点）。'
+updated: 2026-12-31
+description: 'A2Care、CREA（文藝春秋）、ホテルエピナール那須など、チケット・招待券の懸賞まとめを6件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月31日時点）。'
 image: '/images/kensho-easy-win-guide/hero.jpg'
 tags: ['懸賞', 'チケット', '招待券']
 category: '懸賞解説'
@@ -43,7 +43,7 @@ draft: false
 - [サンプル・モニター・その他ジャンルの懸賞まとめ22件](/blog/kensho-sample-other/)
 - [2027年1月締切の懸賞まとめ45件](/blog/kensho-january-deadline/)
 - [当選人数100名以上の懸賞まとめ25件](/blog/kensho-many-winners/)
-- [高額賞品の懸賞まとめ13件](/blog/kensho-high-value/)
-- [X・LINEで応募できる懸賞まとめ13件](/blog/kensho-x-line/)
-- [今週締切×フォーム応募のみの懸賞まとめ32件](/blog/kensho-this-week-form/)
+- [高額賞品の懸賞まとめ12件](/blog/kensho-high-value/)
+- [X・LINEで応募できる懸賞まとめ12件](/blog/kensho-x-line/)
+- [今週締切×フォーム応募のみの懸賞まとめ34件](/blog/kensho-this-week-form/)
 - [フォーム応募のみ×当選100名以上の懸賞まとめ19件](/blog/kensho-form-many-winners/)

@@ -1,8 +1,8 @@
 ---
 title: 'フォーム応募のみ×当選100名以上の懸賞まとめ19件【2026年12月】'
 published: 2026-12-20
-updated: 2026-12-30
-description: 'ウエルテック、全国ビスケット協会、久光製薬など、フォーム応募のみ×当選100名以上の懸賞まとめを19件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月30日時点）。'
+updated: 2026-12-31
+description: 'ウエルテック、全国ビスケット協会、久光製薬など、フォーム応募のみ×当選100名以上の懸賞まとめを19件まとめたよ。全部公式のキャンペーンで、賞品・当選人数・締切つき。カードをタップすると公式の応募ページに飛ぶよ（2026年12月31日時点）。'
 image: '/images/kensho-win-announcement/hero.jpg'
 tags: ['懸賞', '当選人数', 'フォーム応募']
 category: '懸賞解説'
@@ -78,6 +78,6 @@ draft: false
 - [サンプル・モニター・その他ジャンルの懸賞まとめ22件](/blog/kensho-sample-other/)
 - [2027年1月締切の懸賞まとめ45件](/blog/kensho-january-deadline/)
 - [当選人数100名以上の懸賞まとめ25件](/blog/kensho-many-winners/)
-- [高額賞品の懸賞まとめ13件](/blog/kensho-high-value/)
-- [X・LINEで応募できる懸賞まとめ13件](/blog/kensho-x-line/)
-- [今週締切×フォーム応募のみの懸賞まとめ32件](/blog/kensho-this-week-form/)
+- [高額賞品の懸賞まとめ12件](/blog/kensho-high-value/)
+- [X・LINEで応募できる懸賞まとめ12件](/blog/kensho-x-line/)
+- [今週締切×フォーム応募のみの懸賞まとめ34件](/blog/kensho-this-week-form/)
